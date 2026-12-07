@@ -1,0 +1,26 @@
+{
+    "forward+cache [zeroshot] (96 stories x 2 wordings, 4 layers)":  {
+                                                                         "seconds":  24.4,
+                                                                         "peak_mb":  1756.4
+                                                                     },
+    "forward+cache [fewshot] (96 stories x 2 wordings, 4 layers)":  {
+                                                                        "seconds":  99.02,
+                                                                        "peak_mb":  2328.0
+                                                                    },
+    "probe+meandiff+pca4 (all layers, 2 sites)":  {
+                                                      "seconds":  1.33,
+                                                      "peak_mb":  316.4
+                                                  },
+    "SAE encode + shortlist + select":  {
+                                            "seconds":  12.1,
+                                            "peak_mb":  349.1
+                                        },
+    "crosscoder (load 801 MiB + encode + select)":  {
+                                                        "seconds":  59.59,
+                                                        "peak_mb":  2603.6
+                                                    },
+    "crosscoder latent patching (48 pairs x 2 directions)":  {
+                                                                 "seconds":  3376.83,
+                                                                 "peak_mb":  1806.2
+                                                             }
+}

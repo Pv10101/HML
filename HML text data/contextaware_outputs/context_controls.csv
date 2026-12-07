@@ -1,0 +1,193 @@
+family,protocol,condition,seed,label,AP
+3A compare,retrained,shuffled,0,Time,0.47842097627423974
+3A compare,test-time swap,shuffled,0,Time,0.5266220036567546
+3A compare,retrained,shuffled,0,SpaceNew,0.5071118542234493
+3A compare,test-time swap,shuffled,0,SpaceNew,0.5569158141855772
+3A compare,retrained,shuffled,0,ObjectNew,0.4263844766732412
+3A compare,test-time swap,shuffled,0,ObjectNew,0.5253211971899292
+3A compare,retrained,shuffled,0,CharacterNew,0.7003671188698131
+3A compare,test-time swap,shuffled,0,CharacterNew,0.6463369379429235
+3A compare,retrained,shuffled,0,Cause,0.3839815862236805
+3A compare,test-time swap,shuffled,0,Cause,0.40268925644790027
+3A compare,retrained,shuffled,0,Goal,0.46193945400445896
+3A compare,test-time swap,shuffled,0,Goal,0.46426751555179613
+3A compare,retrained,shuffled,1,Time,0.4913643806425658
+3A compare,test-time swap,shuffled,1,Time,0.5337671225501769
+3A compare,retrained,shuffled,1,SpaceNew,0.6167193170740001
+3A compare,test-time swap,shuffled,1,SpaceNew,0.558539764792834
+3A compare,retrained,shuffled,1,ObjectNew,0.5191013008589038
+3A compare,test-time swap,shuffled,1,ObjectNew,0.521927160539351
+3A compare,retrained,shuffled,1,CharacterNew,0.6601350710305385
+3A compare,test-time swap,shuffled,1,CharacterNew,0.6409610072449424
+3A compare,retrained,shuffled,1,Cause,0.37766455811799604
+3A compare,test-time swap,shuffled,1,Cause,0.4008892674410592
+3A compare,retrained,shuffled,1,Goal,0.4909358941652549
+3A compare,test-time swap,shuffled,1,Goal,0.4725026211120228
+3A compare,retrained,shuffled,2,Time,0.5011961463858752
+3A compare,test-time swap,shuffled,2,Time,0.5342662065992274
+3A compare,retrained,shuffled,2,SpaceNew,0.6418227274635346
+3A compare,test-time swap,shuffled,2,SpaceNew,0.5632684965156783
+3A compare,retrained,shuffled,2,ObjectNew,0.5300924750640722
+3A compare,test-time swap,shuffled,2,ObjectNew,0.533167036811118
+3A compare,retrained,shuffled,2,CharacterNew,0.6913918147480032
+3A compare,test-time swap,shuffled,2,CharacterNew,0.6410336834551582
+3A compare,retrained,shuffled,2,Cause,0.37166186550562835
+3A compare,test-time swap,shuffled,2,Cause,0.4095345269501593
+3A compare,retrained,shuffled,2,Goal,0.468995851541362
+3A compare,test-time swap,shuffled,2,Goal,0.4725315543060041
+3A compare,retrained,unrelated,0,Time,0.5276835112271036
+3A compare,test-time swap,unrelated,0,Time,0.577040064671535
+3A compare,retrained,unrelated,0,SpaceNew,0.48303371041114496
+3A compare,test-time swap,unrelated,0,SpaceNew,0.5752733866685141
+3A compare,retrained,unrelated,0,ObjectNew,0.4828678908217118
+3A compare,test-time swap,unrelated,0,ObjectNew,0.513888936737874
+3A compare,retrained,unrelated,0,CharacterNew,0.6405990087694234
+3A compare,test-time swap,unrelated,0,CharacterNew,0.6239680827775094
+3A compare,retrained,unrelated,0,Cause,0.33746573016163034
+3A compare,test-time swap,unrelated,0,Cause,0.3750299151211429
+3A compare,retrained,unrelated,0,Goal,0.41375897012366714
+3A compare,test-time swap,unrelated,0,Goal,0.4361254486451221
+3A compare,retrained,unrelated,1,Time,0.5507271067158593
+3A compare,test-time swap,unrelated,1,Time,0.5792181861275116
+3A compare,retrained,unrelated,1,SpaceNew,0.6361814240267473
+3A compare,test-time swap,unrelated,1,SpaceNew,0.5950827908367997
+3A compare,retrained,unrelated,1,ObjectNew,0.5106799985471482
+3A compare,test-time swap,unrelated,1,ObjectNew,0.5334302035738514
+3A compare,retrained,unrelated,1,CharacterNew,0.6620806199480426
+3A compare,test-time swap,unrelated,1,CharacterNew,0.6306780409215783
+3A compare,retrained,unrelated,1,Cause,0.37153433152746745
+3A compare,test-time swap,unrelated,1,Cause,0.36616507030066087
+3A compare,retrained,unrelated,1,Goal,0.4733045376998384
+3A compare,test-time swap,unrelated,1,Goal,0.4404553148017478
+3A compare,retrained,unrelated,2,Time,0.5653304531713716
+3A compare,test-time swap,unrelated,2,Time,0.5787763294170978
+3A compare,retrained,unrelated,2,SpaceNew,0.4059481614787389
+3A compare,test-time swap,unrelated,2,SpaceNew,0.5536529801788468
+3A compare,retrained,unrelated,2,ObjectNew,0.5369825871516013
+3A compare,test-time swap,unrelated,2,ObjectNew,0.5021256262539991
+3A compare,retrained,unrelated,2,CharacterNew,0.6779548732370532
+3A compare,test-time swap,unrelated,2,CharacterNew,0.6231241818420956
+3A compare,retrained,unrelated,2,Cause,0.3632141408717771
+3A compare,test-time swap,unrelated,2,Cause,0.37532965078623964
+3A compare,retrained,unrelated,2,Goal,0.4666546951375862
+3A compare,test-time swap,unrelated,2,Goal,0.4450870529419071
+3A compare,retrained,correct,0,Time,0.5305585216714963
+3A compare,test-time swap,correct,0,Time,0.5305585216714963
+3A compare,retrained,none,0,Time,0.6828552957092807
+3A compare,test-time swap,none,0,Time,0.6014959462526684
+3A compare,retrained,correct,0,SpaceNew,0.5541221069037899
+3A compare,test-time swap,correct,0,SpaceNew,0.5541221069037899
+3A compare,retrained,none,0,SpaceNew,0.6900172082538967
+3A compare,test-time swap,none,0,SpaceNew,0.6187498223339855
+3A compare,retrained,correct,0,ObjectNew,0.5234842550261664
+3A compare,test-time swap,correct,0,ObjectNew,0.5234842550261664
+3A compare,retrained,none,0,ObjectNew,0.5887121602025485
+3A compare,test-time swap,none,0,ObjectNew,0.443264562724687
+3A compare,retrained,correct,0,CharacterNew,0.643743288268623
+3A compare,test-time swap,correct,0,CharacterNew,0.643743288268623
+3A compare,retrained,none,0,CharacterNew,0.6960387921148359
+3A compare,test-time swap,none,0,CharacterNew,0.6388740096490733
+3A compare,retrained,correct,0,Cause,0.40218111873270157
+3A compare,test-time swap,correct,0,Cause,0.40218111873270157
+3A compare,retrained,none,0,Cause,0.40799003730325145
+3A compare,test-time swap,none,0,Cause,0.37650992414301465
+3A compare,retrained,correct,0,Goal,0.47145611485026256
+3A compare,test-time swap,correct,0,Goal,0.47145611485026256
+3A compare,retrained,none,0,Goal,0.4339770627975629
+3A compare,test-time swap,none,0,Goal,0.4608339448457003
+3B joint,retrained,shuffled,0,Time,0.684777735547774
+3B joint,test-time swap,shuffled,0,Time,0.672690314063918
+3B joint,retrained,shuffled,0,SpaceNew,0.7368932864736459
+3B joint,test-time swap,shuffled,0,SpaceNew,0.7723795287983466
+3B joint,retrained,shuffled,0,ObjectNew,0.7216076098248502
+3B joint,test-time swap,shuffled,0,ObjectNew,0.7063908697924736
+3B joint,retrained,shuffled,0,CharacterNew,0.750821616609321
+3B joint,test-time swap,shuffled,0,CharacterNew,0.737380065156261
+3B joint,retrained,shuffled,0,Cause,0.40682624847080456
+3B joint,test-time swap,shuffled,0,Cause,0.40522784473096596
+3B joint,retrained,shuffled,0,Goal,0.47252510329362163
+3B joint,test-time swap,shuffled,0,Goal,0.5099240715829999
+3B joint,retrained,shuffled,1,Time,0.724981705714214
+3B joint,test-time swap,shuffled,1,Time,0.6721057756968218
+3B joint,retrained,shuffled,1,SpaceNew,0.7718985716707556
+3B joint,test-time swap,shuffled,1,SpaceNew,0.7747454578221254
+3B joint,retrained,shuffled,1,ObjectNew,0.7061530349328711
+3B joint,test-time swap,shuffled,1,ObjectNew,0.7091634823309738
+3B joint,retrained,shuffled,1,CharacterNew,0.751307748554757
+3B joint,test-time swap,shuffled,1,CharacterNew,0.736316519459964
+3B joint,retrained,shuffled,1,Cause,0.4084397438428883
+3B joint,test-time swap,shuffled,1,Cause,0.4120581592039574
+3B joint,retrained,shuffled,1,Goal,0.47434702989077093
+3B joint,test-time swap,shuffled,1,Goal,0.49666454471299454
+3B joint,retrained,shuffled,2,Time,0.6826745320555015
+3B joint,test-time swap,shuffled,2,Time,0.6827892458969526
+3B joint,retrained,shuffled,2,SpaceNew,0.7572521639784024
+3B joint,test-time swap,shuffled,2,SpaceNew,0.7720942358458909
+3B joint,retrained,shuffled,2,ObjectNew,0.7414249687466132
+3B joint,test-time swap,shuffled,2,ObjectNew,0.7015594674712392
+3B joint,retrained,shuffled,2,CharacterNew,0.752986259055493
+3B joint,test-time swap,shuffled,2,CharacterNew,0.7421665940869079
+3B joint,retrained,shuffled,2,Cause,0.4236957030138949
+3B joint,test-time swap,shuffled,2,Cause,0.413131244954886
+3B joint,retrained,shuffled,2,Goal,0.5179994241709303
+3B joint,test-time swap,shuffled,2,Goal,0.5154807674803765
+3B joint,retrained,unrelated,0,Time,0.6820810472087965
+3B joint,test-time swap,unrelated,0,Time,0.6627323500594732
+3B joint,retrained,unrelated,0,SpaceNew,0.7491491090305368
+3B joint,test-time swap,unrelated,0,SpaceNew,0.7627292889460239
+3B joint,retrained,unrelated,0,ObjectNew,0.7385032214576239
+3B joint,test-time swap,unrelated,0,ObjectNew,0.68346526067361
+3B joint,retrained,unrelated,0,CharacterNew,0.7578661350751947
+3B joint,test-time swap,unrelated,0,CharacterNew,0.7290611694078434
+3B joint,retrained,unrelated,0,Cause,0.3680277157518901
+3B joint,test-time swap,unrelated,0,Cause,0.40226935863962443
+3B joint,retrained,unrelated,0,Goal,0.4935055057801772
+3B joint,test-time swap,unrelated,0,Goal,0.5036715307152673
+3B joint,retrained,unrelated,1,Time,0.7097769310510835
+3B joint,test-time swap,unrelated,1,Time,0.6761241583576629
+3B joint,retrained,unrelated,1,SpaceNew,0.8169856000585758
+3B joint,test-time swap,unrelated,1,SpaceNew,0.7817833226474178
+3B joint,retrained,unrelated,1,ObjectNew,0.7393277045167393
+3B joint,test-time swap,unrelated,1,ObjectNew,0.6880557861513589
+3B joint,retrained,unrelated,1,CharacterNew,0.7538081607225192
+3B joint,test-time swap,unrelated,1,CharacterNew,0.7311407965124804
+3B joint,retrained,unrelated,1,Cause,0.38439905953669323
+3B joint,test-time swap,unrelated,1,Cause,0.3876990866066453
+3B joint,retrained,unrelated,1,Goal,0.4293623517460894
+3B joint,test-time swap,unrelated,1,Goal,0.48908911804868727
+3B joint,retrained,unrelated,2,Time,0.6950357996008767
+3B joint,test-time swap,unrelated,2,Time,0.6911765751034501
+3B joint,retrained,unrelated,2,SpaceNew,0.7782886202091979
+3B joint,test-time swap,unrelated,2,SpaceNew,0.7739631114921404
+3B joint,retrained,unrelated,2,ObjectNew,0.70879696714097
+3B joint,test-time swap,unrelated,2,ObjectNew,0.6916816266281713
+3B joint,retrained,unrelated,2,CharacterNew,0.7663329694669133
+3B joint,test-time swap,unrelated,2,CharacterNew,0.7299120750558247
+3B joint,retrained,unrelated,2,Cause,0.3715052899614902
+3B joint,test-time swap,unrelated,2,Cause,0.3952282239215515
+3B joint,retrained,unrelated,2,Goal,0.43903914019930645
+3B joint,test-time swap,unrelated,2,Goal,0.47792289565198537
+3B joint,retrained,correct,0,Time,0.6672136819123872
+3B joint,test-time swap,correct,0,Time,0.6672136819123872
+3B joint,retrained,none,0,Time,0.7569749117285383
+3B joint,test-time swap,none,0,Time,0.688267191357345
+3B joint,retrained,correct,0,SpaceNew,0.7812226383895343
+3B joint,test-time swap,correct,0,SpaceNew,0.7812226383895343
+3B joint,retrained,none,0,SpaceNew,0.7415809974980049
+3B joint,test-time swap,none,0,SpaceNew,0.7262830101696448
+3B joint,retrained,correct,0,ObjectNew,0.7098933191494294
+3B joint,test-time swap,correct,0,ObjectNew,0.7098933191494294
+3B joint,retrained,none,0,ObjectNew,0.7402880680155022
+3B joint,test-time swap,none,0,ObjectNew,0.6850456807448413
+3B joint,retrained,correct,0,CharacterNew,0.754740419077095
+3B joint,test-time swap,correct,0,CharacterNew,0.754740419077095
+3B joint,retrained,none,0,CharacterNew,0.766325650226259
+3B joint,test-time swap,none,0,CharacterNew,0.7591355886795637
+3B joint,retrained,correct,0,Cause,0.4174532817824974
+3B joint,test-time swap,correct,0,Cause,0.4174532817824974
+3B joint,retrained,none,0,Cause,0.36616531090626625
+3B joint,test-time swap,none,0,Cause,0.41633137836841816
+3B joint,retrained,correct,0,Goal,0.5118681260133573
+3B joint,test-time swap,correct,0,Goal,0.5118681260133573
+3B joint,retrained,none,0,Goal,0.4716855950033122
+3B joint,test-time swap,none,0,Goal,0.5000185443324199

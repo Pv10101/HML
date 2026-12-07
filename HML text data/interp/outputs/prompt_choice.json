@@ -1,0 +1,5 @@
+{
+  "style": "zeroshot",
+  "decided_on": "train+dev only (test behaviour never summarised before freezing)",
+  "why": "Neither prompt passes the dev gate (>=9/12 & median>0). zeroshot dev 7/12, median +0.002 nats; fewshot dev 7/12, median +0.013. Both put ~100% mass on Yes (zeroshot) or No (fewshot) regardless of condition; fewshot's earlier apparent wording-A effect did not reverse under wording B, i.e. a response bias, not task competence. Kept the plan's original zero-shot prompt, which also keeps the subject-token state independent of the later question."
+}

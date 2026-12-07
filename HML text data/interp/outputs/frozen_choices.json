@@ -1,0 +1,19 @@
+{
+    "probe_layer":  9,
+    "probe_C":  0.001,
+    "pca4_C":  0.001,
+    "site":  "subject",
+    "sae_id":  "resid_post/layer_12_width_16k_l0_medium",
+    "sae_feature":  41,
+    "sae_sign":  -1,
+    "sae_shortlist":  [
+                          604,
+                          1567,
+                          41
+                      ],
+    "control_feature":  7217,
+    "sae_relmse_trdev":  0.0383,
+    "crosscoder_id":  "crosscoder/layer_5_9_12_15_width_65k_l0_medium",
+    "crosscoder_latent":  249,
+    "crosscoder_sign":  -1
+}

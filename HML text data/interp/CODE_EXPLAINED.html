@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Character-Shift Pilot Code</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&family=Red+Hat+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a technical reference a researcher reads beside the code
+   IDEA a lab poster: the pipeline as stations, each file a panel below
+   PICTURE the pipeline route, station by station, with files flowing and each step's key result
+   COLOUR oxford blue band, white panels, magenta for results; night #070f26
+   TYPE Red Hat Display 700 + Red Hat Text, Red Hat Mono for code
+   LAYOUT title band with the route across its full width; then one reading column of file sections, tables full width */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#121933,#e6eaf6);--mute:light-dark(#4d5878,#9ea8c6);--band:light-dark(#0b1f4b,#0b1a3f);--panel:light-dark(#f2f4fa,#0f1a3a);--line:light-dark(#d9deec,#24305a);--acc:light-dark(#e0115f,#ff4d8d);--code:light-dark(#eef1f8,#111d42)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--band);color:#fff}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,50px);margin:0 0 14px;max-width:20ch}
+.lede{font-size:17px;max-width:68ch;color:#d5dcf0;margin:0}
+.lede b{color:#fff}
+.route{list-style:none;padding:0;margin:32px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0}
+.route li{position:relative;padding:0 10px 0 0}
+.route a{display:block;color:inherit;text-decoration:none;background:#13306b;border:1px solid #2a4a8f;border-radius:10px;padding:14px 14px 12px;height:100%}
+.route a:hover,.route a:focus-visible{border-color:#ff7aa8;outline:none}
+.route li:not(:last-child)::after{content:"";position:absolute;right:-1px;top:34px;width:12px;height:3px;background:#ff7aa8}
+.st{font:500 13px "Red Hat Mono",monospace;color:#9fb4e6}
+.nm{font:700 17px/1.2 "Red Hat Display",sans-serif;margin:4px 0 8px}
+.res{font:800 clamp(22px,2.4vw,28px)/1 "Red Hat Display",sans-serif;color:#ff7aa8;white-space:nowrap}
+.rl{font-size:13px;color:#c9d3ee;margin-top:4px}
+.fl{font:13px/1.4 "Red Hat Mono",monospace;color:#9fb4e6;margin-top:10px;overflow-wrap:anywhere}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.scroll{overflow-x:auto}
+.nav .scroll{display:flex;gap:6px;padding:10px max(5vw,16px);white-space:nowrap}
+.nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:999px;border:1px solid var(--line)}
+.nav a:hover,.nav a:focus-visible{border-color:var(--acc);outline:none}
+main .wrap{max-width:980px}
+section{padding-top:40px}
+h2{font-size:clamp(26px,3vw,34px);margin:0 0 8px}
+h2 code{font-size:.8em}
+h3{font-size:20px;margin:28px 0 8px}
+.what{font-size:17px;color:var(--mute);margin:0 0 18px;max-width:70ch}
+p{max-width:72ch}
+code{font:14px "Red Hat Mono",monospace;background:var(--code);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+pre{overflow-x:auto;background:var(--code);border-radius:8px;padding:14px 16px;margin:12px 0}
+pre code{background:none;padding:0}
+.tw{overflow-x:auto;margin:10px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{text-align:left;font:600 14px "Red Hat Text",sans-serif;color:var(--mute);border-bottom:2px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:9px 10px;vertical-align:top}
+td:first-child{white-space:nowrap;font:500 14px "Red Hat Mono",monospace;color:var(--acc)}
+.num td:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.note{background:var(--panel);border-left:3px solid var(--acc);padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0;max-width:72ch}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:14px 0}
+.card{background:var(--panel);border-radius:10px;padding:14px 16px}
+.card h4{margin:0 0 6px;font:700 16px "Red Hat Display",sans-serif}
+.card p{margin:0;font-size:15px}
+ul{padding-left:20px;max-width:72ch}
+li{margin:4px 0}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:900px){.route{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:12px}.route li:nth-child(3)::after{display:none}}
+@media(max-width:600px){.route{grid-template-columns:minmax(0,1fr)}.route li{padding:0 0 10px}.route li::after{display:none}.cols{grid-template-columns:minmax(0,1fr)}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0;white-space:normal}}
+@media(prefers-reduced-motion:no-preference){.route a{transition:border-color .2s}}
+</style>
+</head>
+<body>
+<header class="band top">
+<div class="wrap">
+<h1>How the character-shift pilot code works</h1>
+<p class="lede">The pipeline asks whether Gemma 3 270M internally notices that a story's subject changed. <b>It can't answer the question out loud, but the information is in its activations</b>: a simple probe reads it perfectly, a crosscoder latent detects it, and no single SAE feature captures it. Every file is explained below, in the order the pipeline runs.</p>
+<ol class="route">
+<li><a href="#stimuli"><div class="st">stimuli.py</div><div class="nm">Build pairs</div><div class="res">48 pairs</div><div class="rl">96 stories, names never shared across splits</div><div class="fl">→ stimuli.csv</div></a></li>
+<li><a href="#step1"><div class="st">step1</div><div class="nm">Ask + cache</div><div class="res">7/12</div><div class="rl">behavior on dev: chance, gate fails</div><div class="fl">→ acts_*.npy, behavior_*.csv</div></a></li>
+<li><a href="#step2"><div class="st">step2</div><div class="nm">Probe + PCA</div><div class="res">12/12</div><div class="rl">layer-9 probe on dev</div><div class="fl">→ probe_pca_dev.csv</div></a></li>
+<li><a href="#step3"><div class="st">step3</div><div class="nm">SAE features</div><div class="res">7/12</div><div class="rl">best layer-12 feature (f41) on dev</div><div class="fl">→ sae_shortlist.csv</div></a></li>
+<li><a href="#step4"><div class="st">step4</div><div class="nm">Crosscoder</div><div class="res">11/12</div><div class="rl">latent 249 on held-out test</div><div class="fl">→ crosscoder_results.json</div></a></li>
+<li><a href="#step4b"><div class="st">step4b</div><div class="nm">Intervene</div><div class="res">2.7%</div><div class="rl">latent moves final readout; whole layer 5 moves 58%</div><div class="fl">→ crosscoder_latent_*.csv</div></a></li>
+</ol>
+</div>
+</header>
+
+<nav class="nav" aria-label="Sections"><div class="scroll">
+<a href="#metric">Pair accuracy</a><a href="#download">download_assets</a><a href="#common">common</a><a href="#stimuli">stimuli</a><a href="#step1">step1</a><a href="#step2">step2</a><a href="#checksae">check_sae_fit</a><a href="#step3">step3</a><a href="#step4">step4</a><a href="#step4b">step4b</a><a href="#files">Output files</a><a href="#caveats">Caveats</a>
+</div></nav>
+
+<main class="band"><div class="wrap">
+
+<section id="metric">
+<h2>One idea runs through every script: pair accuracy</h2>
+<p class="what">Each pair has a <b>shift</b> story and a <b>no-shift</b> story whose second sentence is word-for-word identical. Any method (the model's answer, a probe, an SAE feature) gives every story a score. A pair counts as correct when the shift story scores higher than its matched no-shift story.</p>
+<div class="tw"><table class="stack"><thead><tr><th>Condition</th><th>Prior sentence</th><th>Target sentence</th></tr></thead><tbody>
+<tr><td>shift</td><td><b>Maya</b> stood with Lily by Lily's locker.</td><td><b>Lily</b> checked the time.</td></tr>
+<tr><td>no shift</td><td><b>Lily</b> stood with Maya by Lily's locker.</td><td><b>Lily</b> checked the time.</td></tr>
+</tbody></table></div>
+<p>Train has 24 pairs (constructions C1–C4), dev 12 (C5–C6) and test 12 (C7–C8). Guessing scores about half, and one dev or test pair is 8.3 points. C6 and C8 mention the non-subject first, so anything that only tracks "who was named first" gets them backwards.</p>
+</section>
+
+<section id="download">
+<h2><code>download_assets.py</code>: fetch the model and SAE</h2>
+<p class="what">Run once. It downloads the files to the Hugging Face cache (<code>~/.cache/huggingface</code>), and every later script loads them from there.</p>
+<div class="tw"><table class="stack"><thead><tr><th>Line</th><th>What it does</th></tr></thead><tbody>
+<tr><td>1</td><td><code>snapshot_download</code> gets many files from a repository; <code>hf_hub_download</code> gets one file.</td></tr>
+<tr><td>3–5</td><td>Names the model repository, the Gemma Scope repository, and the SAE: layer 12, 16k features, "medium" sparsity.</td></tr>
+<tr><td>8</td><td>Downloads only the model files that are needed: configs (<code>*.json</code>), weights (<code>*.safetensors</code>), the tokenizer, and the chat template (<code>*.jinja</code>).</td></tr>
+<tr><td>10–11</td><td>Downloads the SAE's <code>config.json</code> and <code>params.safetensors</code>. The crosscoder is downloaded later by <code>step4_crosscoder.py</code>.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="common">
+<h2><code>common.py</code>: the shared toolbox</h2>
+<p class="what">Every step imports from here: paths, the question wording, prompt building, locating the subject token, reading and editing activations, the SAE, and cost logging.</p>
+
+<h3>Setup (lines 1–28)</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Line</th><th>What it does</th></tr></thead><tbody>
+<tr><td>9</td><td>Silences a Windows-only Hugging Face warning about symlinks.</td></tr>
+<tr><td>17–19</td><td><code>ROOT</code> is the <code>interp/</code> folder and <code>OUT</code> is <code>interp/outputs/</code>, created if it's missing.</td></tr>
+<tr><td>21–23</td><td>The model repository, the SAE repository and the SAE ID.</td></tr>
+<tr><td>24</td><td><code>CACHE_LAYERS = (5, 9, 12, 15)</code>: the four of the model's 18 layers that are saved and analysed, spread from early to late.</td></tr>
+<tr><td>25</td><td><code>SAE_LAYER = 12</code>: the layer the SAE was trained on.</td></tr>
+<tr><td>27</td><td><code>torch.manual_seed(0)</code>: fixes randomness so runs repeat exactly.</td></tr>
+<tr><td>28</td><td><code>set_grad_enabled(False)</code>: nothing is trained in PyTorch, so gradient tracking is switched off to save memory and time.</td></tr>
+</tbody></table></div>
+
+<h3>The question (lines 30–38)</h3>
+<p>Two wordings of the same question, with <b>opposite</b> correct answers. If a prompt always says "Yes", it scores well on one wording and badly on the other, which exposes a response bias.</p>
+<pre><code>WORDINGS = {
+    "A_change": "Did the subject change from the first sentence to the second?",  # shift → Yes
+    "B_same":   "Did the two sentences have the same subject?",                   # shift → No
+}
+WORDING_SIGN = {"A_change": +1, "B_same": -1}</code></pre>
+<p><code>user_text</code> joins the story and the question: <code>"{prior} {target}\n\n{question} Answer Yes or No."</code></p>
+
+<h3>Loading the model (lines 41–63)</h3>
+<ul>
+<li><b><code>load_model</code></b> loads the model and tokenizer once and keeps them in the globals <code>_MODEL</code> and <code>_TOK</code>, so later calls reuse them. It uses full 32-bit precision on the CPU and <code>.eval()</code> switches off training-only behaviour such as dropout.</li>
+<li><b><code>decoder_layers</code></b> finds the list of 18 transformer blocks. Depending on the transformers version, Gemma 3 may be wrapped as <code>model.model.layers</code> or <code>model.language_model.layers</code>, so it searches for whichever exists.</li>
+</ul>
+
+<h3>Prompts (lines 66–102)</h3>
+<ul>
+<li><b><code>FEWSHOT_DEMOS</code></b>: four solved examples, one from each training construction C1–C4. <code>True</code> means the subject changed.</li>
+<li><b><code>prompt_style</code></b>: uses the environment variable <code>PILOT_PROMPT_STYLE</code> if set, otherwise the frozen choice in <code>prompt_choice.json</code>, otherwise <code>"zeroshot"</code>.</li>
+<li><b><code>chat_messages</code></b>: for few-shot, it adds each demo as a user question plus the correct assistant answer, flipping the answer for wording B with <code>WORDING_SIGN</code>. The real question goes last.</li>
+<li><b><code>build_prompt</code></b>: <code>apply_chat_template(..., add_generation_prompt=True)</code> wraps the messages in Gemma's chat format and ends with the start of the model's turn, so the <b>next token</b> is the answer. <code>return_offsets_mapping=True</code> gives each token's character span, used to find the subject name. <code>add_special_tokens=False</code> is there because the template already contains the start-of-text token.</li>
+</ul>
+
+<h3>Finding the subject token (lines 105–118)</h3>
+<ul>
+<li><b><code>token_index_for_char</code></b> returns the token that covers a given character position.</li>
+<li><b><code>subject_token_index</code></b> finds the story with <code>rindex</code> (its last occurrence, which skips the few-shot demos), jumps past the prior sentence and the space, finds the name inside the target sentence (which handles "Later, Lily…" and "The next day, Lily…"), and returns the token holding the name's last character.</li>
+</ul>
+
+<h3>Yes/No scoring (lines 121–125, 151–153)</h3>
+<ul>
+<li><b><code>yes_no_ids</code></b> gets the token IDs for "Yes" and "No" and asserts each is exactly one token.</li>
+<li><b><code>yes_no_gap</code></b> turns the scores into log-probabilities with <code>log_softmax</code>, then returns <b>gap</b> = log P(Yes) − log P(No) in nats (positive means it leans Yes) and <b>mass</b> = P(Yes) + P(No). Mass near 1 means the model really is answering Yes or No.</li>
+</ul>
+
+<h3><code>residual_hooks</code> (lines 128–148): read and edit activations</h3>
+<p>The core tool for both caching and patching. A <b>forward hook</b> is a function PyTorch calls right after a layer computes its output.</p>
+<div class="tw"><table class="stack"><thead><tr><th>Line</th><th>What it does</th></tr></thead><tbody>
+<tr><td>132</td><td>Hooks every layer that needs to be read (<code>layers</code>) or edited (<code>edits</code>).</td></tr>
+<tr><td>134</td><td><code>L=L</code> fixes each hook to its own layer number. Without it, every hook would see the loop's last value (Python's late-binding closures).</td></tr>
+<tr><td>135</td><td>A layer may return a tuple; element 0 is the hidden state, <code>[batch, tokens, 640]</code>.</td></tr>
+<tr><td>136–137</td><td>If an edit function is given for this layer, it replaces the hidden state.</td></tr>
+<tr><td>138–139</td><td>If capturing, stores a copy of <code>h[0]</code> (the single story), shaped <code>[tokens, 640]</code>.</td></tr>
+<tr><td>140–142</td><td>Returns the output, edited or not. <b>Later layers receive the edited state</b>, which is what makes patching work.</td></tr>
+<tr><td>144–148</td><td><code>try/finally</code> always removes the hooks afterwards, even after an error.</td></tr>
+</tbody></table></div>
+<p>The output of layer <i>L</i> equals <code>hidden_states[L+1]</code>, the convention Gemma Scope uses. <a href="#checksae"><code>check_sae_fit.py</code></a> verifies this.</p>
+
+<h3><code>JumpReLUSAE</code> (lines 156–170): the sparse autoencoder</h3>
+<p>The SAE rewrites a 640-number activation as 16,384 features, most of them zero, in the hope that each feature means one interpretable thing.</p>
+<pre><code>encode:  pre = x @ w_enc + b_enc            # [640] → [16384]
+         f   = pre * (pre &gt; threshold)      # JumpReLU: below the feature's threshold → 0
+decode:  x̂   = f @ w_dec + b_dec            # [16384] → [640]</code></pre>
+
+<h3>Cost tracking (lines 173–198)</h3>
+<ul>
+<li><b><code>Meter</code></b>, used as <code>with Meter("name"):</code>, records wall time and peak memory. <code>peak_wset</code> is Windows' peak working set; other systems fall back to current memory (<code>rss</code>).</li>
+<li><b><code>log_cost</code></b> reads <code>costs.json</code>, adds or overwrites the entry, and writes the file back.</li>
+<li><b><code>pair_accuracy</code></b> is a small helper that counts how many shift scores beat their no-shift partner.</li>
+</ul>
+</section>
+
+<section id="stimuli">
+<h2><code>stimuli.py</code>: building the 48 matched pairs</h2>
+<p class="what">It generates every story from templates so the two members of a pair differ only in which name is the subject, then checks that token positions line up exactly.</p>
+
+<h3><code>CONSTRUCTIONS</code> (lines 7–40)</h3>
+<p>Eight sentence templates. In <code>prior</code>, <code>{S}</code> is the grammatical subject, <code>{N}</code> the other person, <code>{T}</code> the target person in the possessive ("T's locker") and <code>{x}</code> an object. <code>target</code> is <code>{T} {p}</code>, where <code>{p}</code> is an action. Each template has six objects and six actions, which gives six pairs. <code>split</code> sends the construction to train, dev or test.</p>
+
+<h3><code>NAME_POOLS</code> and <code>name_pairs</code> (lines 42–58)</h3>
+<p>Each split has its own names, so a test score can't come from memorising that "Leo is usually a shift". <code>name_pairs</code> walks through the pool producing (other, target) pairs, and lines 55–56 make sure a pair never uses the same name twice.</p>
+
+<h3><code>build</code> (lines 61–77)</h3>
+<ul>
+<li><b>Lines 63–67:</b> the second construction in a split starts three names further on (offset 0, then 3), which varies the pairings.</li>
+<li><b>Line 69:</b> the target sentence. It is the same for both members of the pair.</li>
+<li><b>Line 71:</b> the two conditions swap the subject:
+<ul><li>shift: <code>S = other</code>, <code>N = target</code> → "<b>Maya</b> stood with Lily by Lily's locker."</li>
+<li>no shift: <code>S = target</code>, <code>N = other</code> → "<b>Lily</b> stood with Maya by Lily's locker."</li></ul>
+<code>T</code> is the target in both, so the possessive is identical.</li>
+<li><b>Lines 73–76:</b> one row per story. <code>label</code> is 1 for shift and 0 for no shift. <code>first_mentioned</code> is the earliest name in the prior sentence.</li>
+</ul>
+
+<h3><code>check_alignment</code> (lines 80–99)</h3>
+<ul>
+<li>Every name must be <b>one token</b>, with and without a leading space ("Lily" and " Lily").</li>
+<li>Both stories in a pair must have the <b>same length</b> and the subject at the <b>same token position</b>, and the token there must decode to the name.</li>
+</ul>
+
+<h3>Main block (lines 102–112)</h3>
+<p>It asserts 96 stories in 48 pairs. It asserts that the target is the <b>last name mentioned</b> in the prior sentence, so "most recent name" is the same in both conditions and can't be a shortcut. It then saves <code>stimuli.csv</code>, prints examples and runs the alignment check.</p>
+</section>
+
+<section id="step1">
+<h2><code>step1_behavior_and_cache.py</code>: ask the model, save its state</h2>
+<p class="what">Run as <code>step1_behavior_and_cache.py zeroshot</code> or <code>fewshot</code>. It measures the model's Yes/No answers, the behavior, and caches activations at four layers for the next steps.</p>
+
+<h3><code>run(style)</code> (lines 13–50)</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Line</th><th>What it does</th></tr></thead><tbody>
+<tr><td>14–16</td><td>Loads the 96 stories, the model, and the token IDs for Yes and No.</td></tr>
+<tr><td>17</td><td><code>n</code> = 96 stories, <code>L</code> = 4 layers, <code>d</code> = 640 numbers per token. The <code>hasattr</code> check handles two config layouts.</td></tr>
+<tr><td>18</td><td><code>subj</code>: an empty 96 × 4 × 640 array for the activation <b>at the target subject's name</b> under wording A.</td></tr>
+<tr><td>19</td><td><code>subjB</code>: the same under wording B, kept as a check.</td></tr>
+<tr><td>20</td><td><code>final</code>: one array per wording for the <b>last token</b>, where the model is about to answer.</td></tr>
+<tr><td>22</td><td><code>Meter</code> times the block and records peak RAM in <code>costs.json</code>.</td></tr>
+<tr><td>26–28</td><td>For each wording: builds the chat prompt and finds the subject token's position.</td></tr>
+<tr><td>29–31</td><td>Runs the model with hooks on layers 5, 9, 12 and 15. <code>.logits[0, -1]</code> keeps the scores for the next token.</td></tr>
+<tr><td>32–34</td><td>Stores the Yes/No <b>gap</b>, the <b>mass</b>, the subject position and the prompt length.</td></tr>
+<tr><td>35</td><td>Stacks the subject-token activation from the four layers into 4 × 640.</td></tr>
+<tr><td>36</td><td>The same at the final token (<code>-1</code>).</td></tr>
+<tr><td>37–38</td><td><b>Sanity check.</b> The model is causal: a token sees only earlier tokens. The name comes before the question, so its activation must be identical under both wordings. This only holds zero-shot, because few-shot adds different demos earlier in the prompt.</td></tr>
+<tr><td>39–41</td><td>Saves the wording-A and wording-B subject states and the behavior record.</td></tr>
+<tr><td>44–49</td><td>Writes <code>acts_subject_*.npy</code>, <code>acts_subjectB_*.npy</code>, <code>acts_final_*_*.npy</code> and <code>behavior_rows_*.csv</code>.</td></tr>
+</tbody></table></div>
+
+<h3><code>pair_table</code> (lines 53–61): stories into pairs</h3>
+<ul>
+<li><code>dA</code> = shift gap − no-shift gap under wording A. It should be <b>positive</b>.</li>
+<li><code>dB</code> = the same under wording B. It should be <b>negative</b>.</li>
+<li><code>d_combined = (dA − dB) / 2</code>. A fixed "always Yes" bias adds the same amount to both and cancels out. This is what exposed the few-shot prompt's apparent 10/12 as a bias.</li>
+<li>Line 60 gets the construction from the pair ID: <code>C1_with_loc_p0</code> → <code>C1_with_loc</code>.</li>
+</ul>
+
+<h3><code>summarize</code> and the main block (lines 64–88)</h3>
+<p><code>summarize</code> counts the correct pairs per split (<code>dA &gt; 0</code>, <code>dB &lt; 0</code>, <code>d_combined &gt; 0</code>) and their medians. The main block prints train and dev only, the average answer mass, and the <b>dev gate</b>: behavior passes only with at least 9/12 dev pairs <b>and</b> a median above 0. Both prompts got 7/12, so both <b>fail</b>. The zero-shot model says "Yes" about 99% of the time and the few-shot model says "No" about 99% of the time.</p>
+</section>
+
+<section id="step2">
+<h2><code>step2_probe_pca.py</code>: can a simple classifier read "shift"?</h2>
+<p class="what">It trains three kinds of linear readout on the cached activations, at each of the 4 layers and 2 positions, chooses settings using training data only, and scores them on dev.</p>
+
+<h3>Imports and <code>CS</code> (lines 1–14)</h3>
+<p><code>PCA</code> compresses 640 numbers to a few main directions. <code>LogisticRegression</code> is the probe: a linear classifier with one weight per dimension. <code>StandardScaler</code> rescales each dimension to mean 0 and spread 1. <code>make_pipeline</code> chains them.</p>
+<pre><code>CS = [0.001, 0.01, 0.1, 1.0]</code></pre>
+<p><code>CS</code> lists the <b>candidate values of C</b>, logistic regression's regularization setting. In scikit-learn, C is the <b>inverse</b> of regularization strength:</p>
+<div class="tw"><table class="num"><thead><tr><th>C</th><th>Regularization</th><th>Effect</th></tr></thead><tbody>
+<tr><td>0.001</td><td>very strong</td><td>weights pushed hard to zero, so only a simple, broad pattern fits</td></tr>
+<tr><td>0.01</td><td>strong</td><td></td></tr>
+<tr><td>0.1</td><td>moderate</td><td></td></tr>
+<tr><td>1.0</td><td>weak</td><td>weights can grow large and fit fine details, including noise</td></tr>
+</tbody></table></div>
+<p>There are 48 training stories but 640 dimensions. With weak regularization, the probe could separate the training stories by memorising quirks such as particular names. Almost every probe chose <b>C = 0.001</b>, which fits the finding that the signal is simple and close to one direction.</p>
+
+<h3>The functions (lines 17–59)</h3>
+<div class="cols">
+<div class="card"><h4><code>load</code></h4><p>Loads the stimuli and two <b>sites</b>: <code>"subject"</code> (the state at the target name) and <code>"final"</code> (the last token, wording A only).</p></div>
+<div class="card"><h4><code>pair_acc</code></h4><p>Pivots the scores into one row per pair with shift and noshift columns, and counts the pairs where shift &gt; noshift.</p></div>
+<div class="card"><h4><code>make</code></h4><p><code>"probe"</code>: scale, then logistic regression on all 640 dimensions. <code>"pca4"</code>: PCA down to 4 directions, scale, then logistic regression. That tests whether the signal sits in the dominant directions.</p></div>
+<div class="card"><h4><code>fit_score</code></h4><p><code>"meandiff"</code> needs no learning: <code>d</code> = mean shift activation − mean no-shift activation on train, and the score is <code>X @ d</code>. Otherwise it fits on train and returns <code>decision_function</code> for every story.</p></div>
+</div>
+
+<h3><code>choose_C</code>: leave-one-construction-out (lines 47–59)</h3>
+<p>For each C in <code>CS</code>: train on three of the four training constructions, score the fourth, repeat for all four, and add up the correct pairs (out of 24, the <code>train_loco</code> column). The C with the most hits wins. The comparison is a strict <code>&gt;</code> and <code>CS</code> runs from small to large, so <b>ties go to the stronger regularization</b>, which is why 0.001 appears almost everywhere. Holding out a whole construction tests whether the probe works on sentence templates it has never seen.</p>
+
+<h3><code>main</code> (lines 62–103)</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Line</th><th>What it does</th></tr></thead><tbody>
+<tr><td>64–65</td><td><code>y</code> is 1 for shift and 0 for no shift. Masks for train and dev; test is never touched.</td></tr>
+<tr><td>68–71</td><td>Loops over 2 sites × 4 layers × 3 methods, 24 experiments. <code>X = A[:, li, :]</code> is 96 × 640 for one layer.</td></tr>
+<tr><td>72–76</td><td>Picks C (except for meandiff), trains on all training data and scores every story.</td></tr>
+<tr><td>77–80</td><td>Dev pair accuracy, overall and per construction: C5 (passive) and C6 (the order-flip trap).</td></tr>
+<tr><td>81–86</td><td>Records the row, including <code>dev_median_margin</code> (the typical shift − no-shift gap) and, for PCA, the variance its 4 components explain (72% at layer 9).</td></tr>
+<tr><td>88–91</td><td>Saves <code>probe_pca_dev.csv</code> and prints it.</td></tr>
+<tr><td>93–95</td><td><b>Freezes the layer.</b> Among subject-token probes it sorts by dev hits, then median margin, then prefers layer 12 on an exact tie. Layers 5, 9, 12 and 15 all scored 12/12; layer 9 had the largest margin (1.146).</td></tr>
+<tr><td>96–102</td><td>Merges <code>probe_layer</code>, <code>probe_C</code>, <code>pca4_C</code> and <code>site</code> into <code>frozen_choices.json</code>, keeping entries written by later steps.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="checksae">
+<h2><code>check_sae_fit.py</code>: which layer index does the SAE expect?</h2>
+<p class="what">Hugging Face's <code>hidden_states</code> holds 19 tensors: <code>hs[0]</code> is the embeddings and <code>hs[L+1]</code> is the output of layer L. An SAE applied one layer off gives nonsense, so this script tests both candidates.</p>
+<div class="tw"><table class="stack"><thead><tr><th>Line</th><th>What it does</th></tr></thead><tbody>
+<tr><td>5–7</td><td>A natural story passage, unrelated to the stimuli.</td></tr>
+<tr><td>11–13</td><td>Two versions of it: chat-formatted and plain.</td></tr>
+<tr><td>15–17</td><td>Runs the model, collects all hidden states, and tries <code>hs[13]</code> (layer 12's output) and <code>hs[12]</code> (layer 11's).</td></tr>
+<tr><td>18</td><td><code>h[1:]</code> drops the start-of-text token, whose activation is unusually large.</td></tr>
+<tr><td>21</td><td><b>relMSE</b>: reconstruction error as a fraction of the activation's size. 0.026 means 2.6%.</td></tr>
+<tr><td>22</td><td><b>cos</b>: cosine similarity between original and reconstruction (1.0 is perfect).</td></tr>
+<tr><td>23</td><td><b>FVU</b>, fraction of variance unexplained: error measured against how much tokens differ from each other. Stricter than relMSE.</td></tr>
+<tr><td>25</td><td><b>L0</b>: the average number of active features per token, about 55.</td></tr>
+</tbody></table></div>
+<p><code>hs[13]</code> gives the low error, confirming that "the output of layer 12" is the right place to hook.</p>
+</section>
+
+<section id="step3">
+<h2><code>step3_sae.py</code>: is there one SAE feature for "shift"?</h2>
+<p class="what">It encodes the layer-12 subject-token activations into 16,384 SAE features, measures how much of the shift signal the SAE keeps, shortlists the most consistent features on train, picks one on dev, and inspects which words it responds to.</p>
+
+<h3>SAE quality and signal kept (lines 12–48)</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Line</th><th>What it does</th></tr></thead><tbody>
+<tr><td>12</td><td><code>LI = 2</code>: the position of layer 12 in <code>CACHE_LAYERS</code>.</td></tr>
+<tr><td>15–18</td><td><code>paired</code>: for any per-story value, returns shift − no-shift for each pair.</td></tr>
+<tr><td>24</td><td><code>X</code>: layer-12 subject-token activations, 96 × 640.</td></tr>
+<tr><td>27–29</td><td>Loads the SAE. <code>F</code> is the features, 96 × 16384, and <code>R</code> the reconstruction.</td></tr>
+<tr><td>30–36</td><td>Quality on non-test stories: FVU across stories, median relMSE (0.038, saved as <code>sae_relmse_trdev</code>), and L0.</td></tr>
+<tr><td>39–40</td><td><code>dvec</code>: the train mean-difference direction, scaled to length 1.</td></tr>
+<tr><td>41–44</td><td>Projects onto <code>dvec</code>: the original <code>x</code> gets <b>12/12</b> dev pairs, the reconstruction <code>x̂</code> <b>9/12</b>, and the error <code>x − x̂</code> <b>12/12</b>. The signal is mostly in what the SAE <b>drops</b>.</td></tr>
+<tr><td>45–48</td><td>Share of signal kept: <code>(recon · original) / (original · original)</code> over the train pair differences, about <b>0.30</b>.</td></tr>
+</tbody></table></div>
+
+<h3>Shortlist and choice (lines 50–70)</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Line</th><th>What it does</th></tr></thead><tbody>
+<tr><td>51</td><td><code>D</code>: 24 train pairs × 16,384 features, each feature's shift − no-shift difference.</td></tr>
+<tr><td>52–53</td><td><code>pos</code>/<code>neg</code> count pairs where the feature goes up or down (silent-in-both counts as neither). <b>consistency</b> = |pos − neg|; 24 means it always moves the same way.</td></tr>
+<tr><td>54</td><td><b>effect</b> = |mean| / standard deviation, a signal-to-noise measure.</td></tr>
+<tr><td>55–56</td><td><code>np.lexsort</code> sorts by its <i>last</i> key first: consistency, with effect breaking ties. The top 3 are <b>604, 1567 and 41</b>.</td></tr>
+<tr><td>59</td><td><code>sign</code>: +1 if the feature rises for shift stories, −1 if it falls. f41's sign is −1.</td></tr>
+<tr><td>60–66</td><td>Dev evaluation: hits, ties (feature silent in both, so it can't decide), median difference, and how often it is active.</td></tr>
+<tr><td>69–70</td><td>Most dev hits, then larger median, picks <b>f41</b> at 7/12.</td></tr>
+<tr><td>72–74</td><td><b>Control feature</b>, a matched placebo: active in over 30% of train stories, unrelated to shift (|pos − neg| ≤ 4), with an activation rate closest to f41's. Result: f7217.</td></tr>
+<tr><td>76–82</td><td>Saves <code>sae_shortlist.csv</code> and adds the SAE choices to <code>frozen_choices.json</code>.</td></tr>
+</tbody></table></div>
+
+<h3><code>inspect</code> (lines 87–113): what does the feature respond to?</h3>
+<p>It re-runs the model on every train and dev story, captures layer 12 at <b>every</b> token and encodes the three shortlisted features. Each story token is labelled <code>target_subject</code> (the name in sentence 2), <code>name_T</code> (that name in sentence 1), <code>name_O</code> (the other person) or <code>other</code>. It saves <code>sae_token_acts_trdev.csv</code> and prints averages per kind and condition plus the 15 strongest tokens. This is how f41 turned out to respond mostly to opening words like "At" and "Together", f1567 to whoever was mentioned first, and f604 to sentence-initial names.</p>
+</section>
+
+<section id="step4">
+<h2><code>step4_crosscoder.py</code>: the same search with a crosscoder</h2>
+<p class="what">A crosscoder is an SAE that spans layers 5, 9, 12 and 15 at once, so it can capture features spread across layers. This script loads it, checks it, shortlists latents the same way as step 3, freezes one, and tests it once on the held-out split.</p>
+
+<h3><code>CrossCoder</code> (lines 22–40)</h3>
+<ul>
+<li><b>Line 24</b> loads four shards, one per layer. Each has <code>w_enc</code> [640 × 16384] (its latents read <b>one</b> layer), <code>b_enc</code>, <code>threshold</code>, and <code>w_dec</code> [16384 × 4 × 640] (each latent writes to <b>all four</b> layers). That makes 65,536 latents; latent <code>j</code> is in shard <code>j // 16384</code>, so latent 249 reads from layer 5.</li>
+<li><b><code>encode</code></b> applies each shard's JumpReLU to its own layer and joins the results, giving [N × 65536].</li>
+<li><b><code>decode</code></b> uses <code>einsum("nf,fld-&gt;nld")</code> to rebuild all four layers from each shard, sums the shards and adds the biases, giving [N × 4 × 640].</li>
+<li><b><code>dec_norms(j)</code></b>: how strongly latent j writes into each layer. Latent 249: <b>0.77 / 0.30 / 0.15 / 0.15</b>.</li>
+</ul>
+
+<h3><code>check_recon</code> (lines 43–58)</h3>
+<p>Runs a prose passage, reports the reconstruction error per layer (1–5%) and L0 (about 49), and prints a 4 × 4 table of decoder strength from each shard into each layer. Latents that read later layers write nothing to earlier ones.</p>
+
+<h3><code>main</code> (lines 66–119)</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Line</th><th>What it does</th></tr></thead><tbody>
+<tr><td>68–70</td><td><code>A</code>: subject-token activations at all four layers, 96 × 4 × 640. Masks for train, dev and test.</td></tr>
+<tr><td>74–83</td><td>Encodes and decodes every story, then reports the share of the shift signal the reconstruction keeps at each layer.</td></tr>
+<tr><td>84–99</td><td>Step 3's shortlist procedure over all 65,536 latents. <code>enc_layer</code> records which layer each reads. The best on dev is <b>latent 249</b>, 12/12.</td></tr>
+<tr><td>101–105</td><td>Freezes <code>crosscoder_id</code>, <code>crosscoder_latent</code> and <code>crosscoder_sign</code> in <code>frozen_choices.json</code>.</td></tr>
+<tr><td>106–108</td><td><b>One-shot test</b> on the held-out pairs: <b>11/12</b> (C7 6/6, C8 5/6), so it survives the order-flip trap.</td></tr>
+<tr><td>111–117</td><td>Comparison probe: all four layers joined into 2,560 numbers, C chosen with step 2's <code>choose_C</code>, then dev and test accuracy (12/12 on both).</td></tr>
+<tr><td>118–119</td><td>Writes the shortlist, the frozen latent and its test score to <code>crosscoder_results.json</code>.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="step4b">
+<h2><code>step4b_crosscoder_latent.py</code>: what does latent 249 do?</h2>
+<p class="what">Part 1 checks which tokens fire the latent. Part 2 changes the latent to the value it has in the other story of the pair and measures whether later layers and the answer move.</p>
+
+<h3>Setup (lines 14–42)</h3>
+<div class="tw"><table class="stack"><thead><tr><th>Line</th><th>What it does</th></tr></thead><tbody>
+<tr><td>12</td><td>Imports <code>CrossCoder</code> from <code>step4_crosscoder</code>.</td></tr>
+<tr><td>19–21</td><td>Reads the frozen latent (249, sign −1) and its shard (0, so layer 5).</td></tr>
+<tr><td>23–24</td><td>Loads the cached subject-token and final-token activations.</td></tr>
+<tr><td>27–30</td><td><b>Readout directions.</b> <code>U[L]</code> is the train mean-difference direction at the subject token for each layer; <code>uf</code> is the same at the final token, layer 15. Projecting a state onto them gives a single "how shift-like" number.</td></tr>
+<tr><td>36–38</td><td><code>act(x)</code> computes only latent 249 from a layer-5 state, using one column of <code>w_enc</code>.</td></tr>
+<tr><td>40</td><td><code>dec</code>: latent 249's decoder vector into layer 5, the direction it writes.</td></tr>
+</tbody></table></div>
+
+<h3>Part 1: token inspection (lines 44–68)</h3>
+<p>For all 96 stories it captures layer 5 at every token and labels each one <code>target_subject</code>, <code>prior_subject</code>, <code>prior_nonsubject_name</code> or <code>other</code>. Result: mean activation <b>187.9</b> on the target subject when the subject continues versus <b>74.0</b> after a shift, and almost nothing elsewhere. It is a continuing-subject detector.</p>
+
+<h3>Part 2: intervention (lines 70–131)</h3>
+<ul>
+<li><b><code>run(i, edit)</code></b> runs one story under both wordings. It optionally installs an edit on <b>layer 5 at the subject token</b> and records the answer gap, the subject token's projection onto <code>U[9]</code>, <code>U[12]</code> and <code>U[15]</code>, and the final token's projection onto <code>uf</code>. <code>answer = (gapA − gapB) / 2</code>, as in step 1.</li>
+<li><b><code>add</code> / <code>put</code></b>: add a vector to the subject token's state, or replace the state entirely.</li>
+<li><b>Each pair runs in both directions</b>: the shift story receives the no-shift story's value, and the other way round. The edited story is the recipient; the one copied from is the donor.</li>
+</ul>
+<div class="tw"><table class="stack"><thead><tr><th>Intervention</th><th>What it changes</th><th>Role</th></tr></thead><tbody>
+<tr><td>latent</td><td>adds <code>delta = (donor's latent − recipient's) × dec</code>, changing only latent 249</td><td>the test</td></tr>
+<tr><td>whole5</td><td>replaces the whole layer-5 subject state with the donor's</td><td>upper bound</td></tr>
+<tr><td>rand5</td><td>adds a random vector with the same length as <code>delta</code></td><td>placebo</td></tr>
+</tbody></table></div>
+<p>For each readout, <b><code>effect</code></b> is signed so positive means it moved in the predicted direction. <b><code>frac_to_donor</code></b> = (edited − baseline) / (donor − baseline): 0 means nothing changed and 1 means it became the donor's value. The summary shows <code>whole5</code> moving the final-token readout <b>58%</b> of the way, <code>latent</code> only <b>2.7%</b> (though in the right direction 96% of the time), and <code>rand5</code> about 1%. Latent 249 detects the shift well but on its own barely causes anything downstream.</p>
+</section>
+
+<section id="files">
+<h2>Output files and where they come from</h2>
+<div class="tw"><table class="stack"><thead><tr><th>File</th><th>Written by</th><th>Contents</th></tr></thead><tbody>
+<tr><td>stimuli.csv</td><td>stimuli.py</td><td>96 stories: pair, split, condition, label, sentences, names</td></tr>
+<tr><td>acts_subject_*.npy</td><td>step1</td><td>96 × 4 × 640 subject-token activations, wording A (<code>subjectB</code>: wording B)</td></tr>
+<tr><td>acts_final_*_*.npy</td><td>step1</td><td>96 × 4 × 640 final-token activations, one file per wording</td></tr>
+<tr><td>behavior_rows_*.csv</td><td>step1</td><td>per story: Yes/No gap and mass for each wording</td></tr>
+<tr><td>behavior_pairs_*.csv</td><td>step1</td><td>per pair: dA, dB, d_combined</td></tr>
+<tr><td>prompt_choice.json</td><td>no current script (made after step 1)</td><td>frozen prompt style (zeroshot) and why</td></tr>
+<tr><td>probe_pca_dev.csv</td><td>step2</td><td>dev accuracy for every site × layer × method</td></tr>
+<tr><td>sae_shortlist.csv</td><td>step3</td><td>the three shortlisted SAE features with train and dev scores</td></tr>
+<tr><td>sae_token_acts_trdev.csv</td><td>step3</td><td>shortlisted feature activations on every story token</td></tr>
+<tr><td>crosscoder_results.json</td><td>step4</td><td>three-latent shortlist, frozen latent, test score</td></tr>
+<tr><td>crosscoder_latent_token_acts.csv</td><td>step4b</td><td>latent 249 on every story token</td></tr>
+<tr><td>crosscoder_latent_patching.csv</td><td>step4b</td><td>every intervention × readout, with effect and frac_to_donor</td></tr>
+<tr><td>frozen_choices.json</td><td>steps 2, 3, 4</td><td>each step's frozen choice, merged</td></tr>
+<tr><td>costs.json</td><td>common.Meter</td><td>seconds and peak memory per stage</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="caveats">
+<h2>Things to know when reading the code</h2>
+<ul>
+<li><b>The layer tie-break is loose.</b> Step 2 compares probe margins across layers, but each layer's probe is trained separately, so their scores aren't on exactly the same scale. Layer 9 beat layer 5 by 1.146 to 1.094; four layers scored 12/12.</li>
+<li><b>The final-token site uses wording A only.</b> Step 2 loads <code>acts_final_A_change_*</code>, so the final-token probes never see wording B.</li>
+<li><b>Few-shot breaks the wording check.</b> Step 1's identical-subject-state assertion only runs zero-shot, because few-shot demos differ between wordings.</li>
+<li><b>Dev has 12 pairs.</b> 10/12 versus 9/12 is inconclusive; the per-construction columns say more than the totals.</li>
+</ul>
+</section>
+
+<footer><p>Line numbers refer to the files in <code>interp/</code> as of 6 December 2026, after the crosscoder scripts were renamed to step4 and step4b.</p></footer>
+</div></main>
+</body>
+</html>

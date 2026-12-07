@@ -1,0 +1,97 @@
+pair_id,construction,split,condition,label,prior,target,target_subject,other,prior_subject,first_mentioned
+C1_with_loc_p0,C1_with_loc,train,shift,1,Maya stood with Lily by Lily's locker.,Lily checked the time.,Lily,Maya,Maya,Maya
+C1_with_loc_p0,C1_with_loc,train,noshift,0,Lily stood with Maya by Lily's locker.,Lily checked the time.,Lily,Maya,Lily,Lily
+C1_with_loc_p1,C1_with_loc,train,shift,1,Lily stood with Emma by Emma's desk.,Emma looked up.,Emma,Lily,Lily,Lily
+C1_with_loc_p1,C1_with_loc,train,noshift,0,Emma stood with Lily by Emma's desk.,Emma looked up.,Emma,Lily,Emma,Emma
+C1_with_loc_p2,C1_with_loc,train,shift,1,Emma stood with Jack by Jack's bike.,Jack yawned loudly.,Jack,Emma,Emma,Emma
+C1_with_loc_p2,C1_with_loc,train,noshift,0,Jack stood with Emma by Jack's bike.,Jack yawned loudly.,Jack,Emma,Jack,Jack
+C1_with_loc_p3,C1_with_loc,train,shift,1,Jack stood with Sam by Sam's car.,Sam fixed a shoelace.,Sam,Jack,Jack,Jack
+C1_with_loc_p3,C1_with_loc,train,noshift,0,Sam stood with Jack by Sam's car.,Sam fixed a shoelace.,Sam,Jack,Sam,Sam
+C1_with_loc_p4,C1_with_loc,train,shift,1,Sam stood with Lucy by Lucy's door.,Lucy laughed.,Lucy,Sam,Sam,Sam
+C1_with_loc_p4,C1_with_loc,train,noshift,0,Lucy stood with Sam by Lucy's door.,Lucy laughed.,Lucy,Sam,Lucy,Lucy
+C1_with_loc_p5,C1_with_loc,train,shift,1,Lucy stood with Ben by Ben's table.,Ben found a pen.,Ben,Lucy,Lucy,Lucy
+C1_with_loc_p5,C1_with_loc,train,noshift,0,Ben stood with Lucy by Ben's table.,Ben found a pen.,Ben,Lucy,Ben,Ben
+C2_talk_about_p0,C2_talk_about,train,shift,1,Jack talked to Sam about Sam's new puppy.,Sam smiled.,Sam,Jack,Jack,Jack
+C2_talk_about_p0,C2_talk_about,train,noshift,0,Sam talked to Jack about Sam's new puppy.,Sam smiled.,Sam,Jack,Sam,Sam
+C2_talk_about_p1,C2_talk_about,train,shift,1,Sam talked to Lucy about Lucy's science project.,Lucy nodded.,Lucy,Sam,Sam,Sam
+C2_talk_about_p1,C2_talk_about,train,noshift,0,Lucy talked to Sam about Lucy's science project.,Lucy nodded.,Lucy,Sam,Lucy,Lucy
+C2_talk_about_p2,C2_talk_about,train,shift,1,Lucy talked to Ben about Ben's birthday.,Ben shrugged.,Ben,Lucy,Lucy,Lucy
+C2_talk_about_p2,C2_talk_about,train,noshift,0,Ben talked to Lucy about Ben's birthday.,Ben shrugged.,Ben,Lucy,Ben,Ben
+C2_talk_about_p3,C2_talk_about,train,shift,1,Ben talked to Anna about Anna's summer trip.,Anna sighed.,Anna,Ben,Ben,Ben
+C2_talk_about_p3,C2_talk_about,train,noshift,0,Anna talked to Ben about Anna's summer trip.,Anna sighed.,Anna,Ben,Anna,Anna
+C2_talk_about_p4,C2_talk_about,train,shift,1,Anna talked to Maya about Maya's haircut.,Maya grinned.,Maya,Anna,Anna,Anna
+C2_talk_about_p4,C2_talk_about,train,noshift,0,Maya talked to Anna about Maya's haircut.,Maya grinned.,Maya,Anna,Maya,Maya
+C2_talk_about_p5,C2_talk_about,train,shift,1,Maya talked to Lily about Lily's old shoes.,Lily looked away.,Lily,Maya,Maya,Maya
+C2_talk_about_p5,C2_talk_about,train,noshift,0,Lily talked to Maya about Lily's old shoes.,Lily looked away.,Lily,Maya,Lily,Lily
+C3_fronted_prior_p0,C3_fronted_prior,train,shift,1,"At recess, Ben waited for Anna near Anna's classroom.",Anna came out slowly.,Anna,Ben,Ben,Ben
+C3_fronted_prior_p0,C3_fronted_prior,train,noshift,0,"At recess, Anna waited for Ben near Anna's classroom.",Anna came out slowly.,Anna,Ben,Anna,Anna
+C3_fronted_prior_p1,C3_fronted_prior,train,shift,1,"At recess, Anna waited for Maya near Maya's locker.",Maya waved.,Maya,Anna,Anna,Anna
+C3_fronted_prior_p1,C3_fronted_prior,train,noshift,0,"At recess, Maya waited for Anna near Maya's locker.",Maya waved.,Maya,Anna,Maya,Maya
+C3_fronted_prior_p2,C3_fronted_prior,train,shift,1,"At recess, Maya waited for Lily near Lily's bench.",Lily ran down the hall.,Lily,Maya,Maya,Maya
+C3_fronted_prior_p2,C3_fronted_prior,train,noshift,0,"At recess, Lily waited for Maya near Lily's bench.",Lily ran down the hall.,Lily,Maya,Lily,Lily
+C3_fronted_prior_p3,C3_fronted_prior,train,shift,1,"At recess, Lily waited for Emma near Emma's bus.",Emma dropped a book.,Emma,Lily,Lily,Lily
+C3_fronted_prior_p3,C3_fronted_prior,train,noshift,0,"At recess, Emma waited for Lily near Emma's bus.",Emma dropped a book.,Emma,Lily,Emma,Emma
+C3_fronted_prior_p4,C3_fronted_prior,train,shift,1,"At recess, Emma waited for Jack near Jack's office.",Jack turned around.,Jack,Emma,Emma,Emma
+C3_fronted_prior_p4,C3_fronted_prior,train,noshift,0,"At recess, Jack waited for Emma near Jack's office.",Jack turned around.,Jack,Emma,Jack,Jack
+C3_fronted_prior_p5,C3_fronted_prior,train,shift,1,"At recess, Jack waited for Sam near Sam's table.",Sam called out.,Sam,Jack,Jack,Jack
+C3_fronted_prior_p5,C3_fronted_prior,train,noshift,0,"At recess, Sam waited for Jack near Sam's table.",Sam called out.,Sam,Jack,Sam,Sam
+C4_ditransitive_p0,C4_ditransitive,train,shift,1,Lily gave Emma a pencil from Emma's bag.,Emma said thank you.,Emma,Lily,Lily,Lily
+C4_ditransitive_p0,C4_ditransitive,train,noshift,0,Emma gave Lily a pencil from Emma's bag.,Emma said thank you.,Emma,Lily,Emma,Emma
+C4_ditransitive_p1,C4_ditransitive,train,shift,1,Emma gave Jack a cookie from Jack's bag.,Jack put it away.,Jack,Emma,Emma,Emma
+C4_ditransitive_p1,C4_ditransitive,train,noshift,0,Jack gave Emma a cookie from Jack's bag.,Jack put it away.,Jack,Emma,Jack,Jack
+C4_ditransitive_p2,C4_ditransitive,train,shift,1,Jack gave Sam a map from Sam's bag.,Sam looked surprised.,Sam,Jack,Jack,Jack
+C4_ditransitive_p2,C4_ditransitive,train,noshift,0,Sam gave Jack a map from Sam's bag.,Sam looked surprised.,Sam,Jack,Sam,Sam
+C4_ditransitive_p3,C4_ditransitive,train,shift,1,Sam gave Lucy a ticket from Lucy's bag.,Lucy kept walking.,Lucy,Sam,Sam,Sam
+C4_ditransitive_p3,C4_ditransitive,train,noshift,0,Lucy gave Sam a ticket from Lucy's bag.,Lucy kept walking.,Lucy,Sam,Lucy,Lucy
+C4_ditransitive_p4,C4_ditransitive,train,shift,1,Lucy gave Ben a sticker from Ben's bag.,Ben stood up.,Ben,Lucy,Lucy,Lucy
+C4_ditransitive_p4,C4_ditransitive,train,noshift,0,Ben gave Lucy a sticker from Ben's bag.,Ben stood up.,Ben,Lucy,Ben,Ben
+C4_ditransitive_p5,C4_ditransitive,train,shift,1,Ben gave Anna a coin from Anna's bag.,Anna zipped the bag.,Anna,Ben,Ben,Ben
+C4_ditransitive_p5,C4_ditransitive,train,noshift,0,Anna gave Ben a coin from Anna's bag.,Anna zipped the bag.,Anna,Ben,Anna,Anna
+C5_passive_p0,C5_passive,dev,shift,1,Tom was greeted by Kate outside Kate's house.,Kate opened the gate.,Kate,Tom,Tom,Tom
+C5_passive_p0,C5_passive,dev,noshift,0,Kate was greeted by Tom outside Kate's house.,Kate opened the gate.,Kate,Tom,Kate,Kate
+C5_passive_p1,C5_passive,dev,shift,1,Kate was greeted by Mark outside Mark's school.,Mark stepped inside.,Mark,Kate,Kate,Kate
+C5_passive_p1,C5_passive,dev,noshift,0,Mark was greeted by Kate outside Mark's school.,Mark stepped inside.,Mark,Kate,Mark,Mark
+C5_passive_p2,C5_passive,dev,shift,1,Mark was greeted by Rosa outside Rosa's office.,Rosa rang the bell.,Rosa,Mark,Mark,Mark
+C5_passive_p2,C5_passive,dev,noshift,0,Rosa was greeted by Mark outside Rosa's office.,Rosa rang the bell.,Rosa,Mark,Rosa,Rosa
+C5_passive_p3,C5_passive,dev,shift,1,Rosa was greeted by Paul outside Paul's shop.,Paul took off a hat.,Paul,Rosa,Rosa,Rosa
+C5_passive_p3,C5_passive,dev,noshift,0,Paul was greeted by Rosa outside Paul's shop.,Paul took off a hat.,Paul,Rosa,Paul,Paul
+C5_passive_p4,C5_passive,dev,shift,1,Paul was greeted by Mia outside Mia's apartment.,Mia sat on the steps.,Mia,Paul,Paul,Paul
+C5_passive_p4,C5_passive,dev,noshift,0,Mia was greeted by Paul outside Mia's apartment.,Mia sat on the steps.,Mia,Paul,Mia,Mia
+C5_passive_p5,C5_passive,dev,shift,1,Mia was greeted by Tom outside Tom's gym.,Tom waved goodbye.,Tom,Mia,Mia,Mia
+C5_passive_p5,C5_passive,dev,noshift,0,Tom was greeted by Mia outside Tom's gym.,Tom waved goodbye.,Tom,Mia,Tom,Tom
+C6_together_fronted_p0,C6_together_fronted,dev,shift,1,"Together with Paul, Rosa walked home after Paul's game.","Later, Paul ate dinner.",Paul,Rosa,Rosa,Paul
+C6_together_fronted_p0,C6_together_fronted,dev,noshift,0,"Together with Rosa, Paul walked home after Paul's game.","Later, Paul ate dinner.",Paul,Rosa,Paul,Rosa
+C6_together_fronted_p1,C6_together_fronted,dev,shift,1,"Together with Mia, Paul walked home after Mia's concert.","Later, Mia fell asleep.",Mia,Paul,Paul,Mia
+C6_together_fronted_p1,C6_together_fronted,dev,noshift,0,"Together with Paul, Mia walked home after Mia's concert.","Later, Mia fell asleep.",Mia,Paul,Mia,Paul
+C6_together_fronted_p2,C6_together_fronted,dev,shift,1,"Together with Tom, Mia walked home after Tom's party.","Later, Tom called a friend.",Tom,Mia,Mia,Tom
+C6_together_fronted_p2,C6_together_fronted,dev,noshift,0,"Together with Mia, Tom walked home after Tom's party.","Later, Tom called a friend.",Tom,Mia,Tom,Mia
+C6_together_fronted_p3,C6_together_fronted,dev,shift,1,"Together with Kate, Tom walked home after Kate's lesson.","Later, Kate read a book.",Kate,Tom,Tom,Kate
+C6_together_fronted_p3,C6_together_fronted,dev,noshift,0,"Together with Tom, Kate walked home after Kate's lesson.","Later, Kate read a book.",Kate,Tom,Kate,Tom
+C6_together_fronted_p4,C6_together_fronted,dev,shift,1,"Together with Mark, Kate walked home after Mark's match.","Later, Mark took a bath.",Mark,Kate,Kate,Mark
+C6_together_fronted_p4,C6_together_fronted,dev,noshift,0,"Together with Kate, Mark walked home after Mark's match.","Later, Mark took a bath.",Mark,Kate,Mark,Kate
+C6_together_fronted_p5,C6_together_fronted,dev,shift,1,"Together with Rosa, Mark walked home after Rosa's show.","Later, Rosa watched a movie.",Rosa,Mark,Mark,Rosa
+C6_together_fronted_p5,C6_together_fronted,dev,noshift,0,"Together with Mark, Rosa walked home after Rosa's show.","Later, Rosa watched a movie.",Rosa,Mark,Rosa,Mark
+C7_passive_letter_p0,C7_passive_letter,test,shift,1,Ella was sent a letter by Max about Max's plans.,"The next day, Max wrote back.",Max,Ella,Ella,Ella
+C7_passive_letter_p0,C7_passive_letter,test,noshift,0,Max was sent a letter by Ella about Max's plans.,"The next day, Max wrote back.",Max,Ella,Max,Max
+C7_passive_letter_p1,C7_passive_letter,test,shift,1,Max was sent a letter by Sara about Sara's garden.,"The next day, Sara went shopping.",Sara,Max,Max,Max
+C7_passive_letter_p1,C7_passive_letter,test,noshift,0,Sara was sent a letter by Max about Sara's garden.,"The next day, Sara went shopping.",Sara,Max,Sara,Sara
+C7_passive_letter_p2,C7_passive_letter,test,shift,1,Sara was sent a letter by Leo about Leo's new job.,"The next day, Leo visited the park.",Leo,Sara,Sara,Sara
+C7_passive_letter_p2,C7_passive_letter,test,noshift,0,Leo was sent a letter by Sara about Leo's new job.,"The next day, Leo visited the park.",Leo,Sara,Leo,Leo
+C7_passive_letter_p3,C7_passive_letter,test,shift,1,Leo was sent a letter by Jane about Jane's trip.,"The next day, Jane cleaned the kitchen.",Jane,Leo,Leo,Leo
+C7_passive_letter_p3,C7_passive_letter,test,noshift,0,Jane was sent a letter by Leo about Jane's trip.,"The next day, Jane cleaned the kitchen.",Jane,Leo,Jane,Jane
+C7_passive_letter_p4,C7_passive_letter,test,shift,1,Jane was sent a letter by Adam about Adam's family.,"The next day, Adam painted a fence.",Adam,Jane,Jane,Jane
+C7_passive_letter_p4,C7_passive_letter,test,noshift,0,Adam was sent a letter by Jane about Adam's family.,"The next day, Adam painted a fence.",Adam,Jane,Adam,Adam
+C7_passive_letter_p5,C7_passive_letter,test,shift,1,Adam was sent a letter by Ella about Ella's dog.,"The next day, Ella baked bread.",Ella,Adam,Adam,Adam
+C7_passive_letter_p5,C7_passive_letter,test,noshift,0,Ella was sent a letter by Adam about Ella's dog.,"The next day, Ella baked bread.",Ella,Adam,Ella,Ella
+C8_nextto_flip_p0,C8_nextto_flip,test,shift,1,"Next to Jane, Leo worked on Jane's homework.",Jane closed the book.,Jane,Leo,Leo,Jane
+C8_nextto_flip_p0,C8_nextto_flip,test,noshift,0,"Next to Leo, Jane worked on Jane's homework.",Jane closed the book.,Jane,Leo,Jane,Leo
+C8_nextto_flip_p1,C8_nextto_flip,test,shift,1,"Next to Adam, Jane worked on Adam's poster.",Adam said goodnight.,Adam,Jane,Jane,Adam
+C8_nextto_flip_p1,C8_nextto_flip,test,noshift,0,"Next to Jane, Adam worked on Adam's poster.",Adam said goodnight.,Adam,Jane,Adam,Jane
+C8_nextto_flip_p2,C8_nextto_flip,test,shift,1,"Next to Ella, Adam worked on Ella's puzzle.",Ella turned off the lamp.,Ella,Adam,Adam,Ella
+C8_nextto_flip_p2,C8_nextto_flip,test,noshift,0,"Next to Adam, Ella worked on Ella's puzzle.",Ella turned off the lamp.,Ella,Adam,Ella,Adam
+C8_nextto_flip_p3,C8_nextto_flip,test,shift,1,"Next to Max, Ella worked on Max's project.",Max made some tea.,Max,Ella,Ella,Max
+C8_nextto_flip_p3,C8_nextto_flip,test,noshift,0,"Next to Ella, Max worked on Max's project.",Max made some tea.,Max,Ella,Max,Ella
+C8_nextto_flip_p4,C8_nextto_flip,test,shift,1,"Next to Sara, Max worked on Sara's essay.",Sara went upstairs.,Sara,Max,Max,Sara
+C8_nextto_flip_p4,C8_nextto_flip,test,noshift,0,"Next to Max, Sara worked on Sara's essay.",Sara went upstairs.,Sara,Max,Sara,Max
+C8_nextto_flip_p5,C8_nextto_flip,test,shift,1,"Next to Leo, Sara worked on Leo's drawing.",Leo took a break.,Leo,Sara,Sara,Leo
+C8_nextto_flip_p5,C8_nextto_flip,test,noshift,0,"Next to Sara, Leo worked on Leo's drawing.",Leo took a break.,Leo,Sara,Leo,Sara

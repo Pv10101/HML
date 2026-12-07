@@ -1,0 +1,913 @@
+model,label,held_out,option,C,inner_AP
+TF-IDF,Time,A,,1.0,
+TF-IDF,Time,B,,1.0,
+TF-IDF,Time,C,,1.0,
+TF-IDF,Time,D,,1.0,
+TF-IDF,SpaceNew,A,,1.0,
+TF-IDF,SpaceNew,B,,1.0,
+TF-IDF,SpaceNew,C,,1.0,
+TF-IDF,SpaceNew,D,,1.0,
+TF-IDF,ObjectNew,A,,1.0,
+TF-IDF,ObjectNew,B,,1.0,
+TF-IDF,ObjectNew,C,,1.0,
+TF-IDF,ObjectNew,D,,1.0,
+TF-IDF,CharacterNew,A,,1.0,
+TF-IDF,CharacterNew,B,,1.0,
+TF-IDF,CharacterNew,C,,1.0,
+TF-IDF,CharacterNew,D,,1.0,
+TF-IDF,Cause,A,,1.0,
+TF-IDF,Cause,B,,1.0,
+TF-IDF,Cause,C,,1.0,
+TF-IDF,Cause,D,,1.0,
+TF-IDF,Goal,A,,1.0,
+TF-IDF,Goal,B,,1.0,
+TF-IDF,Goal,C,,1.0,
+TF-IDF,Goal,D,,1.0,
+TF-IDF + sentence start,Time,A,,1.0,
+TF-IDF + sentence start,Time,B,,1.0,
+TF-IDF + sentence start,Time,C,,1.0,
+TF-IDF + sentence start,Time,D,,1.0,
+TF-IDF + sentence start,SpaceNew,A,,1.0,
+TF-IDF + sentence start,SpaceNew,B,,1.0,
+TF-IDF + sentence start,SpaceNew,C,,1.0,
+TF-IDF + sentence start,SpaceNew,D,,1.0,
+TF-IDF + sentence start,ObjectNew,A,,1.0,
+TF-IDF + sentence start,ObjectNew,B,,1.0,
+TF-IDF + sentence start,ObjectNew,C,,1.0,
+TF-IDF + sentence start,ObjectNew,D,,1.0,
+TF-IDF + sentence start,CharacterNew,A,,1.0,
+TF-IDF + sentence start,CharacterNew,B,,1.0,
+TF-IDF + sentence start,CharacterNew,C,,1.0,
+TF-IDF + sentence start,CharacterNew,D,,1.0,
+TF-IDF + sentence start,Cause,A,,1.0,
+TF-IDF + sentence start,Cause,B,,1.0,
+TF-IDF + sentence start,Cause,C,,1.0,
+TF-IDF + sentence start,Cause,D,,1.0,
+TF-IDF + sentence start,Goal,A,,1.0,
+TF-IDF + sentence start,Goal,B,,1.0,
+TF-IDF + sentence start,Goal,C,,1.0,
+TF-IDF + sentence start,Goal,D,,1.0,
+TF-IDF (tuned C),Time,A,,1.0,0.6604263609677438
+TF-IDF (tuned C),Time,B,,1.0,0.6219279918471027
+TF-IDF (tuned C),Time,C,,1.0,0.5869396387440547
+TF-IDF (tuned C),Time,D,,1.0,0.5235980605997389
+TF-IDF (tuned C),SpaceNew,A,,0.3,0.46170894260572126
+TF-IDF (tuned C),SpaceNew,B,,1.0,0.36394899585885554
+TF-IDF (tuned C),SpaceNew,C,,1.0,0.40559744568348693
+TF-IDF (tuned C),SpaceNew,D,,1.0,0.5581689097255333
+TF-IDF (tuned C),ObjectNew,A,,1.0,0.4602844006880626
+TF-IDF (tuned C),ObjectNew,B,,1.0,0.38345846197384253
+TF-IDF (tuned C),ObjectNew,C,,0.001,0.4406456484828653
+TF-IDF (tuned C),ObjectNew,D,,0.3,0.49405346906338715
+TF-IDF (tuned C),CharacterNew,A,,1.0,0.6970713311562015
+TF-IDF (tuned C),CharacterNew,B,,1.0,0.6698977233660847
+TF-IDF (tuned C),CharacterNew,C,,0.001,0.6205306982659382
+TF-IDF (tuned C),CharacterNew,D,,0.003,0.5701279125303095
+TF-IDF (tuned C),Cause,A,,1.0,0.31352419999304665
+TF-IDF (tuned C),Cause,B,,1.0,0.31100455122159293
+TF-IDF (tuned C),Cause,C,,1.0,0.3264872284335922
+TF-IDF (tuned C),Cause,D,,0.03,0.3379981963863692
+TF-IDF (tuned C),Goal,A,,1.0,0.5226156486496559
+TF-IDF (tuned C),Goal,B,,1.0,0.48743103870203724
+TF-IDF (tuned C),Goal,C,,1.0,0.38460350323607356
+TF-IDF (tuned C),Goal,D,,1.0,0.3241187650596573
+MiniLM (clause only),Time,A,,0.1,0.7226053124502507
+MiniLM (clause only),Time,B,,0.01,0.7076013975260587
+MiniLM (clause only),Time,C,,0.01,0.6126885933753693
+MiniLM (clause only),Time,D,,0.1,0.652012035566786
+MiniLM (clause only),SpaceNew,A,,0.1,0.702864594138394
+MiniLM (clause only),SpaceNew,B,,0.03,0.7263457054726127
+MiniLM (clause only),SpaceNew,C,,0.03,0.6590559913847241
+MiniLM (clause only),SpaceNew,D,,0.01,0.7685222025125631
+MiniLM (clause only),ObjectNew,A,,0.003,0.577161740847222
+MiniLM (clause only),ObjectNew,B,,0.01,0.622634916958566
+MiniLM (clause only),ObjectNew,C,,0.003,0.505795097323819
+MiniLM (clause only),ObjectNew,D,,0.003,0.6222862489882749
+MiniLM (clause only),CharacterNew,A,,0.01,0.7235211346704844
+MiniLM (clause only),CharacterNew,B,,0.01,0.7569566351169458
+MiniLM (clause only),CharacterNew,C,,0.001,0.6818776568184649
+MiniLM (clause only),CharacterNew,D,,0.03,0.6637640220892691
+MiniLM (clause only),Cause,A,,0.01,0.38309141153558035
+MiniLM (clause only),Cause,B,,0.03,0.46016556895145366
+MiniLM (clause only),Cause,C,,0.0001,0.4138028640107567
+MiniLM (clause only),Cause,D,,0.01,0.46350413939545776
+MiniLM (clause only),Goal,A,,0.003,0.6103497132438943
+MiniLM (clause only),Goal,B,,0.001,0.5776522940545821
+MiniLM (clause only),Goal,C,,0.0001,0.40732088680223183
+MiniLM (clause only),Goal,D,,0.0003,0.46305051523172747
+MiniLM + sentence start,Time,A,,0.1,0.7208267925210458
+MiniLM + sentence start,Time,B,,0.01,0.707379018537233
+MiniLM + sentence start,Time,C,,0.03,0.6164279545183206
+MiniLM + sentence start,Time,D,,0.1,0.6496593341367208
+MiniLM + sentence start,SpaceNew,A,,0.1,0.7100393891801575
+MiniLM + sentence start,SpaceNew,B,,0.03,0.728860404908319
+MiniLM + sentence start,SpaceNew,C,,0.01,0.6578676142708746
+MiniLM + sentence start,SpaceNew,D,,0.01,0.7702732736885652
+MiniLM + sentence start,ObjectNew,A,,0.003,0.5787063702895202
+MiniLM + sentence start,ObjectNew,B,,0.01,0.6208992258286056
+MiniLM + sentence start,ObjectNew,C,,0.003,0.5073755550478346
+MiniLM + sentence start,ObjectNew,D,,0.003,0.626378683146739
+MiniLM + sentence start,CharacterNew,A,,0.01,0.7302507072767564
+MiniLM + sentence start,CharacterNew,B,,0.003,0.7643915926900299
+MiniLM + sentence start,CharacterNew,C,,0.003,0.6982536781491285
+MiniLM + sentence start,CharacterNew,D,,0.1,0.6766649866457882
+MiniLM + sentence start,Cause,A,,0.01,0.388820466321887
+MiniLM + sentence start,Cause,B,,0.03,0.4593941431047151
+MiniLM + sentence start,Cause,C,,0.0001,0.4186707685818239
+MiniLM + sentence start,Cause,D,,0.003,0.4655942058913809
+MiniLM + sentence start,Goal,A,,0.003,0.6136327737581766
+MiniLM + sentence start,Goal,B,,0.003,0.5794537966890335
+MiniLM + sentence start,Goal,C,,0.001,0.4159658164585487
+MiniLM + sentence start,Goal,D,,0.0003,0.47013306472600164
+3A compare (w=0),Time,A,,0.03,0.6996016918279445
+3A compare (w=0),Time,B,,0.01,0.6959928361326869
+3A compare (w=0),Time,C,,0.1,0.6275220893111221
+3A compare (w=0),Time,D,,0.01,0.6083027773854389
+3A compare (w=0),SpaceNew,A,,0.003,0.7136018661350452
+3A compare (w=0),SpaceNew,B,,0.01,0.7073989106440443
+3A compare (w=0),SpaceNew,C,,0.003,0.6931846171057546
+3A compare (w=0),SpaceNew,D,,0.003,0.7580995927268743
+3A compare (w=0),ObjectNew,A,,0.001,0.5812397966197443
+3A compare (w=0),ObjectNew,B,,0.001,0.5770827330164852
+3A compare (w=0),ObjectNew,C,,0.003,0.49956391451437737
+3A compare (w=0),ObjectNew,D,,0.001,0.6185996617996761
+3A compare (w=0),CharacterNew,A,,0.001,0.7181456713157832
+3A compare (w=0),CharacterNew,B,,0.003,0.7584161338874599
+3A compare (w=0),CharacterNew,C,,0.001,0.6785608367174311
+3A compare (w=0),CharacterNew,D,,0.03,0.6520411033616491
+3A compare (w=0),Cause,A,,0.003,0.3675932841178056
+3A compare (w=0),Cause,B,,0.01,0.4308436190586926
+3A compare (w=0),Cause,C,,0.0001,0.40177419287142024
+3A compare (w=0),Cause,D,,0.001,0.4420326853075512
+3A compare (w=0),Goal,A,,0.003,0.6313737745755309
+3A compare (w=0),Goal,B,,0.003,0.580766784110708
+3A compare (w=0),Goal,C,,0.0003,0.40980974178413715
+3A compare (w=0),Goal,D,,0.0001,0.4606199841478666
+3A compare (w=1),Time,A,,0.01,0.5815374373487839
+3A compare (w=1),Time,B,,0.01,0.5424949282293349
+3A compare (w=1),Time,C,,0.003,0.5003861959089795
+3A compare (w=1),Time,D,,0.01,0.4718840578384138
+3A compare (w=1),SpaceNew,A,,0.001,0.6104515761040078
+3A compare (w=1),SpaceNew,B,,0.1,0.5786727583198779
+3A compare (w=1),SpaceNew,C,,1.0,0.6755447802778041
+3A compare (w=1),SpaceNew,D,,0.001,0.6527292121545712
+3A compare (w=1),ObjectNew,A,,0.01,0.5268561568587267
+3A compare (w=1),ObjectNew,B,,0.001,0.5440410506409136
+3A compare (w=1),ObjectNew,C,,0.0003,0.4560531899498859
+3A compare (w=1),ObjectNew,D,,0.0003,0.5704838844686803
+3A compare (w=1),CharacterNew,A,,0.003,0.7455768471295139
+3A compare (w=1),CharacterNew,B,,0.0003,0.7471397769161223
+3A compare (w=1),CharacterNew,C,,0.001,0.7239419081989227
+3A compare (w=1),CharacterNew,D,,0.0001,0.6446365165929949
+3A compare (w=1),Cause,A,,0.01,0.3626101395049648
+3A compare (w=1),Cause,B,,0.003,0.45767044527712963
+3A compare (w=1),Cause,C,,0.3,0.46830693118181704
+3A compare (w=1),Cause,D,,0.003,0.46403328139205696
+3A compare (w=1),Goal,A,,0.001,0.5391376831582545
+3A compare (w=1),Goal,B,,0.001,0.5461563813972629
+3A compare (w=1),Goal,C,,0.001,0.4191225274906108
+3A compare (w=1),Goal,D,,0.0003,0.41042886631898784
+3A compare (w=3),Time,A,,0.01,0.5535476438208867
+3A compare (w=3),Time,B,,0.03,0.6013129602976623
+3A compare (w=3),Time,C,,0.003,0.4965738199696254
+3A compare (w=3),Time,D,,0.03,0.5279105231156932
+3A compare (w=3),SpaceNew,A,,0.003,0.5472793640677452
+3A compare (w=3),SpaceNew,B,,0.003,0.591219361893733
+3A compare (w=3),SpaceNew,C,,0.003,0.5939753277167013
+3A compare (w=3),SpaceNew,D,,0.01,0.6865228294169085
+3A compare (w=3),ObjectNew,A,,0.003,0.5043547781484404
+3A compare (w=3),ObjectNew,B,,0.003,0.5335356420849605
+3A compare (w=3),ObjectNew,C,,0.003,0.4186784271549297
+3A compare (w=3),ObjectNew,D,,0.0003,0.5645599643610405
+3A compare (w=3),CharacterNew,A,,0.001,0.7179312195194912
+3A compare (w=3),CharacterNew,B,,0.001,0.7383959680125503
+3A compare (w=3),CharacterNew,C,,0.001,0.7075198231072659
+3A compare (w=3),CharacterNew,D,,0.0001,0.6148437922922224
+3A compare (w=3),Cause,A,,0.0001,0.3872468528402589
+3A compare (w=3),Cause,B,,0.0003,0.5095211650561589
+3A compare (w=3),Cause,C,,0.0003,0.4057803904158707
+3A compare (w=3),Cause,D,,0.0003,0.3899746098848618
+3A compare (w=3),Goal,A,,0.003,0.5716029152120791
+3A compare (w=3),Goal,B,,0.003,0.5603326820454634
+3A compare (w=3),Goal,C,,0.001,0.42352362393990467
+3A compare (w=3),Goal,D,,0.0003,0.44735214994943967
+3A compare (w=5),Time,A,,0.01,0.5602119793858313
+3A compare (w=5),Time,B,,0.03,0.5405007782046984
+3A compare (w=5),Time,C,,0.003,0.49678731511103713
+3A compare (w=5),Time,D,,0.1,0.49635289301504715
+3A compare (w=5),SpaceNew,A,,0.03,0.6065403484358075
+3A compare (w=5),SpaceNew,B,,0.003,0.6392169080323266
+3A compare (w=5),SpaceNew,C,,0.003,0.6015416502711544
+3A compare (w=5),SpaceNew,D,,0.001,0.7234862929590581
+3A compare (w=5),ObjectNew,A,,0.001,0.4776929943966101
+3A compare (w=5),ObjectNew,B,,0.003,0.5105241150307914
+3A compare (w=5),ObjectNew,C,,0.001,0.39494896722288186
+3A compare (w=5),ObjectNew,D,,0.0003,0.5410600751008098
+3A compare (w=5),CharacterNew,A,,0.003,0.7315731385323619
+3A compare (w=5),CharacterNew,B,,0.001,0.7536129753677722
+3A compare (w=5),CharacterNew,C,,0.003,0.7003452725329721
+3A compare (w=5),CharacterNew,D,,0.003,0.6272262441524465
+3A compare (w=5),Cause,A,,0.0001,0.3936162561256609
+3A compare (w=5),Cause,B,,0.01,0.5121619685140848
+3A compare (w=5),Cause,C,,0.0001,0.37690645115867544
+3A compare (w=5),Cause,D,,0.0003,0.37484024362856677
+3A compare (w=5),Goal,A,,0.001,0.6054619835856679
+3A compare (w=5),Goal,B,,0.001,0.5619929060668293
+3A compare (w=5),Goal,C,,0.0003,0.41726171562531267
+3A compare (w=5),Goal,D,,0.0001,0.4372481757193349
+3A compare (w=10),Time,A,,0.03,0.6135134131975994
+3A compare (w=10),Time,B,,0.003,0.5894043007679651
+3A compare (w=10),Time,C,,0.01,0.5243166958280889
+3A compare (w=10),Time,D,,0.1,0.5272887039533426
+3A compare (w=10),SpaceNew,A,,0.003,0.5641079022019854
+3A compare (w=10),SpaceNew,B,,0.001,0.6241494420427655
+3A compare (w=10),SpaceNew,C,,0.003,0.6081911619146289
+3A compare (w=10),SpaceNew,D,,0.003,0.724676747630484
+3A compare (w=10),ObjectNew,A,,0.003,0.5481239267738225
+3A compare (w=10),ObjectNew,B,,0.001,0.5579683705033595
+3A compare (w=10),ObjectNew,C,,0.003,0.43686918714217954
+3A compare (w=10),ObjectNew,D,,0.001,0.6038493925388599
+3A compare (w=10),CharacterNew,A,,0.003,0.72998446078915
+3A compare (w=10),CharacterNew,B,,0.001,0.7516010183318387
+3A compare (w=10),CharacterNew,C,,0.003,0.6806759567676735
+3A compare (w=10),CharacterNew,D,,0.003,0.6201314846664734
+3A compare (w=10),Cause,A,,0.0001,0.3523080664080737
+3A compare (w=10),Cause,B,,0.003,0.43800922485359367
+3A compare (w=10),Cause,C,,0.0001,0.36701638073532744
+3A compare (w=10),Cause,D,,0.0001,0.39116561754148266
+3A compare (w=10),Goal,A,,0.001,0.5592572272762615
+3A compare (w=10),Goal,B,,0.0003,0.5019575684064582
+3A compare (w=10),Goal,C,,0.0003,0.3627217795279136
+3A compare (w=10),Goal,D,,0.0001,0.3809376802461107
+3A concat (w=0),Time,A,,0.1,0.7226053124502507
+3A concat (w=0),Time,B,,0.01,0.7076013975260587
+3A concat (w=0),Time,C,,0.01,0.6126885933753693
+3A concat (w=0),Time,D,,0.1,0.652012035566786
+3A concat (w=0),SpaceNew,A,,0.1,0.702864594138394
+3A concat (w=0),SpaceNew,B,,0.03,0.7263457054726127
+3A concat (w=0),SpaceNew,C,,0.03,0.6590559913847241
+3A concat (w=0),SpaceNew,D,,0.01,0.7685222025125631
+3A concat (w=0),ObjectNew,A,,0.003,0.577161740847222
+3A concat (w=0),ObjectNew,B,,0.01,0.622634916958566
+3A concat (w=0),ObjectNew,C,,0.003,0.505795097323819
+3A concat (w=0),ObjectNew,D,,0.003,0.6222862489882749
+3A concat (w=0),CharacterNew,A,,0.01,0.7235211346704844
+3A concat (w=0),CharacterNew,B,,0.01,0.7569566351169458
+3A concat (w=0),CharacterNew,C,,0.001,0.6818776568184649
+3A concat (w=0),CharacterNew,D,,0.03,0.6637640220892691
+3A concat (w=0),Cause,A,,0.01,0.38309141153558035
+3A concat (w=0),Cause,B,,0.03,0.46016556895145366
+3A concat (w=0),Cause,C,,0.0001,0.4138028640107567
+3A concat (w=0),Cause,D,,0.01,0.46350413939545776
+3A concat (w=0),Goal,A,,0.003,0.6103497132438943
+3A concat (w=0),Goal,B,,0.001,0.5776522940545821
+3A concat (w=0),Goal,C,,0.0001,0.40732088680223183
+3A concat (w=0),Goal,D,,0.0003,0.46305051523172747
+3A concat (w=1),Time,A,,1.0,0.6518141912294919
+3A concat (w=1),Time,B,,0.03,0.64552321568873
+3A concat (w=1),Time,C,,1.0,0.5866228006315273
+3A concat (w=1),Time,D,,0.03,0.5754345353217944
+3A concat (w=1),SpaceNew,A,,0.0003,0.6398902525378402
+3A concat (w=1),SpaceNew,B,,0.1,0.6514918178852264
+3A concat (w=1),SpaceNew,C,,0.003,0.7073147673636923
+3A concat (w=1),SpaceNew,D,,0.03,0.6960714361804148
+3A concat (w=1),ObjectNew,A,,0.001,0.5840911377386357
+3A concat (w=1),ObjectNew,B,,0.003,0.5748385467074938
+3A concat (w=1),ObjectNew,C,,0.001,0.5018749608956458
+3A concat (w=1),ObjectNew,D,,0.003,0.5976778141166633
+3A concat (w=1),CharacterNew,A,,0.0003,0.7360662963729956
+3A concat (w=1),CharacterNew,B,,0.01,0.7637766209199565
+3A concat (w=1),CharacterNew,C,,0.001,0.7216753853854803
+3A concat (w=1),CharacterNew,D,,0.3,0.6495355758588396
+3A concat (w=1),Cause,A,,1.0,0.35402602492049245
+3A concat (w=1),Cause,B,,0.01,0.4351353831307227
+3A concat (w=1),Cause,C,,0.03,0.44036399201860504
+3A concat (w=1),Cause,D,,0.01,0.47773508655559943
+3A concat (w=1),Goal,A,,0.001,0.5213300140354239
+3A concat (w=1),Goal,B,,0.003,0.5381519697804198
+3A concat (w=1),Goal,C,,0.001,0.37866337266199146
+3A concat (w=1),Goal,D,,0.0003,0.41270698737065165
+3A concat (w=3),Time,A,,0.1,0.6195307686700012
+3A concat (w=3),Time,B,,0.1,0.6455308143162013
+3A concat (w=3),Time,C,,1.0,0.5596347432383655
+3A concat (w=3),Time,D,,0.3,0.5527704789020752
+3A concat (w=3),SpaceNew,A,,0.01,0.6189679660262661
+3A concat (w=3),SpaceNew,B,,1.0,0.6878362965265915
+3A concat (w=3),SpaceNew,C,,0.003,0.6761790507691785
+3A concat (w=3),SpaceNew,D,,0.03,0.6941706964411645
+3A concat (w=3),ObjectNew,A,,0.01,0.5691164806101531
+3A concat (w=3),ObjectNew,B,,0.01,0.5952364522907029
+3A concat (w=3),ObjectNew,C,,0.003,0.4732754837094341
+3A concat (w=3),ObjectNew,D,,0.01,0.5843438904809345
+3A concat (w=3),CharacterNew,A,,0.0001,0.7139790243510129
+3A concat (w=3),CharacterNew,B,,0.003,0.7493476370394836
+3A concat (w=3),CharacterNew,C,,0.003,0.7073430664192505
+3A concat (w=3),CharacterNew,D,,0.01,0.6261754587366561
+3A concat (w=3),Cause,A,,0.0001,0.3684717676049862
+3A concat (w=3),Cause,B,,0.0003,0.46838650869540094
+3A concat (w=3),Cause,C,,0.01,0.39183893097346795
+3A concat (w=3),Cause,D,,0.003,0.37700462799312556
+3A concat (w=3),Goal,A,,0.003,0.5780627572986362
+3A concat (w=3),Goal,B,,0.001,0.545123471442792
+3A concat (w=3),Goal,C,,0.003,0.420216675055116
+3A concat (w=3),Goal,D,,0.0003,0.43012793579678266
+3A concat (w=5),Time,A,,0.03,0.6179513169131209
+3A concat (w=5),Time,B,,0.01,0.5950057983902841
+3A concat (w=5),Time,C,,0.1,0.5789913967416559
+3A concat (w=5),Time,D,,0.03,0.5145023873378611
+3A concat (w=5),SpaceNew,A,,0.1,0.7265619480344011
+3A concat (w=5),SpaceNew,B,,0.003,0.7051666621178727
+3A concat (w=5),SpaceNew,C,,1.0,0.6894995899870441
+3A concat (w=5),SpaceNew,D,,0.01,0.7239499340959284
+3A concat (w=5),ObjectNew,A,,0.003,0.5466980758917325
+3A concat (w=5),ObjectNew,B,,0.01,0.5807370190931794
+3A concat (w=5),ObjectNew,C,,0.01,0.41814466827739977
+3A concat (w=5),ObjectNew,D,,0.001,0.5573117498648269
+3A concat (w=5),CharacterNew,A,,0.0001,0.7313830038461111
+3A concat (w=5),CharacterNew,B,,0.01,0.7637773289906491
+3A concat (w=5),CharacterNew,C,,0.0003,0.6962240059558633
+3A concat (w=5),CharacterNew,D,,0.01,0.6341155765340095
+3A concat (w=5),Cause,A,,0.0001,0.36992336443260004
+3A concat (w=5),Cause,B,,0.001,0.44803705261039944
+3A concat (w=5),Cause,C,,0.03,0.3760696873026704
+3A concat (w=5),Cause,D,,0.03,0.3856272490583525
+3A concat (w=5),Goal,A,,0.001,0.5952841515354711
+3A concat (w=5),Goal,B,,0.003,0.5649325468487828
+3A concat (w=5),Goal,C,,0.003,0.410555306313936
+3A concat (w=5),Goal,D,,0.0001,0.42032157948900445
+3A concat (w=10),Time,A,,0.1,0.6638733906588804
+3A concat (w=10),Time,B,,0.01,0.6490010036665953
+3A concat (w=10),Time,C,,0.03,0.533330595763851
+3A concat (w=10),Time,D,,0.03,0.5377529446281656
+3A concat (w=10),SpaceNew,A,,0.01,0.6343006038670602
+3A concat (w=10),SpaceNew,B,,0.01,0.6997989658496029
+3A concat (w=10),SpaceNew,C,,0.01,0.6888396038043147
+3A concat (w=10),SpaceNew,D,,0.003,0.7379184010284607
+3A concat (w=10),ObjectNew,A,,0.003,0.5536478012618564
+3A concat (w=10),ObjectNew,B,,0.001,0.597776678416709
+3A concat (w=10),ObjectNew,C,,0.003,0.4394022003513658
+3A concat (w=10),ObjectNew,D,,0.003,0.5877179584522213
+3A concat (w=10),CharacterNew,A,,0.003,0.7257738175448178
+3A concat (w=10),CharacterNew,B,,0.003,0.7626216580515447
+3A concat (w=10),CharacterNew,C,,0.003,0.6995119419678059
+3A concat (w=10),CharacterNew,D,,0.01,0.6486815035622766
+3A concat (w=10),Cause,A,,0.0001,0.3650857995891456
+3A concat (w=10),Cause,B,,0.001,0.4399977940453133
+3A concat (w=10),Cause,C,,0.03,0.37991901427030905
+3A concat (w=10),Cause,D,,0.003,0.4436631251356053
+3A concat (w=10),Goal,A,,0.001,0.5818766161099647
+3A concat (w=10),Goal,B,,0.001,0.5276727135819708
+3A concat (w=10),Goal,C,,0.0003,0.3766538990294673
+3A concat (w=10),Goal,D,,0.0001,0.38157588855548874
+3B joint (w=0),Time,A,,0.03,0.7483660075858767
+3B joint (w=0),Time,B,,0.01,0.7838353110532982
+3B joint (w=0),Time,C,,0.01,0.675554064556609
+3B joint (w=0),Time,D,,0.01,0.5934381482199376
+3B joint (w=0),SpaceNew,A,,0.003,0.782010695450976
+3B joint (w=0),SpaceNew,B,,0.0001,0.8076358945825292
+3B joint (w=0),SpaceNew,C,,0.001,0.7747248581593569
+3B joint (w=0),SpaceNew,D,,0.001,0.8066157950594098
+3B joint (w=0),ObjectNew,A,,0.001,0.7007193589450272
+3B joint (w=0),ObjectNew,B,,0.01,0.7959031221617167
+3B joint (w=0),ObjectNew,C,,0.001,0.6934522696449738
+3B joint (w=0),ObjectNew,D,,0.001,0.8096099187676931
+3B joint (w=0),CharacterNew,A,,0.003,0.7738018886072308
+3B joint (w=0),CharacterNew,B,,0.01,0.8292333872642983
+3B joint (w=0),CharacterNew,C,,0.01,0.7838066924849519
+3B joint (w=0),CharacterNew,D,,0.003,0.7240111080525233
+3B joint (w=0),Cause,A,,0.0001,0.3829107767761464
+3B joint (w=0),Cause,B,,0.03,0.4822701024967577
+3B joint (w=0),Cause,C,,0.001,0.4711453962329091
+3B joint (w=0),Cause,D,,0.003,0.44808035167728066
+3B joint (w=0),Goal,A,,0.001,0.6253278426129594
+3B joint (w=0),Goal,B,,0.01,0.6126965188966264
+3B joint (w=0),Goal,C,,0.001,0.45608332623236875
+3B joint (w=0),Goal,D,,0.0003,0.4504085160441463
+3B joint (w=1),Time,A,,0.3,0.7084023743781852
+3B joint (w=1),Time,B,,0.1,0.7595589246175951
+3B joint (w=1),Time,C,,0.3,0.7057138343748449
+3B joint (w=1),Time,D,,0.03,0.5846915667368424
+3B joint (w=1),SpaceNew,A,,0.003,0.8421978976345178
+3B joint (w=1),SpaceNew,B,,0.0001,0.8423649963508861
+3B joint (w=1),SpaceNew,C,,0.0001,0.8174661420852152
+3B joint (w=1),SpaceNew,D,,0.01,0.7913514764765127
+3B joint (w=1),ObjectNew,A,,0.001,0.7641372070388089
+3B joint (w=1),ObjectNew,B,,0.01,0.7763571187184558
+3B joint (w=1),ObjectNew,C,,0.0001,0.7009381488546268
+3B joint (w=1),ObjectNew,D,,0.001,0.8103715848755568
+3B joint (w=1),CharacterNew,A,,0.001,0.7767352768621567
+3B joint (w=1),CharacterNew,B,,0.01,0.8472526745945119
+3B joint (w=1),CharacterNew,C,,0.003,0.7875096104613792
+3B joint (w=1),CharacterNew,D,,0.001,0.7205133134168205
+3B joint (w=1),Cause,A,,0.0003,0.36847367631999733
+3B joint (w=1),Cause,B,,0.01,0.45668885050301516
+3B joint (w=1),Cause,C,,0.001,0.44997697093622624
+3B joint (w=1),Cause,D,,0.1,0.4518332557132945
+3B joint (w=1),Goal,A,,0.001,0.611463446667588
+3B joint (w=1),Goal,B,,0.003,0.5879541158760694
+3B joint (w=1),Goal,C,,0.001,0.4536591986825201
+3B joint (w=1),Goal,D,,0.1,0.4520151264204377
+3B joint (w=3),Time,A,,0.1,0.6920336538333686
+3B joint (w=3),Time,B,,1.0,0.7761793037962693
+3B joint (w=3),Time,C,,0.01,0.6495002176423936
+3B joint (w=3),Time,D,,0.003,0.5756713924152029
+3B joint (w=3),SpaceNew,A,,0.003,0.8535352707980403
+3B joint (w=3),SpaceNew,B,,0.0003,0.8313687653718064
+3B joint (w=3),SpaceNew,C,,0.01,0.8371949025319622
+3B joint (w=3),SpaceNew,D,,0.003,0.8118137078095318
+3B joint (w=3),ObjectNew,A,,0.001,0.7418745379542487
+3B joint (w=3),ObjectNew,B,,0.01,0.7810502316287945
+3B joint (w=3),ObjectNew,C,,0.0001,0.7087147552587947
+3B joint (w=3),ObjectNew,D,,0.0001,0.8315569040688585
+3B joint (w=3),CharacterNew,A,,0.003,0.7715686157428662
+3B joint (w=3),CharacterNew,B,,0.01,0.8210363243113754
+3B joint (w=3),CharacterNew,C,,0.03,0.7743120278549066
+3B joint (w=3),CharacterNew,D,,0.01,0.7307807503860921
+3B joint (w=3),Cause,A,,0.01,0.36240578268435586
+3B joint (w=3),Cause,B,,0.03,0.46382779690226045
+3B joint (w=3),Cause,C,,0.01,0.4771991032695566
+3B joint (w=3),Cause,D,,0.03,0.42044926317531955
+3B joint (w=3),Goal,A,,0.001,0.5836657221444818
+3B joint (w=3),Goal,B,,0.01,0.5828555579586469
+3B joint (w=3),Goal,C,,0.01,0.4616572970092893
+3B joint (w=3),Goal,D,,0.03,0.477892574287345
+3B joint (w=5),Time,A,,0.03,0.7058083069587701
+3B joint (w=5),Time,B,,0.01,0.7579703602278473
+3B joint (w=5),Time,C,,0.03,0.6800006711790342
+3B joint (w=5),Time,D,,0.03,0.604890828892464
+3B joint (w=5),SpaceNew,A,,0.003,0.828130873656264
+3B joint (w=5),SpaceNew,B,,0.0001,0.8459848306919105
+3B joint (w=5),SpaceNew,C,,0.0001,0.8408008980488608
+3B joint (w=5),SpaceNew,D,,0.0003,0.8168671687936871
+3B joint (w=5),ObjectNew,A,,0.001,0.7704105945985468
+3B joint (w=5),ObjectNew,B,,0.03,0.8205908853489033
+3B joint (w=5),ObjectNew,C,,0.0003,0.7466211334536744
+3B joint (w=5),ObjectNew,D,,0.0003,0.8520351603144546
+3B joint (w=5),CharacterNew,A,,0.01,0.7825381230508528
+3B joint (w=5),CharacterNew,B,,0.01,0.8233341892272299
+3B joint (w=5),CharacterNew,C,,0.03,0.7847733838306231
+3B joint (w=5),CharacterNew,D,,0.003,0.7330987536202654
+3B joint (w=5),Cause,A,,0.01,0.3632189513995994
+3B joint (w=5),Cause,B,,0.01,0.4484664378707058
+3B joint (w=5),Cause,C,,0.003,0.48956676899508406
+3B joint (w=5),Cause,D,,0.01,0.4083151747430911
+3B joint (w=5),Goal,A,,0.001,0.5909252101624066
+3B joint (w=5),Goal,B,,0.01,0.5854196473753578
+3B joint (w=5),Goal,C,,0.01,0.44784092056180125
+3B joint (w=5),Goal,D,,0.01,0.4652145363158104
+3B joint (w=10),Time,A,,1.0,0.7463634180341434
+3B joint (w=10),Time,B,,1.0,0.7752011822344137
+3B joint (w=10),Time,C,,0.03,0.6751320635864765
+3B joint (w=10),Time,D,,0.01,0.6258033525279795
+3B joint (w=10),SpaceNew,A,,0.001,0.8631874604301076
+3B joint (w=10),SpaceNew,B,,0.0001,0.8532627586211549
+3B joint (w=10),SpaceNew,C,,0.03,0.8497798701711069
+3B joint (w=10),SpaceNew,D,,0.001,0.8341488319153288
+3B joint (w=10),ObjectNew,A,,0.0003,0.778545586103931
+3B joint (w=10),ObjectNew,B,,0.01,0.8092790857974582
+3B joint (w=10),ObjectNew,C,,0.001,0.7570954249124098
+3B joint (w=10),ObjectNew,D,,0.0003,0.856563648704281
+3B joint (w=10),CharacterNew,A,,0.003,0.7714198834641657
+3B joint (w=10),CharacterNew,B,,0.01,0.8342303969985198
+3B joint (w=10),CharacterNew,C,,0.01,0.768613716630905
+3B joint (w=10),CharacterNew,D,,0.003,0.7370394451622636
+3B joint (w=10),Cause,A,,0.003,0.3412081851945746
+3B joint (w=10),Cause,B,,0.01,0.4204000352032565
+3B joint (w=10),Cause,C,,0.003,0.45958938655431614
+3B joint (w=10),Cause,D,,0.001,0.41236520215676853
+3B joint (w=10),Goal,A,,0.001,0.5926100920174847
+3B joint (w=10),Goal,B,,0.01,0.5783435495413626
+3B joint (w=10),Goal,C,,0.01,0.4438627039647356
+3B joint (w=10),Goal,D,,0.001,0.43411831901618014
+"3B joint, whole-seq pool (w=1)",Time,A,,0.003,0.4077973727117201
+"3B joint, whole-seq pool (w=1)",Time,B,,0.003,0.45356322156800943
+"3B joint, whole-seq pool (w=1)",Time,C,,0.03,0.3882269345980054
+"3B joint, whole-seq pool (w=1)",Time,D,,0.003,0.3390200406227484
+"3B joint, whole-seq pool (w=1)",SpaceNew,A,,0.003,0.7410713769236706
+"3B joint, whole-seq pool (w=1)",SpaceNew,B,,0.0003,0.6683239603860001
+"3B joint, whole-seq pool (w=1)",SpaceNew,C,,0.001,0.7468171716567751
+"3B joint, whole-seq pool (w=1)",SpaceNew,D,,0.001,0.5896862749644071
+"3B joint, whole-seq pool (w=1)",ObjectNew,A,,0.0003,0.5777417056135872
+"3B joint, whole-seq pool (w=1)",ObjectNew,B,,0.0003,0.5253080607191051
+"3B joint, whole-seq pool (w=1)",ObjectNew,C,,0.001,0.607889012390463
+"3B joint, whole-seq pool (w=1)",ObjectNew,D,,0.0003,0.6014443653391627
+"3B joint, whole-seq pool (w=1)",CharacterNew,A,,0.01,0.5940574218546754
+"3B joint, whole-seq pool (w=1)",CharacterNew,B,,0.003,0.6617005522225415
+"3B joint, whole-seq pool (w=1)",CharacterNew,C,,0.03,0.6173061572841322
+"3B joint, whole-seq pool (w=1)",CharacterNew,D,,0.003,0.5388974921368358
+"3B joint, whole-seq pool (w=1)",Cause,A,,0.1,0.3201156862940444
+"3B joint, whole-seq pool (w=1)",Cause,B,,0.003,0.3722814476020489
+"3B joint, whole-seq pool (w=1)",Cause,C,,0.001,0.3953753416503825
+"3B joint, whole-seq pool (w=1)",Cause,D,,0.3,0.38564256427328486
+"3B joint, whole-seq pool (w=1)",Goal,A,,0.001,0.5018302004516059
+"3B joint, whole-seq pool (w=1)",Goal,B,,0.001,0.44988414762297185
+"3B joint, whole-seq pool (w=1)",Goal,C,,0.003,0.3714598468323382
+"3B joint, whole-seq pool (w=1)",Goal,D,,0.003,0.4130398937216884
+"3B joint, whole-seq pool (w=3)",Time,A,,0.03,0.2830295947211107
+"3B joint, whole-seq pool (w=3)",Time,B,,0.0003,0.28524093280535934
+"3B joint, whole-seq pool (w=3)",Time,C,,0.0001,0.2245132909301212
+"3B joint, whole-seq pool (w=3)",Time,D,,0.01,0.2514852773842326
+"3B joint, whole-seq pool (w=3)",SpaceNew,A,,0.0001,0.5134733241292274
+"3B joint, whole-seq pool (w=3)",SpaceNew,B,,0.01,0.5215086634385304
+"3B joint, whole-seq pool (w=3)",SpaceNew,C,,0.003,0.6174679886825999
+"3B joint, whole-seq pool (w=3)",SpaceNew,D,,0.0003,0.3882071218330618
+"3B joint, whole-seq pool (w=3)",ObjectNew,A,,0.0003,0.41709518360911685
+"3B joint, whole-seq pool (w=3)",ObjectNew,B,,0.001,0.3432912657798644
+"3B joint, whole-seq pool (w=3)",ObjectNew,C,,0.0003,0.4114554400295587
+"3B joint, whole-seq pool (w=3)",ObjectNew,D,,0.0003,0.5101613786929955
+"3B joint, whole-seq pool (w=3)",CharacterNew,A,,0.03,0.5407035446614756
+"3B joint, whole-seq pool (w=3)",CharacterNew,B,,0.01,0.5419767291420743
+"3B joint, whole-seq pool (w=3)",CharacterNew,C,,0.001,0.5362306174568162
+"3B joint, whole-seq pool (w=3)",CharacterNew,D,,0.01,0.5283804307602477
+"3B joint, whole-seq pool (w=3)",Cause,A,,0.0001,0.2800627599695455
+"3B joint, whole-seq pool (w=3)",Cause,B,,0.1,0.30227464829498824
+"3B joint, whole-seq pool (w=3)",Cause,C,,0.01,0.3419157325315784
+"3B joint, whole-seq pool (w=3)",Cause,D,,0.0001,0.32073145705376377
+"3B joint, whole-seq pool (w=3)",Goal,A,,0.0001,0.37571689159082156
+"3B joint, whole-seq pool (w=3)",Goal,B,,0.03,0.39798989911199195
+"3B joint, whole-seq pool (w=3)",Goal,C,,0.0001,0.2893723543099136
+"3B joint, whole-seq pool (w=3)",Goal,D,,0.1,0.31504215187251244
+"3B joint, whole-seq pool (w=5)",Time,A,,0.03,0.2345336113209885
+"3B joint, whole-seq pool (w=5)",Time,B,,1.0,0.27035794933128354
+"3B joint, whole-seq pool (w=5)",Time,C,,0.3,0.2712804161017875
+"3B joint, whole-seq pool (w=5)",Time,D,,0.03,0.241987431668051
+"3B joint, whole-seq pool (w=5)",SpaceNew,A,,0.0001,0.45576374036689077
+"3B joint, whole-seq pool (w=5)",SpaceNew,B,,0.003,0.5136927318970256
+"3B joint, whole-seq pool (w=5)",SpaceNew,C,,0.001,0.5126408702519994
+"3B joint, whole-seq pool (w=5)",SpaceNew,D,,0.0001,0.32043854880180406
+"3B joint, whole-seq pool (w=5)",ObjectNew,A,,0.003,0.3414417365178804
+"3B joint, whole-seq pool (w=5)",ObjectNew,B,,0.003,0.34150408497966794
+"3B joint, whole-seq pool (w=5)",ObjectNew,C,,0.0001,0.3590543863694193
+"3B joint, whole-seq pool (w=5)",ObjectNew,D,,0.001,0.4366816083872993
+"3B joint, whole-seq pool (w=5)",CharacterNew,A,,0.003,0.5220877598001504
+"3B joint, whole-seq pool (w=5)",CharacterNew,B,,0.003,0.5537032904616322
+"3B joint, whole-seq pool (w=5)",CharacterNew,C,,0.001,0.5309123655579467
+"3B joint, whole-seq pool (w=5)",CharacterNew,D,,0.01,0.5404237320664104
+"3B joint, whole-seq pool (w=5)",Cause,A,,0.0001,0.2949248373634114
+"3B joint, whole-seq pool (w=5)",Cause,B,,0.0003,0.30556624175119135
+"3B joint, whole-seq pool (w=5)",Cause,C,,0.01,0.36837981542525416
+"3B joint, whole-seq pool (w=5)",Cause,D,,0.0001,0.29295101771627596
+"3B joint, whole-seq pool (w=5)",Goal,A,,0.0003,0.3556485929020831
+"3B joint, whole-seq pool (w=5)",Goal,B,,0.01,0.3800215363286288
+"3B joint, whole-seq pool (w=5)",Goal,C,,0.0001,0.3156447364981618
+"3B joint, whole-seq pool (w=5)",Goal,D,,0.1,0.3119767463569015
+"3B joint, whole-seq pool (w=10)",Time,A,,0.01,0.23891044035644562
+"3B joint, whole-seq pool (w=10)",Time,B,,1.0,0.21650044054729625
+"3B joint, whole-seq pool (w=10)",Time,C,,0.03,0.2554594287723364
+"3B joint, whole-seq pool (w=10)",Time,D,,0.003,0.23415301316519846
+"3B joint, whole-seq pool (w=10)",SpaceNew,A,,0.0003,0.42904611750177235
+"3B joint, whole-seq pool (w=10)",SpaceNew,B,,0.0001,0.5390084893641091
+"3B joint, whole-seq pool (w=10)",SpaceNew,C,,0.003,0.5522266571740557
+"3B joint, whole-seq pool (w=10)",SpaceNew,D,,0.0001,0.32432519425020634
+"3B joint, whole-seq pool (w=10)",ObjectNew,A,,0.0003,0.2733214157843649
+"3B joint, whole-seq pool (w=10)",ObjectNew,B,,0.003,0.27079722432966263
+"3B joint, whole-seq pool (w=10)",ObjectNew,C,,0.0001,0.2589099247519584
+"3B joint, whole-seq pool (w=10)",ObjectNew,D,,0.0003,0.33407652023227524
+"3B joint, whole-seq pool (w=10)",CharacterNew,A,,0.03,0.4916324462903467
+"3B joint, whole-seq pool (w=10)",CharacterNew,B,,0.01,0.5347849964284085
+"3B joint, whole-seq pool (w=10)",CharacterNew,C,,0.01,0.5360546249598755
+"3B joint, whole-seq pool (w=10)",CharacterNew,D,,0.03,0.5014370899035305
+"3B joint, whole-seq pool (w=10)",Cause,A,,0.1,0.28100071447357955
+"3B joint, whole-seq pool (w=10)",Cause,B,,0.0003,0.2748254132498655
+"3B joint, whole-seq pool (w=10)",Cause,C,,0.1,0.3688074300415802
+"3B joint, whole-seq pool (w=10)",Cause,D,,1.0,0.2679945264937435
+"3B joint, whole-seq pool (w=10)",Goal,A,,0.01,0.3683300527155351
+"3B joint, whole-seq pool (w=10)",Goal,B,,0.01,0.3454886168658158
+"3B joint, whole-seq pool (w=10)",Goal,C,,0.03,0.27343193900110896
+"3B joint, whole-seq pool (w=10)",Goal,D,,1.0,0.27433831338979686
+3A compare (nested w),Time,A,0.0,0.03,0.6996016918279445
+3A compare (nested w),Time,B,0.0,0.01,0.6959928361326869
+3A compare (nested w),Time,C,0.0,0.1,0.6275220893111221
+3A compare (nested w),Time,D,0.0,0.01,0.6083027773854389
+3A compare (nested w),SpaceNew,A,0.0,0.003,0.7136018661350452
+3A compare (nested w),SpaceNew,B,0.0,0.01,0.7073989106440443
+3A compare (nested w),SpaceNew,C,0.0,0.003,0.6931846171057546
+3A compare (nested w),SpaceNew,D,0.0,0.003,0.7580995927268743
+3A compare (nested w),ObjectNew,A,0.0,0.001,0.5812397966197443
+3A compare (nested w),ObjectNew,B,0.0,0.001,0.5770827330164852
+3A compare (nested w),ObjectNew,C,0.0,0.003,0.49956391451437737
+3A compare (nested w),ObjectNew,D,0.0,0.001,0.6185996617996761
+3A compare (nested w),CharacterNew,A,1.0,0.003,0.7455768471295139
+3A compare (nested w),CharacterNew,B,0.0,0.003,0.7584161338874599
+3A compare (nested w),CharacterNew,C,1.0,0.001,0.7239419081989227
+3A compare (nested w),CharacterNew,D,0.0,0.03,0.6520411033616491
+3A compare (nested w),Cause,A,5.0,0.0001,0.3936162561256609
+3A compare (nested w),Cause,B,5.0,0.01,0.5121619685140848
+3A compare (nested w),Cause,C,1.0,0.3,0.46830693118181704
+3A compare (nested w),Cause,D,1.0,0.003,0.46403328139205696
+3A compare (nested w),Goal,A,0.0,0.003,0.6313737745755309
+3A compare (nested w),Goal,B,0.0,0.003,0.580766784110708
+3A compare (nested w),Goal,C,3.0,0.001,0.42352362393990467
+3A compare (nested w),Goal,D,0.0,0.0001,0.4606199841478666
+3B joint (nested w),Time,A,0.0,0.03,0.7483660075858767
+3B joint (nested w),Time,B,0.0,0.01,0.7838353110532982
+3B joint (nested w),Time,C,1.0,0.3,0.7057138343748449
+3B joint (nested w),Time,D,10.0,0.01,0.6258033525279795
+3B joint (nested w),SpaceNew,A,10.0,0.001,0.8631874604301076
+3B joint (nested w),SpaceNew,B,10.0,0.0001,0.8532627586211549
+3B joint (nested w),SpaceNew,C,10.0,0.03,0.8497798701711069
+3B joint (nested w),SpaceNew,D,10.0,0.001,0.8341488319153288
+3B joint (nested w),ObjectNew,A,10.0,0.0003,0.778545586103931
+3B joint (nested w),ObjectNew,B,5.0,0.03,0.8205908853489033
+3B joint (nested w),ObjectNew,C,10.0,0.001,0.7570954249124098
+3B joint (nested w),ObjectNew,D,10.0,0.0003,0.856563648704281
+3B joint (nested w),CharacterNew,A,5.0,0.01,0.7825381230508528
+3B joint (nested w),CharacterNew,B,1.0,0.01,0.8472526745945119
+3B joint (nested w),CharacterNew,C,1.0,0.003,0.7875096104613792
+3B joint (nested w),CharacterNew,D,10.0,0.003,0.7370394451622636
+3B joint (nested w),Cause,A,0.0,0.0001,0.3829107767761464
+3B joint (nested w),Cause,B,0.0,0.03,0.4822701024967577
+3B joint (nested w),Cause,C,5.0,0.003,0.48956676899508406
+3B joint (nested w),Cause,D,1.0,0.1,0.4518332557132945
+3B joint (nested w),Goal,A,0.0,0.001,0.6253278426129594
+3B joint (nested w),Goal,B,0.0,0.01,0.6126965188966264
+3B joint (nested w),Goal,C,3.0,0.01,0.4616572970092893
+3B joint (nested w),Goal,D,3.0,0.03,0.477892574287345
+"3A compare (w=3, shuffled s0)",Time,A,,0.003,0.5419976689788634
+"3A compare (w=3, shuffled s0)",Time,B,,0.3,0.569472443215148
+"3A compare (w=3, shuffled s0)",Time,C,,0.003,0.46812921918002565
+"3A compare (w=3, shuffled s0)",Time,D,,0.03,0.5256673260862121
+"3A compare (w=3, shuffled s0)",SpaceNew,A,,1.0,0.5021466159292745
+"3A compare (w=3, shuffled s0)",SpaceNew,B,,0.03,0.5867459737427764
+"3A compare (w=3, shuffled s0)",SpaceNew,C,,1.0,0.6297432128374466
+"3A compare (w=3, shuffled s0)",SpaceNew,D,,1.0,0.7177316814874688
+"3A compare (w=3, shuffled s0)",ObjectNew,A,,0.003,0.48073108835480866
+"3A compare (w=3, shuffled s0)",ObjectNew,B,,0.03,0.5574749592510654
+"3A compare (w=3, shuffled s0)",ObjectNew,C,,0.01,0.4179164928377661
+"3A compare (w=3, shuffled s0)",ObjectNew,D,,0.0001,0.5635308758638962
+"3A compare (w=3, shuffled s0)",CharacterNew,A,,0.001,0.7181165034499056
+"3A compare (w=3, shuffled s0)",CharacterNew,B,,0.001,0.7395906278821892
+"3A compare (w=3, shuffled s0)",CharacterNew,C,,0.001,0.714652827830899
+"3A compare (w=3, shuffled s0)",CharacterNew,D,,0.001,0.6285426013272785
+"3A compare (w=3, shuffled s0)",Cause,A,,0.0001,0.40021210272526825
+"3A compare (w=3, shuffled s0)",Cause,B,,0.003,0.5103531130826418
+"3A compare (w=3, shuffled s0)",Cause,C,,0.0003,0.4062577370038684
+"3A compare (w=3, shuffled s0)",Cause,D,,0.0003,0.405281197049374
+"3A compare (w=3, shuffled s0)",Goal,A,,0.001,0.565677678843014
+"3A compare (w=3, shuffled s0)",Goal,B,,0.001,0.5559323015125768
+"3A compare (w=3, shuffled s0)",Goal,C,,0.0003,0.40408705232040304
+"3A compare (w=3, shuffled s0)",Goal,D,,0.0001,0.4433801359521723
+"3A compare (w=3, shuffled s1)",Time,A,,0.01,0.5471354800350389
+"3A compare (w=3, shuffled s1)",Time,B,,0.03,0.5743783422175274
+"3A compare (w=3, shuffled s1)",Time,C,,0.01,0.485368751744543
+"3A compare (w=3, shuffled s1)",Time,D,,1.0,0.5167370303641134
+"3A compare (w=3, shuffled s1)",SpaceNew,A,,0.003,0.5636385542825949
+"3A compare (w=3, shuffled s1)",SpaceNew,B,,0.03,0.59275015433903
+"3A compare (w=3, shuffled s1)",SpaceNew,C,,0.01,0.6137052007668345
+"3A compare (w=3, shuffled s1)",SpaceNew,D,,0.1,0.7075471825251416
+"3A compare (w=3, shuffled s1)",ObjectNew,A,,0.003,0.4871621461811144
+"3A compare (w=3, shuffled s1)",ObjectNew,B,,0.003,0.52924035227067
+"3A compare (w=3, shuffled s1)",ObjectNew,C,,0.003,0.4265568744253924
+"3A compare (w=3, shuffled s1)",ObjectNew,D,,0.0003,0.5523908550868203
+"3A compare (w=3, shuffled s1)",CharacterNew,A,,0.001,0.7124100023126055
+"3A compare (w=3, shuffled s1)",CharacterNew,B,,0.001,0.738644669920505
+"3A compare (w=3, shuffled s1)",CharacterNew,C,,0.003,0.7105804007616774
+"3A compare (w=3, shuffled s1)",CharacterNew,D,,0.0003,0.6105404486554741
+"3A compare (w=3, shuffled s1)",Cause,A,,0.0003,0.3932500036282103
+"3A compare (w=3, shuffled s1)",Cause,B,,0.003,0.5192901737077229
+"3A compare (w=3, shuffled s1)",Cause,C,,0.0003,0.38873158616658204
+"3A compare (w=3, shuffled s1)",Cause,D,,0.0001,0.3874481208366698
+"3A compare (w=3, shuffled s1)",Goal,A,,0.001,0.5648065726397448
+"3A compare (w=3, shuffled s1)",Goal,B,,0.001,0.5477752785440062
+"3A compare (w=3, shuffled s1)",Goal,C,,0.001,0.40690339090598043
+"3A compare (w=3, shuffled s1)",Goal,D,,0.0003,0.44949955636758593
+"3A compare (w=3, shuffled s2)",Time,A,,0.003,0.5349583063709699
+"3A compare (w=3, shuffled s2)",Time,B,,0.3,0.582984525696951
+"3A compare (w=3, shuffled s2)",Time,C,,0.03,0.4874096612072247
+"3A compare (w=3, shuffled s2)",Time,D,,0.03,0.5327546183217049
+"3A compare (w=3, shuffled s2)",SpaceNew,A,,0.001,0.5388343244694414
+"3A compare (w=3, shuffled s2)",SpaceNew,B,,1.0,0.6193427534446815
+"3A compare (w=3, shuffled s2)",SpaceNew,C,,0.03,0.6240891035960615
+"3A compare (w=3, shuffled s2)",SpaceNew,D,,0.03,0.7117293347954354
+"3A compare (w=3, shuffled s2)",ObjectNew,A,,0.003,0.4823989686082866
+"3A compare (w=3, shuffled s2)",ObjectNew,B,,0.003,0.5417176076780216
+"3A compare (w=3, shuffled s2)",ObjectNew,C,,0.001,0.4308378971001727
+"3A compare (w=3, shuffled s2)",ObjectNew,D,,0.0003,0.5760663685461204
+"3A compare (w=3, shuffled s2)",CharacterNew,A,,0.0003,0.7135790200487525
+"3A compare (w=3, shuffled s2)",CharacterNew,B,,0.001,0.7397827721592098
+"3A compare (w=3, shuffled s2)",CharacterNew,C,,0.003,0.7118609701343743
+"3A compare (w=3, shuffled s2)",CharacterNew,D,,0.001,0.6198513049616796
+"3A compare (w=3, shuffled s2)",Cause,A,,0.0001,0.39382673142495417
+"3A compare (w=3, shuffled s2)",Cause,B,,0.01,0.5145137754088515
+"3A compare (w=3, shuffled s2)",Cause,C,,0.0001,0.4160127329747179
+"3A compare (w=3, shuffled s2)",Cause,D,,0.0003,0.3988448315271982
+"3A compare (w=3, shuffled s2)",Goal,A,,0.003,0.58198617071234
+"3A compare (w=3, shuffled s2)",Goal,B,,0.0003,0.5553373894717871
+"3A compare (w=3, shuffled s2)",Goal,C,,0.001,0.4244982736861591
+"3A compare (w=3, shuffled s2)",Goal,D,,0.0001,0.44482329545600735
+"3A compare (w=3, unrelated s0)",Time,A,,1.0,0.5615309476148945
+"3A compare (w=3, unrelated s0)",Time,B,,0.01,0.5406868654174931
+"3A compare (w=3, unrelated s0)",Time,C,,0.03,0.4557976116920301
+"3A compare (w=3, unrelated s0)",Time,D,,0.03,0.49418748800982687
+"3A compare (w=3, unrelated s0)",SpaceNew,A,,0.001,0.6591652887464128
+"3A compare (w=3, unrelated s0)",SpaceNew,B,,0.003,0.742618131290745
+"3A compare (w=3, unrelated s0)",SpaceNew,C,,0.0003,0.6113638974597183
+"3A compare (w=3, unrelated s0)",SpaceNew,D,,0.0003,0.7007953697894983
+"3A compare (w=3, unrelated s0)",ObjectNew,A,,0.01,0.5222188037323238
+"3A compare (w=3, unrelated s0)",ObjectNew,B,,0.0001,0.5572865105743058
+"3A compare (w=3, unrelated s0)",ObjectNew,C,,0.003,0.4275440099515378
+"3A compare (w=3, unrelated s0)",ObjectNew,D,,0.003,0.5660247942603553
+"3A compare (w=3, unrelated s0)",CharacterNew,A,,0.001,0.7066169191497144
+"3A compare (w=3, unrelated s0)",CharacterNew,B,,0.003,0.754269246859182
+"3A compare (w=3, unrelated s0)",CharacterNew,C,,0.001,0.666576430968956
+"3A compare (w=3, unrelated s0)",CharacterNew,D,,0.0003,0.6102654833991241
+"3A compare (w=3, unrelated s0)",Cause,A,,0.001,0.3022662952213861
+"3A compare (w=3, unrelated s0)",Cause,B,,0.003,0.4229931660427539
+"3A compare (w=3, unrelated s0)",Cause,C,,0.0001,0.3786563271613419
+"3A compare (w=3, unrelated s0)",Cause,D,,0.0003,0.4225684017601949
+"3A compare (w=3, unrelated s0)",Goal,A,,0.003,0.6009555789840215
+"3A compare (w=3, unrelated s0)",Goal,B,,0.0003,0.5180790014518846
+"3A compare (w=3, unrelated s0)",Goal,C,,0.0003,0.3957126354229339
+"3A compare (w=3, unrelated s0)",Goal,D,,0.0003,0.4362246945183683
+"3A compare (w=3, unrelated s1)",Time,A,,0.01,0.593778537887803
+"3A compare (w=3, unrelated s1)",Time,B,,0.03,0.6008417233358027
+"3A compare (w=3, unrelated s1)",Time,C,,0.3,0.5770488781810097
+"3A compare (w=3, unrelated s1)",Time,D,,0.03,0.5073749917276315
+"3A compare (w=3, unrelated s1)",SpaceNew,A,,0.0003,0.522637643202767
+"3A compare (w=3, unrelated s1)",SpaceNew,B,,0.003,0.6308284697400061
+"3A compare (w=3, unrelated s1)",SpaceNew,C,,0.001,0.5824448211913978
+"3A compare (w=3, unrelated s1)",SpaceNew,D,,0.003,0.6798476816990876
+"3A compare (w=3, unrelated s1)",ObjectNew,A,,0.03,0.5855337328013465
+"3A compare (w=3, unrelated s1)",ObjectNew,B,,0.003,0.6082310587797456
+"3A compare (w=3, unrelated s1)",ObjectNew,C,,0.003,0.45075045847777795
+"3A compare (w=3, unrelated s1)",ObjectNew,D,,0.001,0.5676981921726246
+"3A compare (w=3, unrelated s1)",CharacterNew,A,,0.0003,0.7008610870427997
+"3A compare (w=3, unrelated s1)",CharacterNew,B,,0.001,0.7338356638014646
+"3A compare (w=3, unrelated s1)",CharacterNew,C,,0.003,0.6631088956333504
+"3A compare (w=3, unrelated s1)",CharacterNew,D,,0.001,0.6110247346450363
+"3A compare (w=3, unrelated s1)",Cause,A,,0.003,0.31186122772938346
+"3A compare (w=3, unrelated s1)",Cause,B,,0.003,0.401296052478642
+"3A compare (w=3, unrelated s1)",Cause,C,,0.0001,0.38280267523415024
+"3A compare (w=3, unrelated s1)",Cause,D,,0.0003,0.4410867540159944
+"3A compare (w=3, unrelated s1)",Goal,A,,0.001,0.5842807283471673
+"3A compare (w=3, unrelated s1)",Goal,B,,0.0003,0.5483954208411504
+"3A compare (w=3, unrelated s1)",Goal,C,,0.0003,0.4088898995356276
+"3A compare (w=3, unrelated s1)",Goal,D,,0.0003,0.5167690049008954
+"3A compare (w=3, unrelated s2)",Time,A,,0.01,0.5906446847216597
+"3A compare (w=3, unrelated s2)",Time,B,,0.01,0.595806773106509
+"3A compare (w=3, unrelated s2)",Time,C,,0.01,0.5186181027702053
+"3A compare (w=3, unrelated s2)",Time,D,,0.3,0.47717409690982154
+"3A compare (w=3, unrelated s2)",SpaceNew,A,,0.3,0.5869897309434499
+"3A compare (w=3, unrelated s2)",SpaceNew,B,,0.3,0.6623595935929688
+"3A compare (w=3, unrelated s2)",SpaceNew,C,,0.01,0.5959046475878313
+"3A compare (w=3, unrelated s2)",SpaceNew,D,,0.001,0.6824159421082547
+"3A compare (w=3, unrelated s2)",ObjectNew,A,,0.003,0.5193822095796609
+"3A compare (w=3, unrelated s2)",ObjectNew,B,,0.001,0.5423360586998612
+"3A compare (w=3, unrelated s2)",ObjectNew,C,,0.003,0.45513677524430945
+"3A compare (w=3, unrelated s2)",ObjectNew,D,,0.003,0.6698245367092701
+"3A compare (w=3, unrelated s2)",CharacterNew,A,,0.001,0.7265934839004174
+"3A compare (w=3, unrelated s2)",CharacterNew,B,,0.003,0.7586658988809102
+"3A compare (w=3, unrelated s2)",CharacterNew,C,,0.0003,0.6877757392164724
+"3A compare (w=3, unrelated s2)",CharacterNew,D,,0.003,0.6246996969370112
+"3A compare (w=3, unrelated s2)",Cause,A,,0.0003,0.3437294991100455
+"3A compare (w=3, unrelated s2)",Cause,B,,0.0001,0.4159650736625095
+"3A compare (w=3, unrelated s2)",Cause,C,,0.0003,0.37057561164249625
+"3A compare (w=3, unrelated s2)",Cause,D,,0.0001,0.3724880116764781
+"3A compare (w=3, unrelated s2)",Goal,A,,0.0003,0.573877639107451
+"3A compare (w=3, unrelated s2)",Goal,B,,0.001,0.5681315194533326
+"3A compare (w=3, unrelated s2)",Goal,C,,0.001,0.4017593689878048
+"3A compare (w=3, unrelated s2)",Goal,D,,0.0001,0.4429186451212194
+"3B joint (w=3, shuffled s0)",Time,A,,0.1,0.6934957580366232
+"3B joint (w=3, shuffled s0)",Time,B,,0.01,0.7544977821856739
+"3B joint (w=3, shuffled s0)",Time,C,,0.03,0.6387552775525797
+"3B joint (w=3, shuffled s0)",Time,D,,0.003,0.5659492464483302
+"3B joint (w=3, shuffled s0)",SpaceNew,A,,0.01,0.8220646741648602
+"3B joint (w=3, shuffled s0)",SpaceNew,B,,0.0001,0.8468252352158
+"3B joint (w=3, shuffled s0)",SpaceNew,C,,0.01,0.8280083121627951
+"3B joint (w=3, shuffled s0)",SpaceNew,D,,0.001,0.8006116675068956
+"3B joint (w=3, shuffled s0)",ObjectNew,A,,0.01,0.7392677456379948
+"3B joint (w=3, shuffled s0)",ObjectNew,B,,0.01,0.7819290837734957
+"3B joint (w=3, shuffled s0)",ObjectNew,C,,0.001,0.7112090482241508
+"3B joint (w=3, shuffled s0)",ObjectNew,D,,0.001,0.8274056126968641
+"3B joint (w=3, shuffled s0)",CharacterNew,A,,0.003,0.7593889845013475
+"3B joint (w=3, shuffled s0)",CharacterNew,B,,0.01,0.8082985669191313
+"3B joint (w=3, shuffled s0)",CharacterNew,C,,0.03,0.7595553645428379
+"3B joint (w=3, shuffled s0)",CharacterNew,D,,0.01,0.7260415619316615
+"3B joint (w=3, shuffled s0)",Cause,A,,0.01,0.3474711549923592
+"3B joint (w=3, shuffled s0)",Cause,B,,0.03,0.44708141305351906
+"3B joint (w=3, shuffled s0)",Cause,C,,0.003,0.4719301551675448
+"3B joint (w=3, shuffled s0)",Cause,D,,0.01,0.4214098945061428
+"3B joint (w=3, shuffled s0)",Goal,A,,0.003,0.567974142093691
+"3B joint (w=3, shuffled s0)",Goal,B,,0.03,0.5843268475284781
+"3B joint (w=3, shuffled s0)",Goal,C,,0.001,0.45064190404276544
+"3B joint (w=3, shuffled s0)",Goal,D,,0.03,0.48367614031071904
+"3B joint (w=3, shuffled s1)",Time,A,,0.1,0.6997159631098623
+"3B joint (w=3, shuffled s1)",Time,B,,0.03,0.7681645518986603
+"3B joint (w=3, shuffled s1)",Time,C,,0.03,0.6688243936443442
+"3B joint (w=3, shuffled s1)",Time,D,,0.03,0.584983103327695
+"3B joint (w=3, shuffled s1)",SpaceNew,A,,0.003,0.8296467333646097
+"3B joint (w=3, shuffled s1)",SpaceNew,B,,0.0001,0.8677967751527221
+"3B joint (w=3, shuffled s1)",SpaceNew,C,,0.003,0.8225400038217953
+"3B joint (w=3, shuffled s1)",SpaceNew,D,,0.003,0.8146238184119011
+"3B joint (w=3, shuffled s1)",ObjectNew,A,,0.001,0.750915316223954
+"3B joint (w=3, shuffled s1)",ObjectNew,B,,0.01,0.780085829913122
+"3B joint (w=3, shuffled s1)",ObjectNew,C,,0.0001,0.7116881449175544
+"3B joint (w=3, shuffled s1)",ObjectNew,D,,0.0003,0.8272101039377201
+"3B joint (w=3, shuffled s1)",CharacterNew,A,,0.003,0.7554797140380853
+"3B joint (w=3, shuffled s1)",CharacterNew,B,,0.01,0.8082824503312546
+"3B joint (w=3, shuffled s1)",CharacterNew,C,,0.03,0.7683866173348256
+"3B joint (w=3, shuffled s1)",CharacterNew,D,,0.01,0.7235920662671192
+"3B joint (w=3, shuffled s1)",Cause,A,,0.01,0.3572178119095455
+"3B joint (w=3, shuffled s1)",Cause,B,,0.03,0.45710680845469565
+"3B joint (w=3, shuffled s1)",Cause,C,,0.003,0.4746442289509279
+"3B joint (w=3, shuffled s1)",Cause,D,,0.01,0.423969362187885
+"3B joint (w=3, shuffled s1)",Goal,A,,0.001,0.5619817275432459
+"3B joint (w=3, shuffled s1)",Goal,B,,0.01,0.5735876898106521
+"3B joint (w=3, shuffled s1)",Goal,C,,0.001,0.4420126348767364
+"3B joint (w=3, shuffled s1)",Goal,D,,0.01,0.47255112426605667
+"3B joint (w=3, shuffled s2)",Time,A,,0.1,0.6973652049155962
+"3B joint (w=3, shuffled s2)",Time,B,,1.0,0.7652407067800024
+"3B joint (w=3, shuffled s2)",Time,C,,0.01,0.6497618665970402
+"3B joint (w=3, shuffled s2)",Time,D,,0.01,0.5824144919473677
+"3B joint (w=3, shuffled s2)",SpaceNew,A,,0.003,0.8477495712670895
+"3B joint (w=3, shuffled s2)",SpaceNew,B,,0.0003,0.8405999396711569
+"3B joint (w=3, shuffled s2)",SpaceNew,C,,0.03,0.8393143508948904
+"3B joint (w=3, shuffled s2)",SpaceNew,D,,0.001,0.8075593859516533
+"3B joint (w=3, shuffled s2)",ObjectNew,A,,0.0003,0.7442831809592697
+"3B joint (w=3, shuffled s2)",ObjectNew,B,,0.003,0.7719285376633108
+"3B joint (w=3, shuffled s2)",ObjectNew,C,,0.0003,0.7048744758764475
+"3B joint (w=3, shuffled s2)",ObjectNew,D,,0.001,0.8174752467452092
+"3B joint (w=3, shuffled s2)",CharacterNew,A,,0.003,0.7634897727687209
+"3B joint (w=3, shuffled s2)",CharacterNew,B,,0.01,0.8152495771283631
+"3B joint (w=3, shuffled s2)",CharacterNew,C,,0.03,0.757614571633442
+"3B joint (w=3, shuffled s2)",CharacterNew,D,,0.01,0.7189176393241131
+"3B joint (w=3, shuffled s2)",Cause,A,,0.01,0.36708559097098387
+"3B joint (w=3, shuffled s2)",Cause,B,,0.01,0.4515204405871244
+"3B joint (w=3, shuffled s2)",Cause,C,,0.003,0.47141482437356014
+"3B joint (w=3, shuffled s2)",Cause,D,,0.01,0.4258348109550194
+"3B joint (w=3, shuffled s2)",Goal,A,,0.001,0.5710905224470446
+"3B joint (w=3, shuffled s2)",Goal,B,,0.01,0.5839371196221611
+"3B joint (w=3, shuffled s2)",Goal,C,,0.01,0.4513219191561841
+"3B joint (w=3, shuffled s2)",Goal,D,,0.03,0.4609183686384902
+"3B joint (w=3, unrelated s0)",Time,A,,1.0,0.743965349171488
+"3B joint (w=3, unrelated s0)",Time,B,,1.0,0.7759828654192308
+"3B joint (w=3, unrelated s0)",Time,C,,0.01,0.6856907660480168
+"3B joint (w=3, unrelated s0)",Time,D,,0.03,0.5760166751826623
+"3B joint (w=3, unrelated s0)",SpaceNew,A,,0.001,0.7802676449367626
+"3B joint (w=3, unrelated s0)",SpaceNew,B,,0.0001,0.8130435498529419
+"3B joint (w=3, unrelated s0)",SpaceNew,C,,0.01,0.7429834560427505
+"3B joint (w=3, unrelated s0)",SpaceNew,D,,0.003,0.8287111434471427
+"3B joint (w=3, unrelated s0)",ObjectNew,A,,0.001,0.7059130734766335
+"3B joint (w=3, unrelated s0)",ObjectNew,B,,0.003,0.7895367190797162
+"3B joint (w=3, unrelated s0)",ObjectNew,C,,0.003,0.7140402275582097
+"3B joint (w=3, unrelated s0)",ObjectNew,D,,0.0001,0.803829180544109
+"3B joint (w=3, unrelated s0)",CharacterNew,A,,0.003,0.7740359782656433
+"3B joint (w=3, unrelated s0)",CharacterNew,B,,0.01,0.8171623791735599
+"3B joint (w=3, unrelated s0)",CharacterNew,C,,0.01,0.7401783326687964
+"3B joint (w=3, unrelated s0)",CharacterNew,D,,0.01,0.7086116761090477
+"3B joint (w=3, unrelated s0)",Cause,A,,0.0003,0.3724451552801993
+"3B joint (w=3, unrelated s0)",Cause,B,,0.01,0.4419677965321964
+"3B joint (w=3, unrelated s0)",Cause,C,,0.003,0.4245925190951332
+"3B joint (w=3, unrelated s0)",Cause,D,,0.001,0.4255429937663932
+"3B joint (w=3, unrelated s0)",Goal,A,,0.001,0.5943839862626189
+"3B joint (w=3, unrelated s0)",Goal,B,,0.003,0.5439931022220367
+"3B joint (w=3, unrelated s0)",Goal,C,,0.003,0.4461437691736079
+"3B joint (w=3, unrelated s0)",Goal,D,,0.001,0.4253174297350985
+"3B joint (w=3, unrelated s1)",Time,A,,0.03,0.7073799523319685
+"3B joint (w=3, unrelated s1)",Time,B,,0.1,0.7876530773318708
+"3B joint (w=3, unrelated s1)",Time,C,,0.03,0.6437745838575405
+"3B joint (w=3, unrelated s1)",Time,D,,0.01,0.6060694254973856
+"3B joint (w=3, unrelated s1)",SpaceNew,A,,0.01,0.8112511921311265
+"3B joint (w=3, unrelated s1)",SpaceNew,B,,0.001,0.8631411881491307
+"3B joint (w=3, unrelated s1)",SpaceNew,C,,0.001,0.7917616690006714
+"3B joint (w=3, unrelated s1)",SpaceNew,D,,0.003,0.8372874002463275
+"3B joint (w=3, unrelated s1)",ObjectNew,A,,0.001,0.7284527848020005
+"3B joint (w=3, unrelated s1)",ObjectNew,B,,0.01,0.8228146007806476
+"3B joint (w=3, unrelated s1)",ObjectNew,C,,0.001,0.7219534110989915
+"3B joint (w=3, unrelated s1)",ObjectNew,D,,0.001,0.8013290943110037
+"3B joint (w=3, unrelated s1)",CharacterNew,A,,0.003,0.7460060909325849
+"3B joint (w=3, unrelated s1)",CharacterNew,B,,0.01,0.8236117920178577
+"3B joint (w=3, unrelated s1)",CharacterNew,C,,0.03,0.757663322734141
+"3B joint (w=3, unrelated s1)",CharacterNew,D,,0.003,0.7009674768672455
+"3B joint (w=3, unrelated s1)",Cause,A,,0.01,0.36453259538170646
+"3B joint (w=3, unrelated s1)",Cause,B,,0.03,0.4498775860584831
+"3B joint (w=3, unrelated s1)",Cause,C,,0.001,0.44034087876431033
+"3B joint (w=3, unrelated s1)",Cause,D,,0.0003,0.41810246394576317
+"3B joint (w=3, unrelated s1)",Goal,A,,0.001,0.6076091973140302
+"3B joint (w=3, unrelated s1)",Goal,B,,0.003,0.568152777459699
+"3B joint (w=3, unrelated s1)",Goal,C,,0.0003,0.43973237220181677
+"3B joint (w=3, unrelated s1)",Goal,D,,0.0003,0.41037834850430027
+"3B joint (w=3, unrelated s2)",Time,A,,0.1,0.7380203410550665
+"3B joint (w=3, unrelated s2)",Time,B,,1.0,0.7628048790545549
+"3B joint (w=3, unrelated s2)",Time,C,,0.03,0.6519812011485041
+"3B joint (w=3, unrelated s2)",Time,D,,0.01,0.6031397521975693
+"3B joint (w=3, unrelated s2)",SpaceNew,A,,0.003,0.7953828073252094
+"3B joint (w=3, unrelated s2)",SpaceNew,B,,0.003,0.8455771741428181
+"3B joint (w=3, unrelated s2)",SpaceNew,C,,0.0003,0.7619672234349708
+"3B joint (w=3, unrelated s2)",SpaceNew,D,,0.001,0.837924358114765
+"3B joint (w=3, unrelated s2)",ObjectNew,A,,0.001,0.744823788487697
+"3B joint (w=3, unrelated s2)",ObjectNew,B,,0.03,0.8163310086289951
+"3B joint (w=3, unrelated s2)",ObjectNew,C,,0.0003,0.7100046402416119
+"3B joint (w=3, unrelated s2)",ObjectNew,D,,0.001,0.8092137358637634
+"3B joint (w=3, unrelated s2)",CharacterNew,A,,0.003,0.7658290426940445
+"3B joint (w=3, unrelated s2)",CharacterNew,B,,0.01,0.826345486252638
+"3B joint (w=3, unrelated s2)",CharacterNew,C,,0.03,0.7683618280075684
+"3B joint (w=3, unrelated s2)",CharacterNew,D,,0.01,0.7166948481259942
+"3B joint (w=3, unrelated s2)",Cause,A,,0.01,0.33001159874706804
+"3B joint (w=3, unrelated s2)",Cause,B,,0.3,0.44281529646312084
+"3B joint (w=3, unrelated s2)",Cause,C,,0.001,0.4556939296383735
+"3B joint (w=3, unrelated s2)",Cause,D,,0.01,0.43697428112649356
+"3B joint (w=3, unrelated s2)",Goal,A,,0.001,0.5860771089280034
+"3B joint (w=3, unrelated s2)",Goal,B,,0.01,0.6106778277286958
+"3B joint (w=3, unrelated s2)",Goal,C,,0.003,0.44923696241865163
+"3B joint (w=3, unrelated s2)",Goal,D,,0.0001,0.422607336710233

@@ -1,0 +1,1167 @@
+pair_id,condition,tok,kind,f604,f1567,f41
+C1_with_loc_p0,shift,Maya,name_O,0.0,185.60562133789062,676.7606811523438
+C1_with_loc_p0,shift, stood,other,1066.702392578125,-0.0,837.3348999023438
+C1_with_loc_p0,shift, with,other,1117.5906982421875,-0.0,375.27813720703125
+C1_with_loc_p0,shift, Lily,name_T,212.47567749023438,267.9913635253906,228.18145751953125
+C1_with_loc_p0,shift, by,other,686.4246826171875,-0.0,220.5263671875
+C1_with_loc_p0,shift, Lily,name_T,0.0,0.0,-0.0
+C1_with_loc_p0,shift,',other,-0.0,-0.0,0.0
+C1_with_loc_p0,shift,s,other,460.3647766113281,-0.0,0.0
+C1_with_loc_p0,shift, locker,other,372.8431701660156,0.0,0.0
+C1_with_loc_p0,shift,.,other,762.9359130859375,-0.0,0.0
+C1_with_loc_p0,shift, Lily,target_subject,716.3958740234375,0.0,0.0
+C1_with_loc_p0,shift, checked,other,1003.1473388671875,-0.0,365.15008544921875
+C1_with_loc_p0,shift, the,other,586.7314453125,-0.0,430.61859130859375
+C1_with_loc_p0,shift, time,other,0.0,365.7386474609375,291.72259521484375
+C1_with_loc_p0,shift,.,other,579.9447021484375,-0.0,0.0
+C1_with_loc_p0,noshift,Lily,name_T,0.0,216.1064453125,788.9833374023438
+C1_with_loc_p0,noshift, stood,other,928.30615234375,-0.0,855.6127319335938
+C1_with_loc_p0,noshift, with,other,986.3173828125,-0.0,412.86529541015625
+C1_with_loc_p0,noshift, Maya,name_O,228.82577514648438,334.11968994140625,0.0
+C1_with_loc_p0,noshift, by,other,607.5828857421875,-0.0,262.6053466796875
+C1_with_loc_p0,noshift, Lily,name_T,-0.0,0.0,-0.0
+C1_with_loc_p0,noshift,',other,-0.0,-0.0,0.0
+C1_with_loc_p0,noshift,s,other,218.91940307617188,-0.0,0.0
+C1_with_loc_p0,noshift, locker,other,308.3175964355469,0.0,0.0
+C1_with_loc_p0,noshift,.,other,710.3341064453125,-0.0,0.0
+C1_with_loc_p0,noshift, Lily,target_subject,639.9932861328125,162.4374237060547,0.0
+C1_with_loc_p0,noshift, checked,other,846.5589599609375,-0.0,474.54290771484375
+C1_with_loc_p0,noshift, the,other,477.4212951660156,-0.0,489.16558837890625
+C1_with_loc_p0,noshift, time,other,0.0,326.48895263671875,310.82635498046875
+C1_with_loc_p0,noshift,.,other,405.0942687988281,-0.0,0.0
+C1_with_loc_p1,shift,Lily,name_O,0.0,216.1064453125,788.9833374023438
+C1_with_loc_p1,shift, stood,other,928.30615234375,-0.0,855.6127319335938
+C1_with_loc_p1,shift, with,other,986.3173828125,-0.0,412.86529541015625
+C1_with_loc_p1,shift, Emma,name_T,0.0,351.69903564453125,0.0
+C1_with_loc_p1,shift, by,other,584.3653564453125,-0.0,289.1998291015625
+C1_with_loc_p1,shift, Emma,name_T,172.25692749023438,86.70494079589844,-0.0
+C1_with_loc_p1,shift,',other,-0.0,-0.0,0.0
+C1_with_loc_p1,shift,s,other,479.6172180175781,-0.0,0.0
+C1_with_loc_p1,shift, desk,other,495.3091735839844,0.0,222.93426513671875
+C1_with_loc_p1,shift,.,other,736.0028076171875,-0.0,0.0
+C1_with_loc_p1,shift, Emma,target_subject,627.518798828125,98.189697265625,0.0
+C1_with_loc_p1,shift, looked,other,1153.58740234375,-0.0,491.12689208984375
+C1_with_loc_p1,shift, up,other,1658.9305419921875,212.2935028076172,0.0
+C1_with_loc_p1,shift,.,other,1184.01611328125,-0.0,246.64630126953125
+C1_with_loc_p1,noshift,Emma,name_T,-0.0,222.37442016601562,695.9823608398438
+C1_with_loc_p1,noshift, stood,other,879.4261474609375,-0.0,889.3639526367188
+C1_with_loc_p1,noshift, with,other,1020.676513671875,-0.0,456.03265380859375
+C1_with_loc_p1,noshift, Lily,name_O,192.68167114257812,273.91973876953125,280.40826416015625
+C1_with_loc_p1,noshift, by,other,655.73193359375,-0.0,296.32012939453125
+C1_with_loc_p1,noshift, Emma,name_T,-0.0,93.84748840332031,-0.0
+C1_with_loc_p1,noshift,',other,-0.0,-0.0,0.0
+C1_with_loc_p1,noshift,s,other,319.0619201660156,-0.0,0.0
+C1_with_loc_p1,noshift, desk,other,447.2332458496094,0.0,225.46295166015625
+C1_with_loc_p1,noshift,.,other,644.2823486328125,-0.0,240.88531494140625
+C1_with_loc_p1,noshift, Emma,target_subject,448.2816467285156,144.05015563964844,0.0
+C1_with_loc_p1,noshift, looked,other,1033.3597412109375,-0.0,546.6137084960938
+C1_with_loc_p1,noshift, up,other,1529.9578857421875,177.18087768554688,0.0
+C1_with_loc_p1,noshift,.,other,1083.955810546875,-0.0,225.82769775390625
+C1_with_loc_p2,shift,Emma,name_O,-0.0,222.37442016601562,695.9823608398438
+C1_with_loc_p2,shift, stood,other,879.4261474609375,-0.0,889.3639526367188
+C1_with_loc_p2,shift, with,other,1020.676513671875,-0.0,456.03265380859375
+C1_with_loc_p2,shift, Jack,name_T,0.0,218.8116912841797,0.0
+C1_with_loc_p2,shift, by,other,602.7510986328125,-0.0,249.52996826171875
+C1_with_loc_p2,shift, Jack,name_T,-0.0,-0.0,-0.0
+C1_with_loc_p2,shift,',other,-0.0,-0.0,0.0
+C1_with_loc_p2,shift,s,other,354.9269104003906,-0.0,0.0
+C1_with_loc_p2,shift, bike,other,0.0,0.0,0.0
+C1_with_loc_p2,shift,.,other,554.9376220703125,-0.0,197.86138916015625
+C1_with_loc_p2,shift, Jack,target_subject,348.1234436035156,0.0,-0.0
+C1_with_loc_p2,shift, yawn,other,1268.0457763671875,0.0,0.0
+C1_with_loc_p2,shift,ed,other,1400.817138671875,320.4298400878906,0.0
+C1_with_loc_p2,shift, loudly,other,910.3260498046875,221.6636505126953,0.0
+C1_with_loc_p2,shift,.,other,478.1566467285156,-0.0,252.7076416015625
+C1_with_loc_p2,noshift,Jack,name_T,-0.0,0.0,579.1830444335938
+C1_with_loc_p2,noshift, stood,other,825.0357666015625,-0.0,839.0275268554688
+C1_with_loc_p2,noshift, with,other,925.5672607421875,-0.0,431.80914306640625
+C1_with_loc_p2,noshift, Emma,name_O,165.96005249023438,331.80133056640625,0.0
+C1_with_loc_p2,noshift, by,other,587.7061767578125,-0.0,304.1434326171875
+C1_with_loc_p2,noshift, Jack,name_T,-0.0,-0.0,-0.0
+C1_with_loc_p2,noshift,',other,-0.0,-0.0,0.0
+C1_with_loc_p2,noshift,s,other,0.0,-0.0,0.0
+C1_with_loc_p2,noshift, bike,other,0.0,0.0,0.0
+C1_with_loc_p2,noshift,.,other,550.062744140625,-0.0,0.0
+C1_with_loc_p2,noshift, Jack,target_subject,231.97573852539062,116.59507751464844,0.0
+C1_with_loc_p2,noshift, yawn,other,1145.77392578125,0.0,0.0
+C1_with_loc_p2,noshift,ed,other,1240.0562744140625,269.87445068359375,0.0
+C1_with_loc_p2,noshift, loudly,other,816.318603515625,213.56289672851562,0.0
+C1_with_loc_p2,noshift,.,other,487.1773986816406,-0.0,0.0
+C1_with_loc_p3,shift,Jack,name_O,-0.0,0.0,579.1830444335938
+C1_with_loc_p3,shift, stood,other,825.0357666015625,-0.0,839.0275268554688
+C1_with_loc_p3,shift, with,other,925.5672607421875,-0.0,431.80914306640625
+C1_with_loc_p3,shift, Sam,name_T,173.28030395507812,365.61041259765625,196.8974609375
+C1_with_loc_p3,shift, by,other,593.076171875,-0.0,282.69921875
+C1_with_loc_p3,shift, Sam,name_T,-0.0,-0.0,-0.0
+C1_with_loc_p3,shift,',other,-0.0,-0.0,219.8145751953125
+C1_with_loc_p3,shift,s,other,455.9979553222656,-0.0,0.0
+C1_with_loc_p3,shift, car,other,300.0574035644531,0.0,0.0
+C1_with_loc_p3,shift,.,other,602.02392578125,-0.0,0.0
+C1_with_loc_p3,shift, Sam,target_subject,504.0926208496094,0.0,0.0
+C1_with_loc_p3,shift, fixed,other,326.9635314941406,-0.0,555.6857299804688
+C1_with_loc_p3,shift, a,other,-0.0,-0.0,717.0885620117188
+C1_with_loc_p3,shift, sho,other,-0.0,-0.0,0.0
+C1_with_loc_p3,shift,elace,other,-0.0,-0.0,-0.0
+C1_with_loc_p3,shift,.,other,0.0,-0.0,226.5555419921875
+C1_with_loc_p3,noshift,Sam,name_T,-0.0,173.1448974609375,836.3927612304688
+C1_with_loc_p3,noshift, stood,other,768.815185546875,-0.0,901.8342895507812
+C1_with_loc_p3,noshift, with,other,841.5645751953125,-0.0,492.98785400390625
+C1_with_loc_p3,noshift, Jack,name_O,0.0,226.26463317871094,0.0
+C1_with_loc_p3,noshift, by,other,550.228271484375,-0.0,293.66680908203125
+C1_with_loc_p3,noshift, Sam,name_T,-0.0,0.0,-0.0
+C1_with_loc_p3,noshift,',other,-0.0,-0.0,0.0
+C1_with_loc_p3,noshift,s,other,173.01327514648438,-0.0,0.0
+C1_with_loc_p3,noshift, car,other,224.0235595703125,100.80754089355469,0.0
+C1_with_loc_p3,noshift,.,other,481.5375061035156,-0.0,0.0
+C1_with_loc_p3,noshift, Sam,target_subject,385.5569763183594,133.16519165039062,0.0
+C1_with_loc_p3,noshift, fixed,other,165.41482543945312,-0.0,591.5133666992188
+C1_with_loc_p3,noshift, a,other,-0.0,-0.0,741.2871704101562
+C1_with_loc_p3,noshift, sho,other,-0.0,-0.0,0.0
+C1_with_loc_p3,noshift,elace,other,-0.0,-0.0,-0.0
+C1_with_loc_p3,noshift,.,other,0.0,-0.0,236.70123291015625
+C1_with_loc_p4,shift,Sam,name_O,-0.0,173.1448974609375,836.3927612304688
+C1_with_loc_p4,shift, stood,other,768.815185546875,-0.0,901.8342895507812
+C1_with_loc_p4,shift, with,other,841.5645751953125,-0.0,492.98785400390625
+C1_with_loc_p4,shift, Lucy,name_T,225.76861572265625,298.0064697265625,251.7225341796875
+C1_with_loc_p4,shift, by,other,613.866455078125,-0.0,389.16497802734375
+C1_with_loc_p4,shift, Lucy,name_T,230.449951171875,0.0,-0.0
+C1_with_loc_p4,shift,',other,-0.0,-0.0,0.0
+C1_with_loc_p4,shift,s,other,374.0164489746094,-0.0,287.89691162109375
+C1_with_loc_p4,shift, door,other,667.897705078125,0.0,203.888427734375
+C1_with_loc_p4,shift,.,other,654.806396484375,-0.0,206.47576904296875
+C1_with_loc_p4,shift, Lucy,target_subject,620.9713134765625,96.71005249023438,0.0
+C1_with_loc_p4,shift, laughed,other,1237.0477294921875,99.18987274169922,377.34613037109375
+C1_with_loc_p4,shift,.,other,626.03857421875,-0.0,260.470458984375
+C1_with_loc_p4,noshift,Lucy,name_T,0.0,137.3953094482422,625.0084838867188
+C1_with_loc_p4,noshift, stood,other,930.220703125,-0.0,891.6998901367188
+C1_with_loc_p4,noshift, with,other,1007.3848876953125,-0.0,456.58380126953125
+C1_with_loc_p4,noshift, Sam,name_O,191.30157470703125,389.8557434082031,213.289794921875
+C1_with_loc_p4,noshift, by,other,661.585205078125,-0.0,279.54290771484375
+C1_with_loc_p4,noshift, Lucy,name_T,0.0,96.7174072265625,-0.0
+C1_with_loc_p4,noshift,',other,-0.0,-0.0,0.0
+C1_with_loc_p4,noshift,s,other,222.83560180664062,-0.0,0.0
+C1_with_loc_p4,noshift, door,other,605.3863525390625,0.0,0.0
+C1_with_loc_p4,noshift,.,other,673.7608642578125,-0.0,0.0
+C1_with_loc_p4,noshift, Lucy,target_subject,554.9085693359375,199.55667114257812,0.0
+C1_with_loc_p4,noshift, laughed,other,1179.6624755859375,0.0,358.72564697265625
+C1_with_loc_p4,noshift,.,other,633.2528076171875,-0.0,0.0
+C1_with_loc_p5,shift,Lucy,name_O,0.0,137.3953094482422,625.0084838867188
+C1_with_loc_p5,shift, stood,other,930.220703125,-0.0,891.6998901367188
+C1_with_loc_p5,shift, with,other,1007.3848876953125,-0.0,456.58380126953125
+C1_with_loc_p5,shift, Ben,name_T,170.8360595703125,379.4454345703125,276.7127685546875
+C1_with_loc_p5,shift, by,other,625.746337890625,-0.0,322.07952880859375
+C1_with_loc_p5,shift, Ben,name_T,-0.0,0.0,-0.0
+C1_with_loc_p5,shift,',other,-0.0,-0.0,0.0
+C1_with_loc_p5,shift,s,other,508.1374816894531,-0.0,0.0
+C1_with_loc_p5,shift, table,other,384.8371887207031,0.0,283.18817138671875
+C1_with_loc_p5,shift,.,other,685.56689453125,-0.0,0.0
+C1_with_loc_p5,shift, Ben,target_subject,486.7300109863281,154.5075225830078,0.0
+C1_with_loc_p5,shift, found,other,517.563232421875,-0.0,340.77276611328125
+C1_with_loc_p5,shift, a,other,282.3583068847656,-0.0,834.4508666992188
+C1_with_loc_p5,shift, pen,other,391.2288513183594,266.4212341308594,304.759521484375
+C1_with_loc_p5,shift,.,other,212.99188232421875,-0.0,0.0
+C1_with_loc_p5,noshift,Ben,name_T,-0.0,171.20947265625,1079.491943359375
+C1_with_loc_p5,noshift, stood,other,1012.8446044921875,-0.0,776.1941528320312
+C1_with_loc_p5,noshift, with,other,897.034912109375,-0.0,513.9672241210938
+C1_with_loc_p5,noshift, Lucy,name_O,244.00808715820312,285.8273010253906,263.90289306640625
+C1_with_loc_p5,noshift, by,other,704.4271240234375,-0.0,354.04425048828125
+C1_with_loc_p5,noshift, Ben,name_T,-0.0,96.42967224121094,0.0
+C1_with_loc_p5,noshift,',other,-0.0,-0.0,0.0
+C1_with_loc_p5,noshift,s,other,246.34201049804688,-0.0,0.0
+C1_with_loc_p5,noshift, table,other,334.2897033691406,0.0,299.86053466796875
+C1_with_loc_p5,noshift,.,other,759.1055908203125,-0.0,0.0
+C1_with_loc_p5,noshift, Ben,target_subject,364.1216125488281,189.9139404296875,228.46124267578125
+C1_with_loc_p5,noshift, found,other,407.0921936035156,-0.0,503.52044677734375
+C1_with_loc_p5,noshift, a,other,255.31317138671875,-0.0,798.1475219726562
+C1_with_loc_p5,noshift, pen,other,371.1387023925781,204.92373657226562,280.24249267578125
+C1_with_loc_p5,noshift,.,other,187.34075927734375,-0.0,0.0
+C2_talk_about_p0,shift,Jack,name_O,-0.0,0.0,579.1830444335938
+C2_talk_about_p0,shift, talked,other,211.70230102539062,-0.0,937.2854614257812
+C2_talk_about_p0,shift, to,other,151.67453002929688,-0.0,793.1832885742188
+C2_talk_about_p0,shift, Sam,name_T,0.0,160.96636962890625,343.32952880859375
+C2_talk_about_p0,shift, about,other,-0.0,-0.0,1215.517578125
+C2_talk_about_p0,shift, Sam,name_T,-0.0,0.0,243.37255859375
+C2_talk_about_p0,shift,',other,-0.0,-0.0,241.17901611328125
+C2_talk_about_p0,shift,s,other,-0.0,-0.0,1015.5808715820312
+C2_talk_about_p0,shift, new,other,-0.0,-0.0,1147.205078125
+C2_talk_about_p0,shift, puppy,other,-0.0,0.0,232.41082763671875
+C2_talk_about_p0,shift,.,other,0.0,-0.0,283.11431884765625
+C2_talk_about_p0,shift, Sam,target_subject,491.1166076660156,107.9068374633789,223.90582275390625
+C2_talk_about_p0,shift, smiled,other,1870.2972412109375,283.16094970703125,0.0
+C2_talk_about_p0,shift,.,other,605.513427734375,-0.0,0.0
+C2_talk_about_p0,noshift,Sam,name_T,-0.0,173.1448974609375,836.3927612304688
+C2_talk_about_p0,noshift, talked,other,0.0,-0.0,1079.81689453125
+C2_talk_about_p0,noshift, to,other,0.0,0.0,970.7267456054688
+C2_talk_about_p0,noshift, Jack,name_O,-0.0,0.0,317.59564208984375
+C2_talk_about_p0,noshift, about,other,-0.0,-0.0,1196.550537109375
+C2_talk_about_p0,noshift, Sam,name_T,-0.0,126.05101013183594,261.2667236328125
+C2_talk_about_p0,noshift,',other,-0.0,-0.0,239.9407958984375
+C2_talk_about_p0,noshift,s,other,-0.0,-0.0,959.7858276367188
+C2_talk_about_p0,noshift, new,other,-0.0,0.0,1130.322998046875
+C2_talk_about_p0,noshift, puppy,other,-0.0,0.0,229.3004150390625
+C2_talk_about_p0,noshift,.,other,0.0,-0.0,310.8538818359375
+C2_talk_about_p0,noshift, Sam,target_subject,332.7105407714844,159.93917846679688,250.26556396484375
+C2_talk_about_p0,noshift, smiled,other,1829.7860107421875,270.813720703125,236.46875
+C2_talk_about_p0,noshift,.,other,536.3961181640625,-0.0,207.42669677734375
+C2_talk_about_p1,shift,Sam,name_O,-0.0,173.1448974609375,836.3927612304688
+C2_talk_about_p1,shift, talked,other,0.0,-0.0,1079.81689453125
+C2_talk_about_p1,shift, to,other,0.0,0.0,970.7267456054688
+C2_talk_about_p1,shift, Lucy,name_T,0.0,108.34455871582031,404.24066162109375
+C2_talk_about_p1,shift, about,other,-0.0,-0.0,1247.986328125
+C2_talk_about_p1,shift, Lucy,name_T,-0.0,0.0,340.40447998046875
+C2_talk_about_p1,shift,',other,-0.0,-0.0,230.5052490234375
+C2_talk_about_p1,shift,s,other,-0.0,-0.0,1143.64697265625
+C2_talk_about_p1,shift, science,other,-0.0,0.0,324.20989990234375
+C2_talk_about_p1,shift, project,other,-0.0,0.0,510.61627197265625
+C2_talk_about_p1,shift,.,other,226.24508666992188,-0.0,337.48321533203125
+C2_talk_about_p1,shift, Lucy,target_subject,503.9483337402344,0.0,232.86419677734375
+C2_talk_about_p1,shift, nodded,other,1693.6971435546875,124.98092651367188,0.0
+C2_talk_about_p1,shift,.,other,818.7862548828125,-0.0,244.46148681640625
+C2_talk_about_p1,noshift,Lucy,name_T,0.0,137.3953094482422,625.0084838867188
+C2_talk_about_p1,noshift, talked,other,0.0,-0.0,998.6769409179688
+C2_talk_about_p1,noshift, to,other,0.0,-0.0,908.7203979492188
+C2_talk_about_p1,noshift, Sam,name_O,-0.0,190.6455535888672,342.41339111328125
+C2_talk_about_p1,noshift, about,other,-0.0,-0.0,1267.864013671875
+C2_talk_about_p1,noshift, Lucy,name_T,-0.0,127.32412719726562,259.55963134765625
+C2_talk_about_p1,noshift,',other,-0.0,-0.0,0.0
+C2_talk_about_p1,noshift,s,other,-0.0,-0.0,1008.8513793945312
+C2_talk_about_p1,noshift, science,other,-0.0,0.0,303.827880859375
+C2_talk_about_p1,noshift, project,other,-0.0,0.0,504.94183349609375
+C2_talk_about_p1,noshift,.,other,185.17575073242188,-0.0,293.43902587890625
+C2_talk_about_p1,noshift, Lucy,target_subject,308.2700500488281,99.18328857421875,256.95831298828125
+C2_talk_about_p1,noshift, nodded,other,1677.5567626953125,88.150146484375,0.0
+C2_talk_about_p1,noshift,.,other,709.3150634765625,-0.0,0.0
+C2_talk_about_p2,shift,Lucy,name_O,0.0,137.3953094482422,625.0084838867188
+C2_talk_about_p2,shift, talked,other,0.0,-0.0,998.6769409179688
+C2_talk_about_p2,shift, to,other,0.0,-0.0,908.7203979492188
+C2_talk_about_p2,shift, Ben,name_T,-0.0,189.1351318359375,395.64862060546875
+C2_talk_about_p2,shift, about,other,-0.0,-0.0,1241.623046875
+C2_talk_about_p2,shift, Ben,name_T,-0.0,161.09100341796875,317.4306640625
+C2_talk_about_p2,shift,',other,-0.0,-0.0,218.73345947265625
+C2_talk_about_p2,shift,s,other,-0.0,-0.0,1118.997802734375
+C2_talk_about_p2,shift, birthday,other,-0.0,156.13021850585938,426.01019287109375
+C2_talk_about_p2,shift,.,other,-0.0,-0.0,206.0675048828125
+C2_talk_about_p2,shift, Ben,target_subject,397.2621154785156,110.82452392578125,272.76544189453125
+C2_talk_about_p2,shift, shrugged,other,1385.0753173828125,0.0,-0.0
+C2_talk_about_p2,shift,.,other,512.73828125,-0.0,0.0
+C2_talk_about_p2,noshift,Ben,name_T,-0.0,171.20947265625,1079.491943359375
+C2_talk_about_p2,noshift, talked,other,-0.0,-0.0,1049.55419921875
+C2_talk_about_p2,noshift, to,other,-0.0,0.0,1085.76611328125
+C2_talk_about_p2,noshift, Lucy,name_O,-0.0,148.2337188720703,403.48944091796875
+C2_talk_about_p2,noshift, about,other,-0.0,-0.0,1294.961181640625
+C2_talk_about_p2,noshift, Ben,name_T,-0.0,264.5089416503906,403.88153076171875
+C2_talk_about_p2,noshift,',other,-0.0,-0.0,222.8779296875
+C2_talk_about_p2,noshift,s,other,-0.0,-0.0,1067.57958984375
+C2_talk_about_p2,noshift, birthday,other,-0.0,172.3616943359375,422.95343017578125
+C2_talk_about_p2,noshift,.,other,-0.0,-0.0,231.05865478515625
+C2_talk_about_p2,noshift, Ben,target_subject,224.08169555664062,150.96128845214844,281.53668212890625
+C2_talk_about_p2,noshift, shrugged,other,1391.7701416015625,0.0,0.0
+C2_talk_about_p2,noshift,.,other,557.614990234375,-0.0,0.0
+C2_talk_about_p3,shift,Ben,name_O,-0.0,171.20947265625,1079.491943359375
+C2_talk_about_p3,shift, talked,other,-0.0,-0.0,1049.55419921875
+C2_talk_about_p3,shift, to,other,-0.0,0.0,1085.76611328125
+C2_talk_about_p3,shift, Anna,name_T,-0.0,188.20509338378906,433.82940673828125
+C2_talk_about_p3,shift, about,other,-0.0,-0.0,1337.710205078125
+C2_talk_about_p3,shift, Anna,name_T,-0.0,87.58416748046875,445.06195068359375
+C2_talk_about_p3,shift,',other,-0.0,-0.0,198.0831298828125
+C2_talk_about_p3,shift,s,other,-0.0,-0.0,1139.844970703125
+C2_talk_about_p3,shift, summer,other,-0.0,-0.0,612.9130249023438
+C2_talk_about_p3,shift, trip,other,-0.0,0.0,522.5123901367188
+C2_talk_about_p3,shift,.,other,-0.0,-0.0,449.57733154296875
+C2_talk_about_p3,shift, Anna,target_subject,341.8458557128906,125.81624603271484,240.61090087890625
+C2_talk_about_p3,shift, sighed,other,1504.6279296875,150.66543579101562,426.69085693359375
+C2_talk_about_p3,shift,.,other,677.45751953125,-0.0,402.18328857421875
+C2_talk_about_p3,noshift,Anna,name_T,-0.0,215.826416015625,910.4894409179688
+C2_talk_about_p3,noshift, talked,other,-0.0,-0.0,1044.465576171875
+C2_talk_about_p3,noshift, to,other,-0.0,0.0,1075.859375
+C2_talk_about_p3,noshift, Ben,name_O,-0.0,191.38623046875,480.12347412109375
+C2_talk_about_p3,noshift, about,other,-0.0,-0.0,1286.440673828125
+C2_talk_about_p3,noshift, Anna,name_T,-0.0,200.93138122558594,423.38079833984375
+C2_talk_about_p3,noshift,',other,-0.0,-0.0,211.264404296875
+C2_talk_about_p3,noshift,s,other,-0.0,-0.0,1116.28515625
+C2_talk_about_p3,noshift, summer,other,-0.0,-0.0,591.6109008789062
+C2_talk_about_p3,noshift, trip,other,-0.0,0.0,524.7916870117188
+C2_talk_about_p3,noshift,.,other,-0.0,-0.0,362.49224853515625
+C2_talk_about_p3,noshift, Anna,target_subject,0.0,171.41165161132812,266.85076904296875
+C2_talk_about_p3,noshift, sighed,other,1398.694580078125,136.3633270263672,455.08648681640625
+C2_talk_about_p3,noshift,.,other,564.237548828125,-0.0,322.31634521484375
+C2_talk_about_p4,shift,Anna,name_O,-0.0,215.826416015625,910.4894409179688
+C2_talk_about_p4,shift, talked,other,-0.0,-0.0,1044.465576171875
+C2_talk_about_p4,shift, to,other,-0.0,0.0,1075.859375
+C2_talk_about_p4,shift, Maya,name_T,-0.0,170.8656005859375,365.94061279296875
+C2_talk_about_p4,shift, about,other,-0.0,-0.0,1303.559326171875
+C2_talk_about_p4,shift, Maya,name_T,-0.0,0.0,366.18609619140625
+C2_talk_about_p4,shift,',other,-0.0,-0.0,213.71356201171875
+C2_talk_about_p4,shift,s,other,-0.0,-0.0,1144.44580078125
+C2_talk_about_p4,shift, haircut,other,0.0,199.52467346191406,419.33062744140625
+C2_talk_about_p4,shift,.,other,0.0,-0.0,388.35052490234375
+C2_talk_about_p4,shift, Maya,target_subject,475.9695739746094,0.0,287.23809814453125
+C2_talk_about_p4,shift, grinned,other,1774.4454345703125,230.6450958251953,0.0
+C2_talk_about_p4,shift,.,other,758.948974609375,-0.0,0.0
+C2_talk_about_p4,noshift,Maya,name_T,0.0,185.60562133789062,676.7606811523438
+C2_talk_about_p4,noshift, talked,other,223.01705932617188,-0.0,944.7626342773438
+C2_talk_about_p4,noshift, to,other,163.731689453125,-0.0,790.3549194335938
+C2_talk_about_p4,noshift, Anna,name_O,0.0,133.15423583984375,335.75616455078125
+C2_talk_about_p4,noshift, about,other,-0.0,-0.0,1234.364013671875
+C2_talk_about_p4,noshift, Maya,name_T,-0.0,0.0,247.636474609375
+C2_talk_about_p4,noshift,',other,-0.0,-0.0,0.0
+C2_talk_about_p4,noshift,s,other,-0.0,-0.0,987.8195190429688
+C2_talk_about_p4,noshift, haircut,other,0.0,201.4359130859375,382.35394287109375
+C2_talk_about_p4,noshift,.,other,0.0,-0.0,286.08367919921875
+C2_talk_about_p4,noshift, Maya,target_subject,362.7351379394531,92.44795227050781,299.06201171875
+C2_talk_about_p4,noshift, grinned,other,1667.3218994140625,233.92893981933594,0.0
+C2_talk_about_p4,noshift,.,other,561.7158203125,-0.0,0.0
+C2_talk_about_p5,shift,Maya,name_O,0.0,185.60562133789062,676.7606811523438
+C2_talk_about_p5,shift, talked,other,223.01705932617188,-0.0,944.7626342773438
+C2_talk_about_p5,shift, to,other,163.731689453125,-0.0,790.3549194335938
+C2_talk_about_p5,shift, Lily,name_T,0.0,104.6211166381836,349.18096923828125
+C2_talk_about_p5,shift, about,other,-0.0,-0.0,1146.398681640625
+C2_talk_about_p5,shift, Lily,name_T,-0.0,0.0,311.63311767578125
+C2_talk_about_p5,shift,',other,-0.0,-0.0,0.0
+C2_talk_about_p5,shift,s,other,-0.0,-0.0,1016.9540405273438
+C2_talk_about_p5,shift, old,other,-0.0,-0.0,898.7238159179688
+C2_talk_about_p5,shift, shoes,other,0.0,168.4175567626953,337.95855712890625
+C2_talk_about_p5,shift,.,other,166.11386108398438,-0.0,232.9619140625
+C2_talk_about_p5,shift, Lily,target_subject,562.5457763671875,0.0,219.27789306640625
+C2_talk_about_p5,shift, looked,other,1153.038818359375,-0.0,506.13372802734375
+C2_talk_about_p5,shift, away,other,1712.5836181640625,220.16790771484375,206.3385009765625
+C2_talk_about_p5,shift,.,other,786.2569580078125,-0.0,0.0
+C2_talk_about_p5,noshift,Lily,name_T,0.0,216.1064453125,788.9833374023438
+C2_talk_about_p5,noshift, talked,other,248.47406005859375,-0.0,896.7909545898438
+C2_talk_about_p5,noshift, to,other,206.65371704101562,-0.0,774.7924194335938
+C2_talk_about_p5,noshift, Maya,name_O,0.0,143.99517822265625,258.5587158203125
+C2_talk_about_p5,noshift, about,other,-0.0,-0.0,1164.90771484375
+C2_talk_about_p5,noshift, Lily,name_T,-0.0,0.0,198.19915771484375
+C2_talk_about_p5,noshift,',other,-0.0,-0.0,0.0
+C2_talk_about_p5,noshift,s,other,-0.0,-0.0,865.8283081054688
+C2_talk_about_p5,noshift, old,other,-0.0,-0.0,857.0003051757812
+C2_talk_about_p5,noshift, shoes,other,0.0,176.89584350585938,306.97991943359375
+C2_talk_about_p5,noshift,.,other,169.69485473632812,-0.0,0.0
+C2_talk_about_p5,noshift, Lily,target_subject,320.6931457519531,0.0,306.54229736328125
+C2_talk_about_p5,noshift, looked,other,1030.345458984375,-0.0,540.6911010742188
+C2_talk_about_p5,noshift, away,other,1625.6268310546875,216.5874786376953,207.43939208984375
+C2_talk_about_p5,noshift,.,other,824.104736328125,-0.0,0.0
+C3_fronted_prior_p0,shift,At,other,-0.0,-0.0,1563.707763671875
+C3_fronted_prior_p0,shift, recess,other,-0.0,-0.0,733.3722534179688
+C3_fronted_prior_p0,shift,",",other,-0.0,-0.0,1111.423828125
+C3_fronted_prior_p0,shift, Ben,name_O,0.0,351.45428466796875,576.8612670898438
+C3_fronted_prior_p0,shift, waited,other,752.6658935546875,-0.0,566.4183959960938
+C3_fronted_prior_p0,shift, for,other,0.0,-0.0,645.9540405273438
+C3_fronted_prior_p0,shift, Anna,name_T,0.0,216.0622100830078,269.00103759765625
+C3_fronted_prior_p0,shift, near,other,0.0,-0.0,501.82196044921875
+C3_fronted_prior_p0,shift, Anna,name_T,-0.0,99.08245849609375,-0.0
+C3_fronted_prior_p0,shift,',other,-0.0,-0.0,0.0
+C3_fronted_prior_p0,shift,s,other,0.0,-0.0,297.12017822265625
+C3_fronted_prior_p0,shift, classroom,other,202.75088500976562,-0.0,241.26361083984375
+C3_fronted_prior_p0,shift,.,other,0.0,-0.0,370.25762939453125
+C3_fronted_prior_p0,shift, Anna,target_subject,352.0860290527344,190.46273803710938,0.0
+C3_fronted_prior_p0,shift, came,other,0.0,0.0,0.0
+C3_fronted_prior_p0,shift, out,other,0.0,0.0,334.10198974609375
+C3_fronted_prior_p0,shift, slowly,other,736.9100341796875,291.251220703125,203.44110107421875
+C3_fronted_prior_p0,shift,.,other,169.63275146484375,-0.0,214.95758056640625
+C3_fronted_prior_p0,noshift,At,other,-0.0,-0.0,1563.707763671875
+C3_fronted_prior_p0,noshift, recess,other,-0.0,-0.0,733.3722534179688
+C3_fronted_prior_p0,noshift,",",other,-0.0,-0.0,1111.423828125
+C3_fronted_prior_p0,noshift, Anna,name_T,0.0,316.98065185546875,536.2393188476562
+C3_fronted_prior_p0,noshift, waited,other,756.287353515625,-0.0,553.9137573242188
+C3_fronted_prior_p0,noshift, for,other,157.74179077148438,-0.0,656.4406127929688
+C3_fronted_prior_p0,noshift, Ben,name_O,0.0,205.4242706298828,299.442626953125
+C3_fronted_prior_p0,noshift, near,other,0.0,-0.0,498.56781005859375
+C3_fronted_prior_p0,noshift, Anna,name_T,-0.0,143.2375946044922,0.0
+C3_fronted_prior_p0,noshift,',other,-0.0,-0.0,0.0
+C3_fronted_prior_p0,noshift,s,other,-0.0,-0.0,275.08905029296875
+C3_fronted_prior_p0,noshift, classroom,other,0.0,0.0,251.10198974609375
+C3_fronted_prior_p0,noshift,.,other,0.0,-0.0,390.19281005859375
+C3_fronted_prior_p0,noshift, Anna,target_subject,252.65969848632812,190.3585662841797,271.59918212890625
+C3_fronted_prior_p0,noshift, came,other,-0.0,0.0,0.0
+C3_fronted_prior_p0,noshift, out,other,0.0,0.0,279.77740478515625
+C3_fronted_prior_p0,noshift, slowly,other,670.2381591796875,333.12774658203125,247.80035400390625
+C3_fronted_prior_p0,noshift,.,other,229.61367797851562,-0.0,0.0
+C3_fronted_prior_p1,shift,At,other,-0.0,-0.0,1563.707763671875
+C3_fronted_prior_p1,shift, recess,other,-0.0,-0.0,733.3722534179688
+C3_fronted_prior_p1,shift,",",other,-0.0,-0.0,1111.423828125
+C3_fronted_prior_p1,shift, Anna,name_O,0.0,316.98065185546875,536.2393188476562
+C3_fronted_prior_p1,shift, waited,other,756.287353515625,-0.0,553.9137573242188
+C3_fronted_prior_p1,shift, for,other,157.74179077148438,-0.0,656.4406127929688
+C3_fronted_prior_p1,shift, Maya,name_T,0.0,187.3621368408203,255.11370849609375
+C3_fronted_prior_p1,shift, near,other,0.0,-0.0,496.32965087890625
+C3_fronted_prior_p1,shift, Maya,name_T,-0.0,0.0,-0.0
+C3_fronted_prior_p1,shift,',other,-0.0,-0.0,0.0
+C3_fronted_prior_p1,shift,s,other,0.0,-0.0,283.31134033203125
+C3_fronted_prior_p1,shift, locker,other,175.61581420898438,-0.0,0.0
+C3_fronted_prior_p1,shift,.,other,0.0,-0.0,292.72772216796875
+C3_fronted_prior_p1,shift, Maya,target_subject,425.1632385253906,138.7436065673828,0.0
+C3_fronted_prior_p1,shift, waved,other,1138.9852294921875,0.0,0.0
+C3_fronted_prior_p1,shift,.,other,0.0,-0.0,243.6357421875
+C3_fronted_prior_p1,noshift,At,other,-0.0,-0.0,1563.707763671875
+C3_fronted_prior_p1,noshift, recess,other,-0.0,-0.0,733.3722534179688
+C3_fronted_prior_p1,noshift,",",other,-0.0,-0.0,1111.423828125
+C3_fronted_prior_p1,noshift, Maya,name_T,0.0,297.57049560546875,493.22479248046875
+C3_fronted_prior_p1,noshift, waited,other,750.782470703125,-0.0,539.7282104492188
+C3_fronted_prior_p1,noshift, for,other,0.0,-0.0,638.1597290039062
+C3_fronted_prior_p1,noshift, Anna,name_O,0.0,203.46524047851562,244.8890380859375
+C3_fronted_prior_p1,noshift, near,other,0.0,-0.0,489.93768310546875
+C3_fronted_prior_p1,noshift, Maya,name_T,-0.0,0.0,0.0
+C3_fronted_prior_p1,noshift,',other,-0.0,-0.0,0.0
+C3_fronted_prior_p1,noshift,s,other,0.0,-0.0,283.6925048828125
+C3_fronted_prior_p1,noshift, locker,other,0.0,0.0,0.0
+C3_fronted_prior_p1,noshift,.,other,0.0,-0.0,295.70135498046875
+C3_fronted_prior_p1,noshift, Maya,target_subject,322.9891662597656,154.06121826171875,223.3970947265625
+C3_fronted_prior_p1,noshift, waved,other,1266.973388671875,0.0,-0.0
+C3_fronted_prior_p1,noshift,.,other,0.0,-0.0,245.64910888671875
+C3_fronted_prior_p2,shift,At,other,-0.0,-0.0,1563.707763671875
+C3_fronted_prior_p2,shift, recess,other,-0.0,-0.0,733.3722534179688
+C3_fronted_prior_p2,shift,",",other,-0.0,-0.0,1111.423828125
+C3_fronted_prior_p2,shift, Maya,name_O,0.0,297.57049560546875,493.22479248046875
+C3_fronted_prior_p2,shift, waited,other,750.782470703125,-0.0,539.7282104492188
+C3_fronted_prior_p2,shift, for,other,0.0,-0.0,638.1597290039062
+C3_fronted_prior_p2,shift, Lily,name_T,0.0,143.77867126464844,293.8248291015625
+C3_fronted_prior_p2,shift, near,other,0.0,-0.0,495.87152099609375
+C3_fronted_prior_p2,shift, Lily,name_T,-0.0,0.0,-0.0
+C3_fronted_prior_p2,shift,',other,-0.0,-0.0,0.0
+C3_fronted_prior_p2,shift,s,other,0.0,-0.0,235.77191162109375
+C3_fronted_prior_p2,shift, bench,other,219.77117919921875,0.0,234.34588623046875
+C3_fronted_prior_p2,shift,.,other,0.0,-0.0,253.47735595703125
+C3_fronted_prior_p2,shift, Lily,target_subject,370.9682922363281,135.13870239257812,0.0
+C3_fronted_prior_p2,shift, ran,other,543.2943115234375,0.0,221.66290283203125
+C3_fronted_prior_p2,shift, down,other,483.6966247558594,0.0,-0.0
+C3_fronted_prior_p2,shift, the,other,207.73056030273438,-0.0,-0.0
+C3_fronted_prior_p2,shift, hall,other,280.156005859375,159.18203735351562,0.0
+C3_fronted_prior_p2,shift,.,other,247.81707763671875,-0.0,0.0
+C3_fronted_prior_p2,noshift,At,other,-0.0,-0.0,1563.707763671875
+C3_fronted_prior_p2,noshift, recess,other,-0.0,-0.0,733.3722534179688
+C3_fronted_prior_p2,noshift,",",other,-0.0,-0.0,1111.423828125
+C3_fronted_prior_p2,noshift, Lily,name_T,0.0,283.73883056640625,566.3927612304688
+C3_fronted_prior_p2,noshift, waited,other,742.4378662109375,-0.0,526.3783569335938
+C3_fronted_prior_p2,noshift, for,other,161.39791870117188,-0.0,606.6848754882812
+C3_fronted_prior_p2,noshift, Maya,name_O,0.0,192.1060028076172,236.350341796875
+C3_fronted_prior_p2,noshift, near,other,0.0,-0.0,494.47674560546875
+C3_fronted_prior_p2,noshift, Lily,name_T,-0.0,0.0,-0.0
+C3_fronted_prior_p2,noshift,',other,-0.0,-0.0,0.0
+C3_fronted_prior_p2,noshift,s,other,0.0,-0.0,241.75469970703125
+C3_fronted_prior_p2,noshift, bench,other,179.4283447265625,0.0,240.69305419921875
+C3_fronted_prior_p2,noshift,.,other,0.0,-0.0,228.66021728515625
+C3_fronted_prior_p2,noshift, Lily,target_subject,356.7278747558594,153.7777557373047,231.33148193359375
+C3_fronted_prior_p2,noshift, ran,other,488.5741271972656,-0.0,207.50189208984375
+C3_fronted_prior_p2,noshift, down,other,428.8098449707031,0.0,-0.0
+C3_fronted_prior_p2,noshift, the,other,189.36172485351562,-0.0,-0.0
+C3_fronted_prior_p2,noshift, hall,other,236.00527954101562,163.51217651367188,0.0
+C3_fronted_prior_p2,noshift,.,other,323.0931091308594,-0.0,0.0
+C3_fronted_prior_p3,shift,At,other,-0.0,-0.0,1563.707763671875
+C3_fronted_prior_p3,shift, recess,other,-0.0,-0.0,733.3722534179688
+C3_fronted_prior_p3,shift,",",other,-0.0,-0.0,1111.423828125
+C3_fronted_prior_p3,shift, Lily,name_O,0.0,283.73883056640625,566.3927612304688
+C3_fronted_prior_p3,shift, waited,other,742.4378662109375,-0.0,526.3783569335938
+C3_fronted_prior_p3,shift, for,other,161.39791870117188,-0.0,606.6848754882812
+C3_fronted_prior_p3,shift, Emma,name_T,0.0,183.4668426513672,224.34161376953125
+C3_fronted_prior_p3,shift, near,other,0.0,-0.0,475.75518798828125
+C3_fronted_prior_p3,shift, Emma,name_T,0.0,110.64524841308594,-0.0
+C3_fronted_prior_p3,shift,',other,-0.0,-0.0,0.0
+C3_fronted_prior_p3,shift,s,other,0.0,-0.0,252.97869873046875
+C3_fronted_prior_p3,shift, bus,other,0.0,0.0,0.0
+C3_fronted_prior_p3,shift,.,other,0.0,-0.0,359.81976318359375
+C3_fronted_prior_p3,shift, Emma,target_subject,279.2054138183594,162.22494506835938,0.0
+C3_fronted_prior_p3,shift, dropped,other,419.6264953613281,-0.0,496.13494873046875
+C3_fronted_prior_p3,shift, a,other,238.41799926757812,-0.0,577.1439819335938
+C3_fronted_prior_p3,shift, book,other,271.2283935546875,237.96499633789062,323.22967529296875
+C3_fronted_prior_p3,shift,.,other,0.0,-0.0,323.49993896484375
+C3_fronted_prior_p3,noshift,At,other,-0.0,-0.0,1563.707763671875
+C3_fronted_prior_p3,noshift, recess,other,-0.0,-0.0,733.3722534179688
+C3_fronted_prior_p3,noshift,",",other,-0.0,-0.0,1111.423828125
+C3_fronted_prior_p3,noshift, Emma,name_T,0.0,325.65380859375,452.22845458984375
+C3_fronted_prior_p3,noshift, waited,other,741.976318359375,-0.0,568.1657104492188
+C3_fronted_prior_p3,noshift, for,other,171.27334594726562,-0.0,628.9740600585938
+C3_fronted_prior_p3,noshift, Lily,name_O,0.0,142.68890380859375,313.02581787109375
+C3_fronted_prior_p3,noshift, near,other,0.0,-0.0,507.52630615234375
+C3_fronted_prior_p3,noshift, Emma,name_T,-0.0,173.56002807617188,-0.0
+C3_fronted_prior_p3,noshift,',other,-0.0,-0.0,0.0
+C3_fronted_prior_p3,noshift,s,other,0.0,-0.0,261.9130859375
+C3_fronted_prior_p3,noshift, bus,other,-0.0,0.0,0.0
+C3_fronted_prior_p3,noshift,.,other,0.0,-0.0,403.84539794921875
+C3_fronted_prior_p3,noshift, Emma,target_subject,211.87051391601562,171.9745635986328,274.31903076171875
+C3_fronted_prior_p3,noshift, dropped,other,390.9916076660156,-0.0,532.6122436523438
+C3_fronted_prior_p3,noshift, a,other,217.60269165039062,-0.0,593.6681518554688
+C3_fronted_prior_p3,noshift, book,other,232.68902587890625,251.22900390625,339.59271240234375
+C3_fronted_prior_p3,noshift,.,other,162.70962524414062,-0.0,309.00787353515625
+C3_fronted_prior_p4,shift,At,other,-0.0,-0.0,1563.707763671875
+C3_fronted_prior_p4,shift, recess,other,-0.0,-0.0,733.3722534179688
+C3_fronted_prior_p4,shift,",",other,-0.0,-0.0,1111.423828125
+C3_fronted_prior_p4,shift, Emma,name_O,0.0,325.65380859375,452.22845458984375
+C3_fronted_prior_p4,shift, waited,other,741.976318359375,-0.0,568.1657104492188
+C3_fronted_prior_p4,shift, for,other,171.27334594726562,-0.0,628.9740600585938
+C3_fronted_prior_p4,shift, Jack,name_T,0.0,0.0,0.0
+C3_fronted_prior_p4,shift, near,other,0.0,-0.0,475.33831787109375
+C3_fronted_prior_p4,shift, Jack,name_T,-0.0,-0.0,-0.0
+C3_fronted_prior_p4,shift,',other,-0.0,-0.0,0.0
+C3_fronted_prior_p4,shift,s,other,0.0,-0.0,0.0
+C3_fronted_prior_p4,shift, office,other,0.0,0.0,344.12322998046875
+C3_fronted_prior_p4,shift,.,other,172.80868530273438,-0.0,295.208251953125
+C3_fronted_prior_p4,shift, Jack,target_subject,268.9280090332031,101.90077209472656,0.0
+C3_fronted_prior_p4,shift, turned,other,924.02392578125,-0.0,202.93865966796875
+C3_fronted_prior_p4,shift, around,other,784.0504150390625,338.0018310546875,0.0
+C3_fronted_prior_p4,shift,.,other,639.8946533203125,-0.0,0.0
+C3_fronted_prior_p4,noshift,At,other,-0.0,-0.0,1563.707763671875
+C3_fronted_prior_p4,noshift, recess,other,-0.0,-0.0,733.3722534179688
+C3_fronted_prior_p4,noshift,",",other,-0.0,-0.0,1111.423828125
+C3_fronted_prior_p4,noshift, Jack,name_T,-0.0,213.20675659179688,434.82806396484375
+C3_fronted_prior_p4,noshift, waited,other,800.1904296875,-0.0,516.9642944335938
+C3_fronted_prior_p4,noshift, for,other,159.868896484375,-0.0,616.2676391601562
+C3_fronted_prior_p4,noshift, Emma,name_O,0.0,171.6014862060547,239.07733154296875
+C3_fronted_prior_p4,noshift, near,other,0.0,-0.0,472.49530029296875
+C3_fronted_prior_p4,noshift, Jack,name_T,-0.0,-0.0,-0.0
+C3_fronted_prior_p4,noshift,',other,-0.0,-0.0,0.0
+C3_fronted_prior_p4,noshift,s,other,-0.0,-0.0,0.0
+C3_fronted_prior_p4,noshift, office,other,0.0,0.0,334.74981689453125
+C3_fronted_prior_p4,noshift,.,other,194.28543090820312,-0.0,287.09661865234375
+C3_fronted_prior_p4,noshift, Jack,target_subject,196.89779663085938,123.53585052490234,275.10284423828125
+C3_fronted_prior_p4,noshift, turned,other,1004.2845458984375,-0.0,248.53594970703125
+C3_fronted_prior_p4,noshift, around,other,809.6898193359375,364.05499267578125,0.0
+C3_fronted_prior_p4,noshift,.,other,665.8128662109375,-0.0,0.0
+C3_fronted_prior_p5,shift,At,other,-0.0,-0.0,1563.707763671875
+C3_fronted_prior_p5,shift, recess,other,-0.0,-0.0,733.3722534179688
+C3_fronted_prior_p5,shift,",",other,-0.0,-0.0,1111.423828125
+C3_fronted_prior_p5,shift, Jack,name_O,-0.0,213.20675659179688,434.82806396484375
+C3_fronted_prior_p5,shift, waited,other,800.1904296875,-0.0,516.9642944335938
+C3_fronted_prior_p5,shift, for,other,159.868896484375,-0.0,616.2676391601562
+C3_fronted_prior_p5,shift, Sam,name_T,0.0,205.484619140625,241.56103515625
+C3_fronted_prior_p5,shift, near,other,0.0,-0.0,510.81243896484375
+C3_fronted_prior_p5,shift, Sam,name_T,-0.0,0.0,-0.0
+C3_fronted_prior_p5,shift,',other,-0.0,-0.0,0.0
+C3_fronted_prior_p5,shift,s,other,0.0,-0.0,226.2958984375
+C3_fronted_prior_p5,shift, table,other,239.16592407226562,0.0,282.74517822265625
+C3_fronted_prior_p5,shift,.,other,204.58230590820312,-0.0,311.19903564453125
+C3_fronted_prior_p5,shift, Sam,target_subject,358.4333801269531,139.45945739746094,0.0
+C3_fronted_prior_p5,shift, called,other,313.6989440917969,-0.0,344.40130615234375
+C3_fronted_prior_p5,shift, out,other,658.90673828125,-0.0,473.73553466796875
+C3_fronted_prior_p5,shift,.,other,348.7451477050781,-0.0,213.92742919921875
+C3_fronted_prior_p5,noshift,At,other,-0.0,-0.0,1563.707763671875
+C3_fronted_prior_p5,noshift, recess,other,-0.0,-0.0,733.3722534179688
+C3_fronted_prior_p5,noshift,",",other,-0.0,-0.0,1111.423828125
+C3_fronted_prior_p5,noshift, Sam,name_T,0.0,316.4299621582031,521.5375366210938
+C3_fronted_prior_p5,noshift, waited,other,698.12646484375,-0.0,585.0004272460938
+C3_fronted_prior_p5,noshift, for,other,0.0,-0.0,665.3783569335938
+C3_fronted_prior_p5,noshift, Jack,name_O,0.0,0.0,195.32794189453125
+C3_fronted_prior_p5,noshift, near,other,0.0,-0.0,495.79974365234375
+C3_fronted_prior_p5,noshift, Sam,name_T,-0.0,116.59181213378906,-0.0
+C3_fronted_prior_p5,noshift,',other,-0.0,-0.0,0.0
+C3_fronted_prior_p5,noshift,s,other,-0.0,-0.0,0.0
+C3_fronted_prior_p5,noshift, table,other,193.56192016601562,0.0,296.90093994140625
+C3_fronted_prior_p5,noshift,.,other,0.0,-0.0,364.89105224609375
+C3_fronted_prior_p5,noshift, Sam,target_subject,290.7060852050781,182.06890869140625,231.87969970703125
+C3_fronted_prior_p5,noshift, called,other,273.63037109375,-0.0,249.45758056640625
+C3_fronted_prior_p5,noshift, out,other,642.4505615234375,-0.0,451.32269287109375
+C3_fronted_prior_p5,noshift,.,other,282.1593017578125,-0.0,220.535400390625
+C4_ditransitive_p0,shift,Lily,name_O,0.0,216.1064453125,788.9833374023438
+C4_ditransitive_p0,shift, gave,other,-0.0,-0.0,999.9767456054688
+C4_ditransitive_p0,shift, Emma,name_T,-0.0,143.71875,385.76361083984375
+C4_ditransitive_p0,shift, a,other,-0.0,-0.0,1052.16259765625
+C4_ditransitive_p0,shift, pencil,other,226.38241577148438,328.5014343261719,426.63104248046875
+C4_ditransitive_p0,shift, from,other,-0.0,-0.0,851.6016235351562
+C4_ditransitive_p0,shift, Emma,name_T,-0.0,102.07001495361328,-0.0
+C4_ditransitive_p0,shift,',other,-0.0,-0.0,204.951416015625
+C4_ditransitive_p0,shift,s,other,0.0,-0.0,446.56707763671875
+C4_ditransitive_p0,shift, bag,other,0.0,0.0,357.09661865234375
+C4_ditransitive_p0,shift,.,other,-0.0,-0.0,259.0250244140625
+C4_ditransitive_p0,shift, Emma,target_subject,267.1350402832031,140.9314727783203,257.42669677734375
+C4_ditransitive_p0,shift, said,other,287.6661071777344,-0.0,669.6522827148438
+C4_ditransitive_p0,shift, thank,other,209.41024780273438,-0.0,0.0
+C4_ditransitive_p0,shift, you,other,480.9084777832031,93.3843994140625,285.13543701171875
+C4_ditransitive_p0,shift,.,other,0.0,-0.0,198.813232421875
+C4_ditransitive_p0,noshift,Emma,name_T,-0.0,222.37442016601562,695.9823608398438
+C4_ditransitive_p0,noshift, gave,other,-0.0,-0.0,1091.951904296875
+C4_ditransitive_p0,noshift, Lily,name_O,-0.0,0.0,494.73223876953125
+C4_ditransitive_p0,noshift, a,other,-0.0,-0.0,1075.299560546875
+C4_ditransitive_p0,noshift, pencil,other,229.17514038085938,344.9718322753906,425.17523193359375
+C4_ditransitive_p0,noshift, from,other,-0.0,-0.0,871.1705932617188
+C4_ditransitive_p0,noshift, Emma,name_T,-0.0,153.12393188476562,0.0
+C4_ditransitive_p0,noshift,',other,-0.0,-0.0,196.05816650390625
+C4_ditransitive_p0,noshift,s,other,-0.0,-0.0,456.89691162109375
+C4_ditransitive_p0,noshift, bag,other,0.0,0.0,358.51776123046875
+C4_ditransitive_p0,noshift,.,other,-0.0,-0.0,320.7838134765625
+C4_ditransitive_p0,noshift, Emma,target_subject,0.0,168.0255126953125,374.15740966796875
+C4_ditransitive_p0,noshift, said,other,0.0,-0.0,783.6106567382812
+C4_ditransitive_p0,noshift, thank,other,160.33639526367188,-0.0,208.29730224609375
+C4_ditransitive_p0,noshift, you,other,427.9952697753906,86.7189712524414,337.87677001953125
+C4_ditransitive_p0,noshift,.,other,0.0,-0.0,221.32843017578125
+C4_ditransitive_p1,shift,Emma,name_O,-0.0,222.37442016601562,695.9823608398438
+C4_ditransitive_p1,shift, gave,other,-0.0,-0.0,1091.951904296875
+C4_ditransitive_p1,shift, Jack,name_T,-0.0,0.0,354.47515869140625
+C4_ditransitive_p1,shift, a,other,-0.0,-0.0,1020.5626831054688
+C4_ditransitive_p1,shift, cookie,other,0.0,156.02713012695312,444.80853271484375
+C4_ditransitive_p1,shift, from,other,-0.0,-0.0,688.3314819335938
+C4_ditransitive_p1,shift, Jack,name_T,-0.0,-0.0,-0.0
+C4_ditransitive_p1,shift,',other,-0.0,-0.0,0.0
+C4_ditransitive_p1,shift,s,other,-0.0,-0.0,0.0
+C4_ditransitive_p1,shift, bag,other,0.0,0.0,295.25018310546875
+C4_ditransitive_p1,shift,.,other,-0.0,-0.0,223.9814453125
+C4_ditransitive_p1,shift, Jack,target_subject,212.77487182617188,0.0,0.0
+C4_ditransitive_p1,shift, put,other,240.41964721679688,-0.0,0.0
+C4_ditransitive_p1,shift, it,other,173.90057373046875,-0.0,0.0
+C4_ditransitive_p1,shift, away,other,0.0,141.13555908203125,258.89447021484375
+C4_ditransitive_p1,shift,.,other,0.0,-0.0,0.0
+C4_ditransitive_p1,noshift,Jack,name_T,-0.0,0.0,579.1830444335938
+C4_ditransitive_p1,noshift, gave,other,-0.0,-0.0,1014.9149780273438
+C4_ditransitive_p1,noshift, Emma,name_O,-0.0,124.61579132080078,380.29449462890625
+C4_ditransitive_p1,noshift, a,other,-0.0,-0.0,1049.828125
+C4_ditransitive_p1,noshift, cookie,other,0.0,144.104736328125,448.46966552734375
+C4_ditransitive_p1,noshift, from,other,-0.0,-0.0,698.6140747070312
+C4_ditransitive_p1,noshift, Jack,name_T,-0.0,-0.0,-0.0
+C4_ditransitive_p1,noshift,',other,-0.0,-0.0,0.0
+C4_ditransitive_p1,noshift,s,other,-0.0,-0.0,0.0
+C4_ditransitive_p1,noshift, bag,other,0.0,0.0,300.73345947265625
+C4_ditransitive_p1,noshift,.,other,-0.0,-0.0,0.0
+C4_ditransitive_p1,noshift, Jack,target_subject,0.0,179.87911987304688,250.83331298828125
+C4_ditransitive_p1,noshift, put,other,0.0,-0.0,194.6712646484375
+C4_ditransitive_p1,noshift, it,other,0.0,-0.0,231.15264892578125
+C4_ditransitive_p1,noshift, away,other,0.0,134.66616821289062,300.50885009765625
+C4_ditransitive_p1,noshift,.,other,0.0,-0.0,0.0
+C4_ditransitive_p2,shift,Jack,name_O,-0.0,0.0,579.1830444335938
+C4_ditransitive_p2,shift, gave,other,-0.0,-0.0,1014.9149780273438
+C4_ditransitive_p2,shift, Sam,name_T,-0.0,151.37628173828125,380.08184814453125
+C4_ditransitive_p2,shift, a,other,-0.0,-0.0,1045.7978515625
+C4_ditransitive_p2,shift, map,other,0.0,269.6968994140625,481.43658447265625
+C4_ditransitive_p2,shift, from,other,-0.0,-0.0,1009.8817749023438
+C4_ditransitive_p2,shift, Sam,name_T,-0.0,103.2898941040039,-0.0
+C4_ditransitive_p2,shift,',other,-0.0,-0.0,203.95147705078125
+C4_ditransitive_p2,shift,s,other,-0.0,-0.0,456.97247314453125
+C4_ditransitive_p2,shift, bag,other,0.0,0.0,376.13079833984375
+C4_ditransitive_p2,shift,.,other,-0.0,-0.0,279.59210205078125
+C4_ditransitive_p2,shift, Sam,target_subject,281.16949462890625,118.27691650390625,279.424560546875
+C4_ditransitive_p2,shift, looked,other,581.57080078125,-0.0,565.4562377929688
+C4_ditransitive_p2,shift, surprised,other,916.9351806640625,295.45599365234375,343.25042724609375
+C4_ditransitive_p2,shift,.,other,479.5700988769531,-0.0,313.13494873046875
+C4_ditransitive_p2,noshift,Sam,name_T,-0.0,173.1448974609375,836.3927612304688
+C4_ditransitive_p2,noshift, gave,other,-0.0,-0.0,1108.6845703125
+C4_ditransitive_p2,noshift, Jack,name_O,-0.0,0.0,372.04730224609375
+C4_ditransitive_p2,noshift, a,other,-0.0,-0.0,1045.67578125
+C4_ditransitive_p2,noshift, map,other,0.0,273.20068359375,453.30194091796875
+C4_ditransitive_p2,noshift, from,other,-0.0,-0.0,990.7526245117188
+C4_ditransitive_p2,noshift, Sam,name_T,-0.0,148.3736572265625,-0.0
+C4_ditransitive_p2,noshift,',other,-0.0,-0.0,0.0
+C4_ditransitive_p2,noshift,s,other,-0.0,-0.0,395.96246337890625
+C4_ditransitive_p2,noshift, bag,other,0.0,0.0,361.74102783203125
+C4_ditransitive_p2,noshift,.,other,-0.0,-0.0,309.77703857421875
+C4_ditransitive_p2,noshift, Sam,target_subject,0.0,171.55267333984375,334.49884033203125
+C4_ditransitive_p2,noshift, looked,other,564.8465576171875,-0.0,596.5966186523438
+C4_ditransitive_p2,noshift, surprised,other,966.964111328125,280.5306091308594,339.12799072265625
+C4_ditransitive_p2,noshift,.,other,537.702392578125,-0.0,285.09747314453125
+C4_ditransitive_p3,shift,Sam,name_O,-0.0,173.1448974609375,836.3927612304688
+C4_ditransitive_p3,shift, gave,other,-0.0,-0.0,1108.6845703125
+C4_ditransitive_p3,shift, Lucy,name_T,0.0,87.03369140625,404.00616455078125
+C4_ditransitive_p3,shift, a,other,-0.0,-0.0,1091.445068359375
+C4_ditransitive_p3,shift, ticket,other,-0.0,0.0,800.2745971679688
+C4_ditransitive_p3,shift, from,other,-0.0,-0.0,1003.1853637695312
+C4_ditransitive_p3,shift, Lucy,name_T,-0.0,0.0,0.0
+C4_ditransitive_p3,shift,',other,-0.0,-0.0,197.2916259765625
+C4_ditransitive_p3,shift,s,other,-0.0,-0.0,522.3828735351562
+C4_ditransitive_p3,shift, bag,other,0.0,0.0,402.39495849609375
+C4_ditransitive_p3,shift,.,other,0.0,-0.0,333.21685791015625
+C4_ditransitive_p3,shift, Lucy,target_subject,262.0863342285156,157.64239501953125,238.76812744140625
+C4_ditransitive_p3,shift, kept,other,0.0,-0.0,344.81927490234375
+C4_ditransitive_p3,shift, walking,other,320.1747741699219,96.14390563964844,582.2267456054688
+C4_ditransitive_p3,shift,.,other,225.3509521484375,-0.0,432.97845458984375
+C4_ditransitive_p3,noshift,Lucy,name_T,0.0,137.3953094482422,625.0084838867188
+C4_ditransitive_p3,noshift, gave,other,-0.0,-0.0,1056.1669921875
+C4_ditransitive_p3,noshift, Sam,name_O,-0.0,196.75271606445312,420.65606689453125
+C4_ditransitive_p3,noshift, a,other,-0.0,-0.0,1123.656494140625
+C4_ditransitive_p3,noshift, ticket,other,-0.0,0.0,798.7559204101562
+C4_ditransitive_p3,noshift, from,other,-0.0,-0.0,1036.38623046875
+C4_ditransitive_p3,noshift, Lucy,name_T,-0.0,97.30125427246094,0.0
+C4_ditransitive_p3,noshift,',other,-0.0,-0.0,0.0
+C4_ditransitive_p3,noshift,s,other,-0.0,-0.0,551.7499389648438
+C4_ditransitive_p3,noshift, bag,other,0.0,0.0,400.27825927734375
+C4_ditransitive_p3,noshift,.,other,0.0,-0.0,266.62548828125
+C4_ditransitive_p3,noshift, Lucy,target_subject,0.0,261.9181213378906,261.29486083984375
+C4_ditransitive_p3,noshift, kept,other,0.0,-0.0,368.65521240234375
+C4_ditransitive_p3,noshift, walking,other,261.9066467285156,0.0,598.3438110351562
+C4_ditransitive_p3,noshift,.,other,196.7744140625,-0.0,325.74542236328125
+C4_ditransitive_p4,shift,Lucy,name_O,0.0,137.3953094482422,625.0084838867188
+C4_ditransitive_p4,shift, gave,other,-0.0,-0.0,1056.1669921875
+C4_ditransitive_p4,shift, Ben,name_T,-0.0,159.44766235351562,485.44769287109375
+C4_ditransitive_p4,shift, a,other,-0.0,-0.0,1122.9873046875
+C4_ditransitive_p4,shift, sticker,other,0.0,93.37385559082031,667.3318481445312
+C4_ditransitive_p4,shift, from,other,-0.0,-0.0,960.4148559570312
+C4_ditransitive_p4,shift, Ben,name_T,-0.0,197.5111541748047,0.0
+C4_ditransitive_p4,shift,',other,-0.0,-0.0,223.57861328125
+C4_ditransitive_p4,shift,s,other,-0.0,-0.0,476.55938720703125
+C4_ditransitive_p4,shift, bag,other,0.0,0.0,363.89202880859375
+C4_ditransitive_p4,shift,.,other,0.0,-0.0,0.0
+C4_ditransitive_p4,shift, Ben,target_subject,187.90936279296875,161.9752197265625,323.86053466796875
+C4_ditransitive_p4,shift, stood,other,635.0478515625,-0.0,478.18743896484375
+C4_ditransitive_p4,shift, up,other,495.5659484863281,221.63351440429688,201.92327880859375
+C4_ditransitive_p4,shift,.,other,381.2439880371094,-0.0,0.0
+C4_ditransitive_p4,noshift,Ben,name_T,-0.0,171.20947265625,1079.491943359375
+C4_ditransitive_p4,noshift, gave,other,-0.0,-0.0,1123.153076171875
+C4_ditransitive_p4,noshift, Lucy,name_O,0.0,137.88214111328125,456.94744873046875
+C4_ditransitive_p4,noshift, a,other,0.0,-0.0,1174.25927734375
+C4_ditransitive_p4,noshift, sticker,other,0.0,100.36528015136719,696.1845092773438
+C4_ditransitive_p4,noshift, from,other,-0.0,-0.0,1055.526611328125
+C4_ditransitive_p4,noshift, Ben,name_T,-0.0,213.086181640625,0.0
+C4_ditransitive_p4,noshift,',other,-0.0,-0.0,200.00897216796875
+C4_ditransitive_p4,noshift,s,other,-0.0,-0.0,517.0496215820312
+C4_ditransitive_p4,noshift, bag,other,0.0,0.0,397.90716552734375
+C4_ditransitive_p4,noshift,.,other,0.0,-0.0,0.0
+C4_ditransitive_p4,noshift, Ben,target_subject,0.0,196.4516143798828,375.93426513671875
+C4_ditransitive_p4,noshift, stood,other,637.450439453125,-0.0,508.97332763671875
+C4_ditransitive_p4,noshift, up,other,602.786865234375,156.51214599609375,266.33428955078125
+C4_ditransitive_p4,noshift,.,other,507.7588195800781,-0.0,211.2884521484375
+C4_ditransitive_p5,shift,Ben,name_O,-0.0,171.20947265625,1079.491943359375
+C4_ditransitive_p5,shift, gave,other,-0.0,-0.0,1123.153076171875
+C4_ditransitive_p5,shift, Anna,name_T,-0.0,146.34786987304688,602.9894409179688
+C4_ditransitive_p5,shift, a,other,-0.0,-0.0,1270.72119140625
+C4_ditransitive_p5,shift, coin,other,179.15048217773438,193.74603271484375,319.17266845703125
+C4_ditransitive_p5,shift, from,other,-0.0,-0.0,774.3046264648438
+C4_ditransitive_p5,shift, Anna,name_T,-0.0,0.0,0.0
+C4_ditransitive_p5,shift,',other,-0.0,-0.0,0.0
+C4_ditransitive_p5,shift,s,other,-0.0,-0.0,326.80084228515625
+C4_ditransitive_p5,shift, bag,other,0.0,0.0,385.04962158203125
+C4_ditransitive_p5,shift,.,other,-0.0,-0.0,321.73150634765625
+C4_ditransitive_p5,shift, Anna,target_subject,270.3439636230469,106.69166564941406,313.34661865234375
+C4_ditransitive_p5,shift, zipped,other,248.633056640625,0.0,264.84136962890625
+C4_ditransitive_p5,shift, the,other,-0.0,-0.0,-0.0
+C4_ditransitive_p5,shift, bag,other,0.0,176.1234130859375,0.0
+C4_ditransitive_p5,shift,.,other,0.0,-0.0,325.72271728515625
+C4_ditransitive_p5,noshift,Anna,name_T,-0.0,215.826416015625,910.4894409179688
+C4_ditransitive_p5,noshift, gave,other,-0.0,-0.0,1167.611083984375
+C4_ditransitive_p5,noshift, Ben,name_O,-0.0,179.85064697265625,533.1604614257812
+C4_ditransitive_p5,noshift, a,other,-0.0,-0.0,1135.535400390625
+C4_ditransitive_p5,noshift, coin,other,162.04116821289062,262.20562744140625,301.48480224609375
+C4_ditransitive_p5,noshift, from,other,-0.0,-0.0,750.6307983398438
+C4_ditransitive_p5,noshift, Anna,name_T,-0.0,0.0,0.0
+C4_ditransitive_p5,noshift,',other,-0.0,-0.0,0.0
+C4_ditransitive_p5,noshift,s,other,-0.0,-0.0,375.03277587890625
+C4_ditransitive_p5,noshift, bag,other,0.0,0.0,337.65643310546875
+C4_ditransitive_p5,noshift,.,other,-0.0,-0.0,235.48944091796875
+C4_ditransitive_p5,noshift, Anna,target_subject,0.0,201.63955688476562,287.65264892578125
+C4_ditransitive_p5,noshift, zipped,other,158.88137817382812,0.0,262.78125
+C4_ditransitive_p5,noshift, the,other,-0.0,-0.0,-0.0
+C4_ditransitive_p5,noshift, bag,other,0.0,182.74562072753906,0.0
+C4_ditransitive_p5,noshift,.,other,0.0,-0.0,275.5638427734375
+C5_passive_p0,shift,Tom,name_O,-0.0,177.73651123046875,750.8710327148438
+C5_passive_p0,shift, was,other,-0.0,-0.0,1261.421875
+C5_passive_p0,shift, greeted,other,0.0,-0.0,767.4125366210938
+C5_passive_p0,shift, by,other,200.77066040039062,-0.0,815.3504028320312
+C5_passive_p0,shift, Kate,name_T,-0.0,239.749267578125,323.99542236328125
+C5_passive_p0,shift, outside,other,0.0,-0.0,911.0827026367188
+C5_passive_p0,shift, Kate,name_T,-0.0,110.02577209472656,-0.0
+C5_passive_p0,shift,',other,-0.0,-0.0,0.0
+C5_passive_p0,shift,s,other,-0.0,-0.0,257.53619384765625
+C5_passive_p0,shift, house,other,0.0,0.0,362.82354736328125
+C5_passive_p0,shift,.,other,0.0,-0.0,322.33306884765625
+C5_passive_p0,shift, Kate,target_subject,355.7491760253906,143.783203125,0.0
+C5_passive_p0,shift, opened,other,542.644287109375,-0.0,448.79193115234375
+C5_passive_p0,shift, the,other,0.0,-0.0,397.34490966796875
+C5_passive_p0,shift, gate,other,267.5372009277344,193.56271362304688,0.0
+C5_passive_p0,shift,.,other,181.99087524414062,-0.0,251.974853515625
+C5_passive_p0,noshift,Kate,name_T,-0.0,165.08497619628906,666.0975952148438
+C5_passive_p0,noshift, was,other,-0.0,-0.0,1261.057861328125
+C5_passive_p0,noshift, greeted,other,0.0,-0.0,770.1066284179688
+C5_passive_p0,noshift, by,other,263.7300720214844,-0.0,825.9608764648438
+C5_passive_p0,noshift, Tom,name_O,-0.0,227.60910034179688,409.77679443359375
+C5_passive_p0,noshift, outside,other,0.0,-0.0,913.3661499023438
+C5_passive_p0,noshift, Kate,name_T,-0.0,177.85562133789062,0.0
+C5_passive_p0,noshift,',other,-0.0,-0.0,0.0
+C5_passive_p0,noshift,s,other,-0.0,-0.0,313.33062744140625
+C5_passive_p0,noshift, house,other,0.0,0.0,352.40692138671875
+C5_passive_p0,noshift,.,other,0.0,-0.0,265.810546875
+C5_passive_p0,noshift, Kate,target_subject,332.7843322753906,255.78631591796875,0.0
+C5_passive_p0,noshift, opened,other,567.7578125,-0.0,508.79388427734375
+C5_passive_p0,noshift, the,other,0.0,-0.0,474.66876220703125
+C5_passive_p0,noshift, gate,other,253.02810668945312,194.04562377929688,0.0
+C5_passive_p0,noshift,.,other,0.0,-0.0,214.0216064453125
+C5_passive_p1,shift,Kate,name_O,-0.0,165.08497619628906,666.0975952148438
+C5_passive_p1,shift, was,other,-0.0,-0.0,1261.057861328125
+C5_passive_p1,shift, greeted,other,0.0,-0.0,770.1066284179688
+C5_passive_p1,shift, by,other,263.7300720214844,-0.0,825.9608764648438
+C5_passive_p1,shift, Mark,name_T,-0.0,269.84967041015625,333.98858642578125
+C5_passive_p1,shift, outside,other,0.0,-0.0,887.1141967773438
+C5_passive_p1,shift, Mark,name_T,-0.0,0.0,0.0
+C5_passive_p1,shift,',other,-0.0,-0.0,0.0
+C5_passive_p1,shift,s,other,-0.0,-0.0,279.42486572265625
+C5_passive_p1,shift, school,other,-0.0,-0.0,268.45550537109375
+C5_passive_p1,shift,.,other,275.5659484863281,-0.0,345.65740966796875
+C5_passive_p1,shift, Mark,target_subject,327.5084533691406,103.03729248046875,221.89349365234375
+C5_passive_p1,shift, stepped,other,812.0560302734375,0.0,0.0
+C5_passive_p1,shift, inside,other,0.0,0.0,0.0
+C5_passive_p1,shift,.,other,388.3556213378906,-0.0,202.0010986328125
+C5_passive_p1,noshift,Mark,name_T,-0.0,190.93235778808594,797.2155151367188
+C5_passive_p1,noshift, was,other,-0.0,-0.0,1214.751220703125
+C5_passive_p1,noshift, greeted,other,0.0,-0.0,751.1405639648438
+C5_passive_p1,noshift, by,other,248.87246704101562,-0.0,794.9988403320312
+C5_passive_p1,noshift, Kate,name_O,0.0,283.75341796875,305.2183837890625
+C5_passive_p1,noshift, outside,other,0.0,-0.0,907.2267456054688
+C5_passive_p1,noshift, Mark,name_T,-0.0,183.54144287109375,0.0
+C5_passive_p1,noshift,',other,-0.0,-0.0,0.0
+C5_passive_p1,noshift,s,other,-0.0,-0.0,341.61016845703125
+C5_passive_p1,noshift, school,other,-0.0,-0.0,261.0240478515625
+C5_passive_p1,noshift,.,other,286.9641418457031,-0.0,262.07574462890625
+C5_passive_p1,noshift, Mark,target_subject,229.64242553710938,271.77349853515625,272.7064208984375
+C5_passive_p1,noshift, stepped,other,734.3697509765625,0.0,0.0
+C5_passive_p1,noshift, inside,other,0.0,125.98002624511719,0.0
+C5_passive_p1,noshift,.,other,389.4713439941406,-0.0,0.0
+C5_passive_p2,shift,Mark,name_O,-0.0,190.93235778808594,797.2155151367188
+C5_passive_p2,shift, was,other,-0.0,-0.0,1214.751220703125
+C5_passive_p2,shift, greeted,other,0.0,-0.0,751.1405639648438
+C5_passive_p2,shift, by,other,248.87246704101562,-0.0,794.9988403320312
+C5_passive_p2,shift, Rosa,name_T,-0.0,317.27490234375,376.12542724609375
+C5_passive_p2,shift, outside,other,0.0,-0.0,907.6699829101562
+C5_passive_p2,shift, Rosa,name_T,-0.0,106.4703598022461,0.0
+C5_passive_p2,shift,',other,-0.0,-0.0,0.0
+C5_passive_p2,shift,s,other,-0.0,-0.0,233.57904052734375
+C5_passive_p2,shift, office,other,0.0,-0.0,414.31085205078125
+C5_passive_p2,shift,.,other,242.84170532226562,-0.0,358.17095947265625
+C5_passive_p2,shift, Rosa,target_subject,499.3222961425781,140.96478271484375,0.0
+C5_passive_p2,shift, rang,other,467.5787048339844,-0.0,478.17645263671875
+C5_passive_p2,shift, the,other,0.0,-0.0,487.06414794921875
+C5_passive_p2,shift, bell,other,290.0500793457031,295.89605712890625,272.63720703125
+C5_passive_p2,shift,.,other,339.7217712402344,-0.0,0.0
+C5_passive_p2,noshift,Rosa,name_T,-0.0,115.99946594238281,749.3988647460938
+C5_passive_p2,noshift, was,other,-0.0,-0.0,1329.341796875
+C5_passive_p2,noshift, greeted,other,0.0,-0.0,771.0223999023438
+C5_passive_p2,noshift, by,other,217.50308227539062,-0.0,812.2391967773438
+C5_passive_p2,noshift, Mark,name_O,-0.0,295.4990234375,323.83111572265625
+C5_passive_p2,noshift, outside,other,0.0,-0.0,890.6205444335938
+C5_passive_p2,noshift, Rosa,name_T,-0.0,169.8358612060547,0.0
+C5_passive_p2,noshift,',other,-0.0,-0.0,0.0
+C5_passive_p2,noshift,s,other,-0.0,-0.0,320.46356201171875
+C5_passive_p2,noshift, office,other,0.0,-0.0,379.86187744140625
+C5_passive_p2,noshift,.,other,324.1180725097656,-0.0,351.86273193359375
+C5_passive_p2,noshift, Rosa,target_subject,413.7359924316406,288.66217041015625,232.5091552734375
+C5_passive_p2,noshift, rang,other,312.5649108886719,-0.0,529.1743774414062
+C5_passive_p2,noshift, the,other,-0.0,-0.0,515.0077514648438
+C5_passive_p2,noshift, bell,other,236.78546142578125,276.09051513671875,301.34759521484375
+C5_passive_p2,noshift,.,other,318.3335266113281,-0.0,0.0
+C5_passive_p3,shift,Rosa,name_O,-0.0,115.99946594238281,749.3988647460938
+C5_passive_p3,shift, was,other,-0.0,-0.0,1329.341796875
+C5_passive_p3,shift, greeted,other,0.0,-0.0,771.0223999023438
+C5_passive_p3,shift, by,other,217.50308227539062,-0.0,812.2391967773438
+C5_passive_p3,shift, Paul,name_T,-0.0,330.57440185546875,346.98736572265625
+C5_passive_p3,shift, outside,other,0.0,-0.0,934.4487915039062
+C5_passive_p3,shift, Paul,name_T,-0.0,117.6558837890625,0.0
+C5_passive_p3,shift,',other,-0.0,-0.0,0.0
+C5_passive_p3,shift,s,other,-0.0,-0.0,281.98992919921875
+C5_passive_p3,shift, shop,other,0.0,0.0,412.52825927734375
+C5_passive_p3,shift,.,other,180.37088012695312,-0.0,305.0576171875
+C5_passive_p3,shift, Paul,target_subject,277.7020568847656,141.34893798828125,0.0
+C5_passive_p3,shift, took,other,441.4994201660156,0.0,673.8561401367188
+C5_passive_p3,shift, off,other,593.183837890625,0.0,475.05816650390625
+C5_passive_p3,shift, a,other,347.9910583496094,-0.0,520.5819702148438
+C5_passive_p3,shift, hat,other,341.1921691894531,213.97723388671875,225.26019287109375
+C5_passive_p3,shift,.,other,246.32687377929688,-0.0,332.95196533203125
+C5_passive_p3,noshift,Paul,name_T,-0.0,194.73764038085938,747.2095336914062
+C5_passive_p3,noshift, was,other,-0.0,-0.0,1219.488037109375
+C5_passive_p3,noshift, greeted,other,0.0,-0.0,762.8180541992188
+C5_passive_p3,noshift, by,other,191.93765258789062,-0.0,806.1666870117188
+C5_passive_p3,noshift, Rosa,name_O,-0.0,301.9859619140625,376.94232177734375
+C5_passive_p3,noshift, outside,other,0.0,-0.0,927.0458374023438
+C5_passive_p3,noshift, Paul,name_T,-0.0,208.87786865234375,0.0
+C5_passive_p3,noshift,',other,-0.0,-0.0,0.0
+C5_passive_p3,noshift,s,other,-0.0,-0.0,331.75250244140625
+C5_passive_p3,noshift, shop,other,0.0,0.0,403.86053466796875
+C5_passive_p3,noshift,.,other,208.19259643554688,-0.0,230.40673828125
+C5_passive_p3,noshift, Paul,target_subject,259.6954650878906,295.675537109375,246.35992431640625
+C5_passive_p3,noshift, took,other,314.6499328613281,-0.0,770.1981811523438
+C5_passive_p3,noshift, off,other,527.03515625,0.0,451.65997314453125
+C5_passive_p3,noshift, a,other,273.3924865722656,-0.0,555.9382934570312
+C5_passive_p3,noshift, hat,other,271.9206848144531,199.229736328125,241.62359619140625
+C5_passive_p3,noshift,.,other,165.61373901367188,-0.0,323.91851806640625
+C5_passive_p4,shift,Paul,name_O,-0.0,194.73764038085938,747.2095336914062
+C5_passive_p4,shift, was,other,-0.0,-0.0,1219.488037109375
+C5_passive_p4,shift, greeted,other,0.0,-0.0,762.8180541992188
+C5_passive_p4,shift, by,other,191.93765258789062,-0.0,806.1666870117188
+C5_passive_p4,shift, Mia,name_T,-0.0,256.67333984375,284.35198974609375
+C5_passive_p4,shift, outside,other,0.0,-0.0,919.4296264648438
+C5_passive_p4,shift, Mia,name_T,-0.0,0.0,-0.0
+C5_passive_p4,shift,',other,-0.0,-0.0,0.0
+C5_passive_p4,shift,s,other,0.0,-0.0,366.79962158203125
+C5_passive_p4,shift, apartment,other,156.30078125,-0.0,300.08050537109375
+C5_passive_p4,shift,.,other,220.72940063476562,-0.0,268.37310791015625
+C5_passive_p4,shift, Mia,target_subject,445.2401428222656,128.00466918945312,0.0
+C5_passive_p4,shift, sat,other,927.4273681640625,-0.0,428.80035400390625
+C5_passive_p4,shift, on,other,493.4400939941406,-0.0,249.13677978515625
+C5_passive_p4,shift, the,other,362.3476257324219,-0.0,0.0
+C5_passive_p4,shift, steps,other,435.5950012207031,149.56871032714844,0.0
+C5_passive_p4,shift,.,other,309.7645568847656,-0.0,332.7042236328125
+C5_passive_p4,noshift,Mia,name_T,-0.0,264.03271484375,684.9515991210938
+C5_passive_p4,noshift, was,other,-0.0,-0.0,1271.34326171875
+C5_passive_p4,noshift, greeted,other,0.0,-0.0,788.2841186523438
+C5_passive_p4,noshift, by,other,282.37677001953125,-0.0,810.7877807617188
+C5_passive_p4,noshift, Paul,name_O,-0.0,347.96405029296875,355.25579833984375
+C5_passive_p4,noshift, outside,other,155.8499755859375,-0.0,942.3348999023438
+C5_passive_p4,noshift, Mia,name_T,-0.0,162.3894500732422,0.0
+C5_passive_p4,noshift,',other,-0.0,-0.0,0.0
+C5_passive_p4,noshift,s,other,-0.0,-0.0,365.27801513671875
+C5_passive_p4,noshift, apartment,other,0.0,0.0,281.80877685546875
+C5_passive_p4,noshift,.,other,296.0624694824219,-0.0,227.92315673828125
+C5_passive_p4,noshift, Mia,target_subject,407.0537414550781,245.51406860351562,0.0
+C5_passive_p4,noshift, sat,other,881.4942626953125,-0.0,411.05853271484375
+C5_passive_p4,noshift, on,other,434.0758361816406,-0.0,240.6259765625
+C5_passive_p4,noshift, the,other,319.2547912597656,-0.0,0.0
+C5_passive_p4,noshift, steps,other,367.8608703613281,145.3128204345703,0.0
+C5_passive_p4,noshift,.,other,348.3922424316406,-0.0,250.42608642578125
+C5_passive_p5,shift,Mia,name_O,-0.0,264.03271484375,684.9515991210938
+C5_passive_p5,shift, was,other,-0.0,-0.0,1271.34326171875
+C5_passive_p5,shift, greeted,other,0.0,-0.0,788.2841186523438
+C5_passive_p5,shift, by,other,282.37677001953125,-0.0,810.7877807617188
+C5_passive_p5,shift, Tom,name_T,-0.0,271.2811584472656,388.86639404296875
+C5_passive_p5,shift, outside,other,0.0,-0.0,911.6583862304688
+C5_passive_p5,shift, Tom,name_T,-0.0,0.0,0.0
+C5_passive_p5,shift,',other,-0.0,-0.0,0.0
+C5_passive_p5,shift,s,other,-0.0,-0.0,201.35479736328125
+C5_passive_p5,shift, gym,other,-0.0,0.0,0.0
+C5_passive_p5,shift,.,other,0.0,-0.0,407.91119384765625
+C5_passive_p5,shift, Tom,target_subject,223.8641357421875,0.0,0.0
+C5_passive_p5,shift, waved,other,1250.2581787109375,-0.0,0.0
+C5_passive_p5,shift, goodbye,other,456.4123840332031,96.02346801757812,0.0
+C5_passive_p5,shift,.,other,-0.0,-0.0,334.0650634765625
+C5_passive_p5,noshift,Tom,name_T,-0.0,177.73651123046875,750.8710327148438
+C5_passive_p5,noshift, was,other,-0.0,-0.0,1261.421875
+C5_passive_p5,noshift, greeted,other,0.0,-0.0,767.4125366210938
+C5_passive_p5,noshift, by,other,200.77066040039062,-0.0,815.3504028320312
+C5_passive_p5,noshift, Mia,name_O,-0.0,234.99481201171875,280.973876953125
+C5_passive_p5,noshift, outside,other,0.0,-0.0,896.2017211914062
+C5_passive_p5,noshift, Tom,name_T,-0.0,181.61160278320312,0.0
+C5_passive_p5,noshift,',other,-0.0,-0.0,0.0
+C5_passive_p5,noshift,s,other,-0.0,-0.0,311.07977294921875
+C5_passive_p5,noshift, gym,other,-0.0,-0.0,0.0
+C5_passive_p5,noshift,.,other,0.0,-0.0,393.21185302734375
+C5_passive_p5,noshift, Tom,target_subject,189.968017578125,231.1834716796875,271.84051513671875
+C5_passive_p5,noshift, waved,other,1290.192138671875,-0.0,0.0
+C5_passive_p5,noshift, goodbye,other,459.4883117675781,0.0,0.0
+C5_passive_p5,noshift,.,other,-0.0,-0.0,305.032470703125
+C6_together_fronted_p0,shift,Together,other,-0.0,-0.0,1349.60107421875
+C6_together_fronted_p0,shift, with,other,-0.0,-0.0,1109.305908203125
+C6_together_fronted_p0,shift, Paul,name_T,-0.0,330.76611328125,493.43450927734375
+C6_together_fronted_p0,shift,",",other,-0.0,-0.0,668.5460815429688
+C6_together_fronted_p0,shift, Rosa,name_O,-0.0,451.7994384765625,281.7132568359375
+C6_together_fronted_p0,shift, walked,other,-0.0,-0.0,938.1453247070312
+C6_together_fronted_p0,shift, home,other,-0.0,-0.0,691.7089233398438
+C6_together_fronted_p0,shift, after,other,-0.0,-0.0,790.5292358398438
+C6_together_fronted_p0,shift, Paul,name_T,-0.0,282.0008239746094,215.21124267578125
+C6_together_fronted_p0,shift,',other,-0.0,-0.0,0.0
+C6_together_fronted_p0,shift,s,other,-0.0,-0.0,490.14520263671875
+C6_together_fronted_p0,shift, game,other,-0.0,0.0,317.10015869140625
+C6_together_fronted_p0,shift,.,other,0.0,-0.0,240.99444580078125
+C6_together_fronted_p0,shift, Later,other,-0.0,-0.0,502.59759521484375
+C6_together_fronted_p0,shift,",",other,0.0,-0.0,414.93511962890625
+C6_together_fronted_p0,shift, Paul,target_subject,0.0,531.0414428710938,0.0
+C6_together_fronted_p0,shift, ate,other,0.0,-0.0,473.28363037109375
+C6_together_fronted_p0,shift, dinner,other,251.14840698242188,254.9537353515625,222.81787109375
+C6_together_fronted_p0,shift,.,other,-0.0,-0.0,214.74554443359375
+C6_together_fronted_p0,noshift,Together,other,-0.0,-0.0,1349.60107421875
+C6_together_fronted_p0,noshift, with,other,-0.0,-0.0,1109.305908203125
+C6_together_fronted_p0,noshift, Rosa,name_O,-0.0,322.6558837890625,542.4232788085938
+C6_together_fronted_p0,noshift,",",other,-0.0,-0.0,659.6099243164062
+C6_together_fronted_p0,noshift, Paul,name_T,-0.0,422.697998046875,224.91351318359375
+C6_together_fronted_p0,noshift, walked,other,-0.0,-0.0,943.8109741210938
+C6_together_fronted_p0,noshift, home,other,0.0,-0.0,707.4341430664062
+C6_together_fronted_p0,noshift, after,other,-0.0,-0.0,784.1224975585938
+C6_together_fronted_p0,noshift, Paul,name_T,-0.0,141.6593475341797,0.0
+C6_together_fronted_p0,noshift,',other,-0.0,-0.0,0.0
+C6_together_fronted_p0,noshift,s,other,-0.0,-0.0,402.10638427734375
+C6_together_fronted_p0,noshift, game,other,-0.0,0.0,347.42718505859375
+C6_together_fronted_p0,noshift,.,other,-0.0,-0.0,267.43634033203125
+C6_together_fronted_p0,noshift, Later,other,-0.0,-0.0,517.7562866210938
+C6_together_fronted_p0,noshift,",",other,0.0,-0.0,411.07098388671875
+C6_together_fronted_p0,noshift, Paul,target_subject,0.0,399.94921875,195.10186767578125
+C6_together_fronted_p0,noshift, ate,other,0.0,-0.0,483.29559326171875
+C6_together_fronted_p0,noshift, dinner,other,245.90350341796875,223.4951629638672,248.61834716796875
+C6_together_fronted_p0,noshift,.,other,-0.0,-0.0,275.01300048828125
+C6_together_fronted_p1,shift,Together,other,-0.0,-0.0,1349.60107421875
+C6_together_fronted_p1,shift, with,other,-0.0,-0.0,1109.305908203125
+C6_together_fronted_p1,shift, Mia,name_T,-0.0,413.656494140625,362.44134521484375
+C6_together_fronted_p1,shift,",",other,0.0,-0.0,643.2084350585938
+C6_together_fronted_p1,shift, Paul,name_O,-0.0,419.8145751953125,206.9835205078125
+C6_together_fronted_p1,shift, walked,other,-0.0,-0.0,945.6034545898438
+C6_together_fronted_p1,shift, home,other,0.0,-0.0,678.9594116210938
+C6_together_fronted_p1,shift, after,other,-0.0,-0.0,768.3344116210938
+C6_together_fronted_p1,shift, Mia,name_T,-0.0,227.37063598632812,214.62286376953125
+C6_together_fronted_p1,shift,',other,-0.0,-0.0,0.0
+C6_together_fronted_p1,shift,s,other,-0.0,-0.0,577.9845581054688
+C6_together_fronted_p1,shift, concert,other,-0.0,0.0,304.1922607421875
+C6_together_fronted_p1,shift,.,other,0.0,-0.0,254.23858642578125
+C6_together_fronted_p1,shift, Later,other,-0.0,-0.0,501.20892333984375
+C6_together_fronted_p1,shift,",",other,0.0,-0.0,349.12835693359375
+C6_together_fronted_p1,shift, Mia,target_subject,0.0,521.5440673828125,0.0
+C6_together_fronted_p1,shift, fell,other,226.93862915039062,0.0,317.44183349609375
+C6_together_fronted_p1,shift, asleep,other,758.7994384765625,114.34123229980469,0.0
+C6_together_fronted_p1,shift,.,other,0.0,-0.0,349.55548095703125
+C6_together_fronted_p1,noshift,Together,other,-0.0,-0.0,1349.60107421875
+C6_together_fronted_p1,noshift, with,other,-0.0,-0.0,1109.305908203125
+C6_together_fronted_p1,noshift, Paul,name_O,-0.0,330.76611328125,493.43450927734375
+C6_together_fronted_p1,noshift,",",other,-0.0,-0.0,668.5460815429688
+C6_together_fronted_p1,noshift, Mia,name_T,-0.0,381.63592529296875,0.0
+C6_together_fronted_p1,noshift, walked,other,-0.0,-0.0,951.3334350585938
+C6_together_fronted_p1,noshift, home,other,0.0,-0.0,664.9675903320312
+C6_together_fronted_p1,noshift, after,other,-0.0,-0.0,785.3726196289062
+C6_together_fronted_p1,noshift, Mia,name_T,-0.0,0.0,0.0
+C6_together_fronted_p1,noshift,',other,-0.0,-0.0,0.0
+C6_together_fronted_p1,noshift,s,other,-0.0,-0.0,590.0363159179688
+C6_together_fronted_p1,noshift, concert,other,-0.0,0.0,339.92755126953125
+C6_together_fronted_p1,noshift,.,other,0.0,-0.0,287.42706298828125
+C6_together_fronted_p1,noshift, Later,other,-0.0,-0.0,517.6677856445312
+C6_together_fronted_p1,noshift,",",other,0.0,-0.0,419.63018798828125
+C6_together_fronted_p1,noshift, Mia,target_subject,0.0,391.3984375,207.8424072265625
+C6_together_fronted_p1,noshift, fell,other,207.4593505859375,0.0,323.57574462890625
+C6_together_fronted_p1,noshift, asleep,other,774.78564453125,90.39166259765625,0.0
+C6_together_fronted_p1,noshift,.,other,0.0,-0.0,389.33367919921875
+C6_together_fronted_p2,shift,Together,other,-0.0,-0.0,1349.60107421875
+C6_together_fronted_p2,shift, with,other,-0.0,-0.0,1109.305908203125
+C6_together_fronted_p2,shift, Tom,name_T,-0.0,381.62054443359375,481.67181396484375
+C6_together_fronted_p2,shift,",",other,-0.0,-0.0,558.0606079101562
+C6_together_fronted_p2,shift, Mia,name_O,-0.0,408.675048828125,0.0
+C6_together_fronted_p2,shift, walked,other,-0.0,-0.0,954.9872436523438
+C6_together_fronted_p2,shift, home,other,0.0,-0.0,623.2658081054688
+C6_together_fronted_p2,shift, after,other,-0.0,-0.0,779.0651245117188
+C6_together_fronted_p2,shift, Tom,name_T,-0.0,252.1249542236328,0.0
+C6_together_fronted_p2,shift,',other,-0.0,-0.0,0.0
+C6_together_fronted_p2,shift,s,other,-0.0,-0.0,512.4360961914062
+C6_together_fronted_p2,shift, party,other,-0.0,0.0,0.0
+C6_together_fronted_p2,shift,.,other,-0.0,-0.0,320.17169189453125
+C6_together_fronted_p2,shift, Later,other,-0.0,-0.0,487.38690185546875
+C6_together_fronted_p2,shift,",",other,-0.0,-0.0,461.07159423828125
+C6_together_fronted_p2,shift, Tom,target_subject,0.0,533.0643310546875,0.0
+C6_together_fronted_p2,shift, called,other,0.0,0.0,405.41424560546875
+C6_together_fronted_p2,shift, a,other,-0.0,-0.0,621.4397583007812
+C6_together_fronted_p2,shift, friend,other,-0.0,0.0,345.52850341796875
+C6_together_fronted_p2,shift,.,other,-0.0,-0.0,456.98211669921875
+C6_together_fronted_p2,noshift,Together,other,-0.0,-0.0,1349.60107421875
+C6_together_fronted_p2,noshift, with,other,-0.0,-0.0,1109.305908203125
+C6_together_fronted_p2,noshift, Mia,name_O,-0.0,413.656494140625,362.44134521484375
+C6_together_fronted_p2,noshift,",",other,0.0,-0.0,643.2084350585938
+C6_together_fronted_p2,noshift, Tom,name_T,-0.0,383.79730224609375,218.55120849609375
+C6_together_fronted_p2,noshift, walked,other,-0.0,-0.0,962.9357299804688
+C6_together_fronted_p2,noshift, home,other,-0.0,-0.0,661.7733764648438
+C6_together_fronted_p2,noshift, after,other,-0.0,-0.0,789.9420776367188
+C6_together_fronted_p2,noshift, Tom,name_T,-0.0,0.0,0.0
+C6_together_fronted_p2,noshift,',other,-0.0,-0.0,0.0
+C6_together_fronted_p2,noshift,s,other,-0.0,-0.0,366.07513427734375
+C6_together_fronted_p2,noshift, party,other,-0.0,0.0,232.26580810546875
+C6_together_fronted_p2,noshift,.,other,-0.0,-0.0,358.10906982421875
+C6_together_fronted_p2,noshift, Later,other,-0.0,-0.0,509.00628662109375
+C6_together_fronted_p2,noshift,",",other,-0.0,-0.0,501.51312255859375
+C6_together_fronted_p2,noshift, Tom,target_subject,-0.0,424.46392822265625,0.0
+C6_together_fronted_p2,noshift, called,other,0.0,-0.0,453.12811279296875
+C6_together_fronted_p2,noshift, a,other,-0.0,-0.0,633.2409057617188
+C6_together_fronted_p2,noshift, friend,other,-0.0,0.0,376.01641845703125
+C6_together_fronted_p2,noshift,.,other,-0.0,-0.0,465.43804931640625
+C6_together_fronted_p3,shift,Together,other,-0.0,-0.0,1349.60107421875
+C6_together_fronted_p3,shift, with,other,-0.0,-0.0,1109.305908203125
+C6_together_fronted_p3,shift, Kate,name_T,-0.0,300.2737121582031,388.66253662109375
+C6_together_fronted_p3,shift,",",other,-0.0,-0.0,592.4194946289062
+C6_together_fronted_p3,shift, Tom,name_O,-0.0,436.86663818359375,210.86236572265625
+C6_together_fronted_p3,shift, walked,other,-0.0,-0.0,983.6714477539062
+C6_together_fronted_p3,shift, home,other,-0.0,-0.0,699.0570678710938
+C6_together_fronted_p3,shift, after,other,-0.0,-0.0,809.2345581054688
+C6_together_fronted_p3,shift, Kate,name_T,-0.0,257.2808837890625,0.0
+C6_together_fronted_p3,shift,',other,-0.0,-0.0,0.0
+C6_together_fronted_p3,shift,s,other,-0.0,-0.0,506.36187744140625
+C6_together_fronted_p3,shift, lesson,other,-0.0,0.0,386.27813720703125
+C6_together_fronted_p3,shift,.,other,-0.0,-0.0,328.24932861328125
+C6_together_fronted_p3,shift, Later,other,-0.0,-0.0,522.8713989257812
+C6_together_fronted_p3,shift,",",other,-0.0,-0.0,417.77752685546875
+C6_together_fronted_p3,shift, Kate,target_subject,0.0,515.00634765625,0.0
+C6_together_fronted_p3,shift, read,other,-0.0,96.88185119628906,732.1317749023438
+C6_together_fronted_p3,shift, a,other,0.0,-0.0,703.6566772460938
+C6_together_fronted_p3,shift, book,other,0.0,184.25193786621094,553.8778686523438
+C6_together_fronted_p3,shift,.,other,0.0,0.0,265.1988525390625
+C6_together_fronted_p3,noshift,Together,other,-0.0,-0.0,1349.60107421875
+C6_together_fronted_p3,noshift, with,other,-0.0,-0.0,1109.305908203125
+C6_together_fronted_p3,noshift, Tom,name_O,-0.0,381.62054443359375,481.67181396484375
+C6_together_fronted_p3,noshift,",",other,-0.0,-0.0,558.0606079101562
+C6_together_fronted_p3,noshift, Kate,name_T,-0.0,466.2515869140625,206.9564208984375
+C6_together_fronted_p3,noshift, walked,other,-0.0,-0.0,953.6625366210938
+C6_together_fronted_p3,noshift, home,other,0.0,-0.0,663.6693725585938
+C6_together_fronted_p3,noshift, after,other,-0.0,-0.0,789.6083374023438
+C6_together_fronted_p3,noshift, Kate,name_T,-0.0,0.0,0.0
+C6_together_fronted_p3,noshift,',other,-0.0,-0.0,0.0
+C6_together_fronted_p3,noshift,s,other,-0.0,-0.0,499.13079833984375
+C6_together_fronted_p3,noshift, lesson,other,-0.0,-0.0,408.66851806640625
+C6_together_fronted_p3,noshift,.,other,0.0,-0.0,312.57452392578125
+C6_together_fronted_p3,noshift, Later,other,-0.0,-0.0,519.7155151367188
+C6_together_fronted_p3,noshift,",",other,-0.0,-0.0,389.84063720703125
+C6_together_fronted_p3,noshift, Kate,target_subject,0.0,414.88616943359375,0.0
+C6_together_fronted_p3,noshift, read,other,-0.0,0.0,740.4368286132812
+C6_together_fronted_p3,noshift, a,other,0.0,-0.0,684.3211059570312
+C6_together_fronted_p3,noshift, book,other,0.0,170.43336486816406,556.9517211914062
+C6_together_fronted_p3,noshift,.,other,0.0,0.0,276.95513916015625
+C6_together_fronted_p4,shift,Together,other,-0.0,-0.0,1349.60107421875
+C6_together_fronted_p4,shift, with,other,-0.0,-0.0,1109.305908203125
+C6_together_fronted_p4,shift, Mark,name_T,-0.0,415.82879638671875,421.53656005859375
+C6_together_fronted_p4,shift,",",other,-0.0,-0.0,543.8372192382812
+C6_together_fronted_p4,shift, Kate,name_O,-0.0,456.43975830078125,212.853271484375
+C6_together_fronted_p4,shift, walked,other,-0.0,-0.0,941.0140991210938
+C6_together_fronted_p4,shift, home,other,0.0,-0.0,664.2941284179688
+C6_together_fronted_p4,shift, after,other,-0.0,-0.0,768.6012573242188
+C6_together_fronted_p4,shift, Mark,name_T,-0.0,226.9852752685547,209.37469482421875
+C6_together_fronted_p4,shift,',other,-0.0,-0.0,0.0
+C6_together_fronted_p4,shift,s,other,-0.0,-0.0,515.8862915039062
+C6_together_fronted_p4,shift, match,other,-0.0,0.0,0.0
+C6_together_fronted_p4,shift,.,other,174.73062133789062,-0.0,267.26251220703125
+C6_together_fronted_p4,shift, Later,other,-0.0,-0.0,507.32525634765625
+C6_together_fronted_p4,shift,",",other,162.72616577148438,-0.0,379.34027099609375
+C6_together_fronted_p4,shift, Mark,target_subject,0.0,464.11810302734375,0.0
+C6_together_fronted_p4,shift, took,other,0.0,0.0,504.65972900390625
+C6_together_fronted_p4,shift, a,other,0.0,-0.0,542.4522094726562
+C6_together_fronted_p4,shift, bath,other,-0.0,233.2846221923828,289.0101318359375
+C6_together_fronted_p4,shift,.,other,-0.0,0.0,231.04248046875
+C6_together_fronted_p4,noshift,Together,other,-0.0,-0.0,1349.60107421875
+C6_together_fronted_p4,noshift, with,other,-0.0,-0.0,1109.305908203125
+C6_together_fronted_p4,noshift, Kate,name_O,-0.0,300.2737121582031,388.66253662109375
+C6_together_fronted_p4,noshift,",",other,-0.0,-0.0,592.4194946289062
+C6_together_fronted_p4,noshift, Mark,name_T,-0.0,445.18585205078125,0.0
+C6_together_fronted_p4,noshift, walked,other,-0.0,-0.0,985.3676147460938
+C6_together_fronted_p4,noshift, home,other,0.0,-0.0,699.9291381835938
+C6_together_fronted_p4,noshift, after,other,-0.0,-0.0,784.5868530273438
+C6_together_fronted_p4,noshift, Mark,name_T,-0.0,0.0,0.0
+C6_together_fronted_p4,noshift,',other,-0.0,-0.0,0.0
+C6_together_fronted_p4,noshift,s,other,-0.0,-0.0,439.67340087890625
+C6_together_fronted_p4,noshift, match,other,-0.0,-0.0,0.0
+C6_together_fronted_p4,noshift,.,other,0.0,-0.0,307.78424072265625
+C6_together_fronted_p4,noshift, Later,other,-0.0,-0.0,527.1535034179688
+C6_together_fronted_p4,noshift,",",other,0.0,-0.0,459.91668701171875
+C6_together_fronted_p4,noshift, Mark,target_subject,0.0,368.5936279296875,0.0
+C6_together_fronted_p4,noshift, took,other,0.0,0.0,519.3139038085938
+C6_together_fronted_p4,noshift, a,other,0.0,-0.0,534.3468627929688
+C6_together_fronted_p4,noshift, bath,other,-0.0,221.9290771484375,304.35333251953125
+C6_together_fronted_p4,noshift,.,other,-0.0,0.0,260.13238525390625
+C6_together_fronted_p5,shift,Together,other,-0.0,-0.0,1349.60107421875
+C6_together_fronted_p5,shift, with,other,-0.0,-0.0,1109.305908203125
+C6_together_fronted_p5,shift, Rosa,name_T,-0.0,322.6558837890625,542.4232788085938
+C6_together_fronted_p5,shift,",",other,-0.0,-0.0,659.6099243164062
+C6_together_fronted_p5,shift, Mark,name_O,-0.0,383.63720703125,200.99627685546875
+C6_together_fronted_p5,shift, walked,other,-0.0,-0.0,977.6110229492188
+C6_together_fronted_p5,shift, home,other,0.0,-0.0,679.3356323242188
+C6_together_fronted_p5,shift, after,other,-0.0,-0.0,780.7716674804688
+C6_together_fronted_p5,shift, Rosa,name_T,-0.0,247.96673583984375,238.82025146484375
+C6_together_fronted_p5,shift,',other,-0.0,-0.0,0.0
+C6_together_fronted_p5,shift,s,other,-0.0,-0.0,513.2495727539062
+C6_together_fronted_p5,shift, show,other,0.0,103.66184997558594,284.85284423828125
+C6_together_fronted_p5,shift,.,other,0.0,-0.0,389.86822509765625
+C6_together_fronted_p5,shift, Later,other,-0.0,-0.0,562.0902709960938
+C6_together_fronted_p5,shift,",",other,0.0,-0.0,515.4772338867188
+C6_together_fronted_p5,shift, Rosa,target_subject,0.0,505.44659423828125,0.0
+C6_together_fronted_p5,shift, watched,other,407.8019714355469,0.0,654.3659057617188
+C6_together_fronted_p5,shift, a,other,0.0,-0.0,789.0607299804688
+C6_together_fronted_p5,shift, movie,other,0.0,207.30471801757812,543.7741088867188
+C6_together_fronted_p5,shift,.,other,0.0,0.0,413.02471923828125
+C6_together_fronted_p5,noshift,Together,other,-0.0,-0.0,1349.60107421875
+C6_together_fronted_p5,noshift, with,other,-0.0,-0.0,1109.305908203125
+C6_together_fronted_p5,noshift, Mark,name_O,-0.0,415.82879638671875,421.53656005859375
+C6_together_fronted_p5,noshift,",",other,-0.0,-0.0,543.8372192382812
+C6_together_fronted_p5,noshift, Rosa,name_T,-0.0,460.77490234375,322.82391357421875
+C6_together_fronted_p5,noshift, walked,other,-0.0,0.0,940.7523803710938
+C6_together_fronted_p5,noshift, home,other,-0.0,-0.0,652.4182739257812
+C6_together_fronted_p5,noshift, after,other,-0.0,-0.0,770.3461303710938
+C6_together_fronted_p5,noshift, Rosa,name_T,-0.0,0.0,0.0
+C6_together_fronted_p5,noshift,',other,-0.0,-0.0,0.0
+C6_together_fronted_p5,noshift,s,other,-0.0,-0.0,466.29962158203125
+C6_together_fronted_p5,noshift, show,other,-0.0,0.0,334.50506591796875
+C6_together_fronted_p5,noshift,.,other,0.0,-0.0,385.92205810546875
+C6_together_fronted_p5,noshift, Later,other,-0.0,-0.0,555.7659301757812
+C6_together_fronted_p5,noshift,",",other,0.0,-0.0,503.87347412109375
+C6_together_fronted_p5,noshift, Rosa,target_subject,0.0,450.263916015625,211.93194580078125
+C6_together_fronted_p5,noshift, watched,other,374.9374084472656,0.0,692.3340454101562
+C6_together_fronted_p5,noshift, a,other,0.0,-0.0,797.1265258789062
+C6_together_fronted_p5,noshift, movie,other,0.0,193.23094177246094,568.8245239257812
+C6_together_fronted_p5,noshift,.,other,-0.0,0.0,420.82879638671875
