@@ -217,12 +217,15 @@ def sec_behav_vs_internal():
         s += md_table(T[[c for c in ["run", "endpoint", "clean_G", "A_learned", "D_vs_rotated", "D_vs_shuffled", "A_leace", "frac"] if c in T]])
         sel = []
         for d in sorted((RUN / "effects").glob("interv_behavior_*")):
+            if "smoke" in d.name:
+                continue
             e = J(d / "effects.json")
             if e and "control_selectivity" in e:
                 sel.append(dict(run=d.name.replace("interv_behavior_", ""),
-                                **{q: ci(v.get("D_vs_rotated")) if isinstance(v, dict) and "D_vs_rotated" in v else "" for q, v in
+                                **{q: f"{v['learned_minus_rotated']:+.2f}" if isinstance(v, dict) and "learned_minus_rotated" in v else "" for q, v in
                                    e["control_selectivity"].items()}))
-        s += "\nControl-question selectivity (D vs rotated on margins signed by the correct answer):\n\n" + md_table(pd.DataFrame(sel))
+        s += ("\nControl-question selectivity: mean |Δ answer log-odds| under the learned ablation minus the mean over rotated controls "
+              "(point estimates; target questions diff/same/team vs controls mentioned/mentioned_absent/tense/tense_future):\n\n") + md_table(pd.DataFrame(sel))
     else:
         s += "PENDING (granite-2B B13 bf16 + FP32 replicate; Mistral-7B and granite-8B chains)\n"
     return s

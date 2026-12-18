@@ -1,0 +1,110 @@
+{
+  "anchor": 10,
+  "candidates": [
+    {
+      "block": 13,
+      "dev_by_direction": {
+        "no_shift": 0.566138916545444,
+        "shift": 0.35110674964057076
+      },
+      "dev_by_question": {
+        "diff": 0.20266126261817086,
+        "same": 0.7145844035678439
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 0.4586228330930074,
+      "eligible": true,
+      "is_anchor": false,
+      "train_mean": 0.23132558663686117
+    },
+    {
+      "block": 10,
+      "dev_by_direction": {
+        "no_shift": 0.278982506857978,
+        "shift": 0.16322478983137342
+      },
+      "dev_by_question": {
+        "diff": 0.07660950554741754,
+        "same": 0.36559779114193386
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 0.2211036483446757,
+      "eligible": true,
+      "is_anchor": true,
+      "train_mean": 0.1267043948173523
+    },
+    {
+      "block": 14,
+      "dev_by_direction": {
+        "no_shift": 0.3520426220364041,
+        "shift": 0.07661716143290202
+      },
+      "dev_by_question": {
+        "diff": 0.33884357081519234,
+        "same": 0.08981621265411377
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 0.21432989173465306,
+      "eligible": true,
+      "is_anchor": false,
+      "train_mean": 0.11548372109731038
+    }
+  ],
+  "effect_used_for_train_rank": "P",
+  "exploratory_strongest_non_subject_dev": {
+    "block": 2,
+    "dev_mean": 1.504026969273885,
+    "site": "pos_prior_subject"
+  },
+  "frozen_at": "2026-12-17T23:19:01.301841",
+  "model": "granite2b",
+  "outcome": "behavior",
+  "prompt": "zeroshot",
+  "selected": {
+    "block": 13,
+    "localization": "selected",
+    "site": "pos_subject"
+  },
+  "train_rank": [
+    {
+      "block": 13,
+      "train_mean": 0.23132558663686117
+    },
+    {
+      "block": 10,
+      "train_mean": 0.1267043948173523
+    },
+    {
+      "block": 14,
+      "train_mean": 0.11548372109731038
+    },
+    {
+      "block": 11,
+      "train_mean": 0.11503725449244182
+    },
+    {
+      "block": 16,
+      "train_mean": 0.0816469391187032
+    },
+    {
+      "block": 17,
+      "train_mean": 0.05883235931396484
+    },
+    {
+      "block": 12,
+      "train_mean": 0.05467747449874878
+    },
+    {
+      "block": 15,
+      "train_mean": 0.04938925504684448
+    },
+    {
+      "block": 9,
+      "train_mean": 0.02439083655675252
+    },
+    {
+      "block": 18,
+      "train_mean": 0.022438339392344155
+    }
+  ]
+}

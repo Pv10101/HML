@@ -609,7 +609,7 @@
         "no": 2023,
         "yes": 10922
       },
-      "dev_readout_intervention_sha256": null,
+      "dev_readout_intervention_sha256": "adeac59c5af2ceb198814846a1c14d0e9c98678851e4984f490da858fca4ad60",
       "readout": {
         "json": {
           "C": 0.01,
@@ -1149,10 +1149,14 @@
       },
       "route": "graded",
       "site_behavior": {
-        "anchor": null,
+        "anchor": 10,
         "required": true,
-        "selected": null,
-        "sha256": null
+        "selected": {
+          "block": 13,
+          "localization": "selected",
+          "site": "pos_subject"
+        },
+        "sha256": "a3137771501f815c49560c1eb37eb322ebdd5eaf72aaf9f04a6b3df9e3164eeb"
       },
       "site_readout": {
         "anchor": 10,
@@ -1432,10 +1436,14 @@
       },
       "route": "graded",
       "site_behavior": {
-        "anchor": null,
+        "anchor": 8,
         "required": true,
-        "selected": null,
-        "sha256": null
+        "selected": {
+          "block": 10,
+          "localization": "selected",
+          "site": "pos_subject"
+        },
+        "sha256": "f0567d9b60a6272a9deffcb80256cff64718f98e6015a204c09f6d7d7906acb1"
       },
       "site_readout": {
         "anchor": 8,
@@ -1763,17 +1771,14 @@
     ]
   },
   "coverage": "all sealed pairs; token-misaligned pairs reported separately (sensitivity), never silently dropped",
-  "created": "2026-12-18T01:49:32",
+  "created": "2026-12-18T07:20:32",
   "data": {
     "manifest_sha256": "38e390261486a4fdd0956f2e7e679905b9305748474ce2c73b29e8dbc8fd2ae8",
     "sealed_sha256": "d6763db208e51362d3d6372f4c769219b39c8ca61e07f8723f7ae86090655b2c",
     "trainside_sha256": "a6479a02d034d19d4a61835637202bffa9c5ba12639c69b0d3de7981e21ba976"
   },
   "missing": [
-    "mistral7b_fewshot4: behavior site selection",
-    "granite8b_zeroshot: behavior site selection",
     "granite8b_fewshot4: behavior site selection",
-    "granite8b_fewshot4: dev readout intervention at the selected site",
     "confirmation runner (sx_confirm.py) smoke-tested on a train pseudo-holdout: NOT YET IMPLEMENTED"
   ],
   "models": {

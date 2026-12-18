@@ -173,3 +173,59 @@ The learned-direction effect replicates across prompt formats and across models.
 - Chains will not finish their B13 behavioural interventions within their 5 h limits, so these run as separate jobs: granite-8B zs bsite (7824493, researcher priority), Mistral zs bsite (7824495), and a resume of granite-2B fs bsite after the chain ends (7824497, afterany; checkpointed rows are reused).
 - A watcher cancels the granite-8B zs / Mistral zs chain if it reaches the duplicate bsite step, so two processes never write the same output. Rows are de-duplicated on resume anyway.
 - Lock: `sx_lock.py` writes `confirmation.lock.json` only when every prerequisite is met, otherwise `confirmation.lock.draft.json` with a missing list. A confirmation runner smoke-tested on a train pseudo-holdout is NOT implemented tonight: it needs new direction fitting on held-out train constructions, and I judged that too risky to write unreviewed before the sealed step. The lock therefore stays a draft. Sealed contents have not been opened.
+
+## 2026-12-18 02:55 · Check-in: time-limit resumes, granite-8B zs anchor
+- The FP32 granite-2B B13 behavioural rerun (7823142) runs ~3.0 min/story and will hit its 5 h limit at ~100/144 stories. It checkpoints per story, so I queued a resume (7825218, afterany) and moved its effects job onto the resume (7825219). The original effects job 7823143 (afterok on a job that will time out) was cancelled.
+- The chains for Mistral fs (7821825), granite-8B fs (7821828) and granite-8B zs (7821827) will reach their 5 h limits before finishing their behavioural steps. Resume chains were queued afterany: 7825223 / 7825224 / 7825225. Completed steps are skipped by their done-markers, and sx_patch/sx_interv resume from partial files. The granite-8B zs resume reaches the bsite behavioural step only after asite. By then the separate bsite job 7824493 (ETA ~04:35) has written its done-marker, so the step is skipped rather than duplicated.
+- granite-8B zs readout, anchor B10: D vs rotated +0.60 [0.42, 0.80]; A_learned 0.61 of clean G 5.83 (10%); order ablation 0.19; residualised 0.44; LEACE 0.53. This is smaller than at B13 (+1.24), the same pattern as granite-2B (B10 +0.43 vs B13 +1.28) and Mistral (B8 +1.12 vs B13 +5.79).
+
+## 2026-12-18 03:40 · All six Study-B readout interventions complete; Mistral zs behavioural (asite B10)
+- The watcher cancelled chain_mistral7b_zeroshot at 03:01, at its duplicate bsite behavioural step, after asite effects were written. The separate bsite job 7824495 continues.
+- **granite-8B fs readout, B13 (selected):** D vs rotated **+2.35 [1.77, 2.97]**; A_learned 2.31 of clean G 8.50 (27%); order −0.05 [−0.12, 0.03]; residualised 2.46; LEACE 1.71; vs shuffled +1.81. All six conditions now have a positive learned-vs-rotated readout effect at the selected site, and the order direction is ≈0 everywhere it was run at B13–B15.
+- **Mistral fs readout, anchor B8:** D +0.81 [0.63, 1.02] (8% of G 10.07). This is weaker than at the selected B13 (+5.29), the same pattern as in every model.
+- **Mistral zs behavioural, behaviour-selected site B10 (PRIMARY behavioural model):** primary mean-of-wordings D vs rotated **+1.32 [1.03, 1.65]**, positive under every leave-one-construction-out fold (1.23–1.40).
+  - By wording: diff +1.90 [1.30, 2.56] (49% of G 3.90); same +0.75 [0.40, 1.20]; team +3.30 [2.66, 4.02].
+  - The same edits move the readout: +2.43 [2.09, 2.80].
+  - Control selectivity (|Δr|, learned − rotated): diff 0.95, team 1.65, same 0.37; controls mentioned 0.10, mentioned_absent 0.07, tense −0.12, tense_future 0.27.
+  - This is markedly more selective and larger than granite-2B zs (primary +0.22; diff learned−rotated 0.04 vs mentioned 0.11). tense_future (0.27) is the one control with a non-trivial movement.
+- Lock builder rerun queued (CPU).
+
+## 2026-12-18 04:35 · B13 behavioural interventions (Mistral zs, granite-8B zs); a duplicate run cancelled
+- chain_mistral7b_fewshot4 timed out at 5 h as expected; resume chain 7825223 is running patch_behavior from its checkpoint (56/192). The duplicate-step watcher has exited (both watched chains ended).
+- **granite-8B zs behaviour selection = B13**, the same block as the readout site. The chain had started `interv_behavior_asite` at B13, which is computationally identical to the completed bsite job 7824493. I cancelled the chain (7821827) and its resume (7825225). The partial asite output was moved to effects/_duplicate/ (kept, not used). For granite-8B zs the bsite run *is* the behaviour-selected-site run.
+- **granite-8B zs behavioural, B13 (selected for both readout and behaviour):** primary D vs rotated **+0.64 [0.47, 0.79]**, positive in every leave-one-construction-out fold (0.60–0.71).
+  - By wording: diff +0.69 (36% of G 1.91), same +0.59, team +0.78.
+  - Readout on the same edits: +1.24.
+  - Selectivity (learned − rotated |Δr|): targets diff 0.35, same 0.29, team 0.39; controls mentioned 0.05, mentioned_absent 0.00, tense −0.02, tense_future 0.00. This is the cleanest selectivity of any condition.
+- **Mistral zs behavioural, B13 (readout site; exploratory relative to the behaviour-selected B10):** primary **+0.38 [0.26, 0.52]** (LOCO 0.34–0.42).
+  - By wording: diff +0.42, same +0.35, team +0.80.
+  - Readout on the same edits: +5.81.
+  - Selectivity is weaker than at B10: diff 0.21 vs tense_future 0.22 and mentioned −0.16.
+  - **Dissociation:** in Mistral the B13 edit removes ~54% of the readout gap but moves answers less than a third as much as the B10 edit (+1.32), which itself removes only part of the readout gap (+2.43 of 10.76). So the behaviour-relevant use of the direction in Mistral is concentrated earlier (B10) than where the frozen B24 readout is most sensitive (B13).
+- Lock builder rerun queued.
+
+## 2026-12-18 05:30 · Identity accessibility v2 complete; four-shot behaviour patching scheduling
+- chain_granite8b_fewshot4 and chain_granite2b_fewshot4_r2 timed out as expected. Their resumes are running:
+  - granite-2B fs bsite behaviour resume 7824497 is at 120/144.
+  - granite-8B fs resume chain 7825224 is in patch_behavior at 16/192 with ~5 h remaining, so it cannot finish within its limit. A further checkpointed resume, chain_granite8b_fewshot4_r3 (7826567), is queued afterany.
+  - Mistral fs resume chain 7825223 has patch_behavior at 104/192, ~50 min left.
+- **Identity accessibility (sx_identity v2, train-only LOCO PCA64 + multinomial LR, 2-way accuracy among the story's two names, chance 0.5, n = 120 per condition).**
+  - At the end of the prior clause (pos_prior_end), the prior subject is decodable in every model (max 0.82–0.93).
+  - At the target subject token (pos_subject), the current name is decoded perfectly (1.00 from B0), as expected.
+  - The key cell is the prior subject's identity *at the target subject token in shift stories*, where prior ≠ current. At B13 it is near chance in granite-2B zs/fs (0.49/0.42) and Mistral zs/fs (0.43/0.67), weak in granite-8B zs (0.61), and high only in granite-8B fs (0.87). No-shift values (0.84–0.93) are trivially high because prior = current there.
+  - At the final token (pos_target_end), the prior subject is weakly decodable (max 0.57–0.68).
+  - Reading: in most conditions the subject-position representation that carries the shift direction does not carry *which* character was previous in a linearly accessible form. This favours a same/different comparison signal over an explicit previous-subject register, consistent with the behavioural retrieval failure (models name the current subject when asked about the previous clause). granite-8B four-shot is the exception.
+  - Exploratory. The v1 outputs (invalid) remain in identity/_invalid_v1/.
+
+## 2026-12-18 06:45 · granite-2B fs behavioural (B15)
+- **granite-2B fs behavioural, readout site B15 (behaviour route "weak", so no behaviour-selected site):** primary D vs rotated **+0.03 [−0.01, 0.07]**, a null result.
+  - By wording: diff −0.06, same +0.11, team −0.06. Control selectivity is flat (|learned − rotated| ≤ 0.07 everywhere).
+  - The same edits move the readout by +2.33 [2.04, 2.60] (36% of its G).
+  - Interpretation: this condition's clean behavioural G is itself ≈0 (diff −0.07, same +0.19, team +0.24, all CIs spanning 0). There is no behaviour for the edit to remove, so this is uninformative about use rather than evidence against it. It is still a clear readout-without-behaviour case: the frozen readout tracks shift, and the direction is causally upstream of it, while the model's answers do not.
+- The FP32 resume runs faster on its node (108/144 at 06:44) and should finish ~07:15. Mistral fs patch_behavior is at 168/192 (~20 min), then selection and its asite intervention (will run past 08:00).
+
+## 2026-12-18 07:25 · Mistral fs behaviour selection; morning status
+- **Mistral fs behaviour site selected = B10**, the same as Mistral zs. The asite behavioural intervention (Mistral fs, B10) started in resume chain 7825223 at ~07:15 and will finish after 08:00.
+- The FP32 granite-2B zs B13 behavioural resume is at 120/144 (~3 min/story), so the end is ~08:30 and effects job 7825219 follows. FP32 vs bf16 is therefore *pending* in the morning report.
+- granite-8B fs patch_behavior is at 88/192 (~3 h left), continued by r3 7826567. Its behaviour selection, and hence the lock, will not be available until ~11:00 at the earliest.
+- Lock builder rerun queued. Expected remaining blockers: the granite-8B fs behaviour selection and the confirmation runner smoke test (not implemented, deliberately).

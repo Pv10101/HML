@@ -1,0 +1,122 @@
+{
+  "anchor": 10,
+  "candidates": [
+    {
+      "block": 13,
+      "dev_by_direction": {
+        "no_shift": 2.6446145670909935,
+        "shift": 2.722758172486206
+      },
+      "dev_by_question": {
+        "diff": 2.6836863697885995
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 2.6836863697885995,
+      "eligible": true,
+      "is_anchor": false,
+      "train_mean": 2.410989241846542
+    },
+    {
+      "block": 15,
+      "dev_by_direction": {
+        "no_shift": 2.192512587343349,
+        "shift": 2.377648631990108
+      },
+      "dev_by_question": {
+        "diff": 2.2850806096667284
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 2.2850806096667284,
+      "eligible": true,
+      "is_anchor": false,
+      "train_mean": 2.3422058260035876
+    },
+    {
+      "block": 14,
+      "dev_by_direction": {
+        "no_shift": 2.228671683519236,
+        "shift": 2.384834935846387
+      },
+      "dev_by_question": {
+        "diff": 2.3067533096828114
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 2.306753309682812,
+      "eligible": true,
+      "is_anchor": false,
+      "train_mean": 2.3208976387359086
+    },
+    {
+      "block": 10,
+      "dev_by_direction": {
+        "no_shift": 0.7122986289835888,
+        "shift": 0.9958496982821116
+      },
+      "dev_by_question": {
+        "diff": 0.8540741636328502
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 0.8540741636328503,
+      "eligible": true,
+      "is_anchor": true,
+      "train_mean": 0.6922981319612703
+    }
+  ],
+  "effect_used_for_train_rank": "P_oof",
+  "exploratory_strongest_non_subject_dev": {
+    "block": 4,
+    "dev_mean": 5.469838445230268,
+    "site": "pos_prior_subject"
+  },
+  "frozen_at": "2026-12-18T00:19:41.962290",
+  "model": "granite8b",
+  "outcome": "readout",
+  "prompt": "zeroshot",
+  "selected": {
+    "block": 13,
+    "localization": "selected",
+    "site": "pos_subject"
+  },
+  "train_rank": [
+    {
+      "block": 13,
+      "train_mean": 2.410989241846542
+    },
+    {
+      "block": 15,
+      "train_mean": 2.3422058260035876
+    },
+    {
+      "block": 14,
+      "train_mean": 2.3208976387359086
+    },
+    {
+      "block": 16,
+      "train_mean": 0.9386119536618704
+    },
+    {
+      "block": 17,
+      "train_mean": 0.8236453926067112
+    },
+    {
+      "block": 18,
+      "train_mean": 0.735064081388541
+    },
+    {
+      "block": 10,
+      "train_mean": 0.6922981319612703
+    },
+    {
+      "block": 19,
+      "train_mean": 0.5582566579379906
+    },
+    {
+      "block": 20,
+      "train_mean": 0.4415387041949423
+    },
+    {
+      "block": 21,
+      "train_mean": 0.4408255279149535
+    }
+  ]
+}

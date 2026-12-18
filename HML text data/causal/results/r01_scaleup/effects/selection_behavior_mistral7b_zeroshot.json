@@ -1,0 +1,126 @@
+{
+  "anchor": 8,
+  "candidates": [
+    {
+      "block": 10,
+      "dev_by_direction": {
+        "no_shift": 2.962345017327203,
+        "shift": 2.0151904026667276
+      },
+      "dev_by_question": {
+        "diff": 2.4290218816863165,
+        "same": 2.548513538307614
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 2.4887677099969654,
+      "eligible": true,
+      "is_anchor": false,
+      "train_mean": 2.43636483947436
+    },
+    {
+      "block": 11,
+      "dev_by_direction": {
+        "no_shift": 2.2037433650758533,
+        "shift": 1.6999043027559917
+      },
+      "dev_by_question": {
+        "diff": 1.8829893800947402,
+        "same": 2.0206582877371044
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 1.9518238339159224,
+      "eligible": true,
+      "is_anchor": false,
+      "train_mean": 1.9789043525854746
+    },
+    {
+      "block": 12,
+      "dev_by_direction": {
+        "no_shift": 1.335233171780904,
+        "shift": 1.1765741109848022
+      },
+      "dev_by_question": {
+        "diff": 1.0977232853571575,
+        "same": 1.414083997408549
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 1.2559036413828533,
+      "eligible": true,
+      "is_anchor": false,
+      "train_mean": 1.3223452786604564
+    },
+    {
+      "block": 8,
+      "dev_by_direction": {
+        "no_shift": 0.9420775042639838,
+        "shift": 0.9460878305964999
+      },
+      "dev_by_question": {
+        "diff": 1.0710943076345656,
+        "same": 0.8170710272259183
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 0.9440826674302419,
+      "eligible": true,
+      "is_anchor": true,
+      "train_mean": 0.7649423937002818
+    }
+  ],
+  "effect_used_for_train_rank": "P",
+  "exploratory_strongest_non_subject_dev": {
+    "block": 1,
+    "dev_mean": 6.305343786875407,
+    "site": "pos_prior_subject"
+  },
+  "frozen_at": "2026-12-18T00:44:13.088927",
+  "model": "mistral7b",
+  "outcome": "behavior",
+  "prompt": "zeroshot",
+  "selected": {
+    "block": 10,
+    "localization": "selected",
+    "site": "pos_subject"
+  },
+  "train_rank": [
+    {
+      "block": 10,
+      "train_mean": 2.43636483947436
+    },
+    {
+      "block": 11,
+      "train_mean": 1.9789043525854746
+    },
+    {
+      "block": 12,
+      "train_mean": 1.3223452786604564
+    },
+    {
+      "block": 9,
+      "train_mean": 0.9297447244326273
+    },
+    {
+      "block": 8,
+      "train_mean": 0.7649423937002818
+    },
+    {
+      "block": 13,
+      "train_mean": 0.5268888096014659
+    },
+    {
+      "block": 7,
+      "train_mean": 0.3400735278924306
+    },
+    {
+      "block": 14,
+      "train_mean": 0.28196133971214293
+    },
+    {
+      "block": 5,
+      "train_mean": 0.17981279492378235
+    },
+    {
+      "block": 6,
+      "train_mean": 0.1496030608812968
+    }
+  ]
+}
