@@ -1,0 +1,28 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-18-2026 04:41:46
+Job ID:    7824497
+User ID:   pdhawale3
+Account:   coc
+Job name:  interv_behavior_granite2b_fewshot4_bsite_resume
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA A100-PCIE-40GB, 40960 MiB
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.75s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.90s/it]
+  story 108/144 6.4 min (~2 left)
+  story 120/144 32.5 min (~6 left)
+  story 132/144 59.4 min (~5 left)
+  story 144/144 85.7 min (~0 left)
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_behavior_granite2b_fewshot4_bsite 707616 rows
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 06:08:33
+Job ID:        7824497
+User ID:       pdhawale3
+Account:       coc
+Job name:      interv_behavior_granite2b_fewshot4_bsite_resume
+Resources:     cpu=4,gres/gpu:a100=1,mem=96G,node=1
+Rsrc Used:     cput=05:47:08,vmem=0,walltime=01:26:47,mem=6760244K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-007-35-0
+---------------------------------------

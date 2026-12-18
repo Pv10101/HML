@@ -1,0 +1,23 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-18-2026 00:00:27
+Job ID:    7823229
+User ID:   pdhawale3
+Account:   coc
+Job name:  cpu_report_loop
+Partition: coc-cpu
+QOS:       coc-ice
+---------------------------------------
+00:00 wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/MORNING_REPORT.md
+[2026-12-18T00:00:59.536] error: *** JOB 7823229 ON atl1-1-02-003-20-1 CANCELLED AT 2026-12-18T00:00:59 DUE to SIGNAL Terminated ***
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 00:01:02
+Job ID:        7823229
+User ID:       pdhawale3
+Account:       coc
+Job name:      cpu_report_loop
+Resources:     cpu=2,mem=16G,node=1
+Rsrc Used:     cput=00:01:06,vmem=0,walltime=00:00:33,mem=464424K,energy_used=0
+Partition:     coc-cpu
+QOS:           coc-ice
+Nodes:         atl1-1-02-003-20-1
+---------------------------------------

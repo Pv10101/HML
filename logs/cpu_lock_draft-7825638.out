@@ -1,0 +1,22 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-18-2026 03:37:26
+Job ID:    7825638
+User ID:   pdhawale3
+Account:   coc
+Job name:  cpu_lock_draft
+Partition: coc-cpu
+QOS:       coc-ice
+---------------------------------------
+confirmation.lock.draft.json missing: ['mistral7b_fewshot4: behavior site selection', 'granite8b_zeroshot: behavior site selection', 'granite8b_fewshot4: behavior site selection', 'confirmation runner (sx_confirm.py) smoke-tested on a train pseudo-holdout: NOT YET IMPLEMENTED']
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 03:37:37
+Job ID:        7825638
+User ID:       pdhawale3
+Account:       coc
+Job name:      cpu_lock_draft
+Resources:     cpu=4,mem=16G,node=1
+Rsrc Used:     cput=00:00:44,vmem=0,walltime=00:00:11,mem=537152K,energy_used=0
+Partition:     coc-cpu
+QOS:           coc-ice
+Nodes:         atl1-1-02-003-20-1
+---------------------------------------

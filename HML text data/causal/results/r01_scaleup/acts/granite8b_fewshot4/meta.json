@@ -1,0 +1,40 @@
+{
+  "blocks": 40,
+  "convention": "axis2: 0=E, k=after block k",
+  "d": 4096,
+  "data_sha256": "a6479a02d034d19d4a61835637202bffa9c5ba12639c69b0d3de7981e21ba976",
+  "env": {
+    "argv": [
+      "sx_extract.py",
+      "--model",
+      "granite8b",
+      "--prompt",
+      "fewshot4"
+    ],
+    "cuda": "12.4",
+    "git_diff_sha256": "3b309b4ae90adc91fc85062dd6c50c5d3746673661712ac0078897fba0a3bed8",
+    "git_rev": "f4d5e0a6a0b7c569acc8d013020f48e85a38c8eb",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "host": "atl1-1-03-007-35-0.pace.gatech.edu",
+    "python": "3.11.9",
+    "slurm_job": "7821826",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.51.3"
+  },
+  "model": {
+    "id": "ibm-granite/granite-3.3-8b-instruct",
+    "rev": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+    "role": "replication"
+  },
+  "prompt": "fewshot4",
+  "sites": [
+    "pos_prior_subject",
+    "pos_other",
+    "pos_target_name_poss",
+    "pos_prior_end",
+    "pos_pre_target",
+    "pos_subject",
+    "pos_subject_next",
+    "pos_target_end"
+  ]
+}

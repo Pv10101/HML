@@ -1,0 +1,26 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 23:41:12
+Job ID:    7822110
+User ID:   pdhawale3
+Account:   coc
+Job name:  recency_granite2b_fewshot4
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA L40S, 46068 MiB
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.98s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.00s/it]
+frozen_readout {'all|dev': (144, 144, 6.68), 'all|train': (232, 240, 5.79), 'shift_target_is_last=0|dev': (72, 72, 7.02), 'shift_target_is_last=0|train': (118, 120, 6.16), 'shift_target_is_last=1|dev': (72, 72, 6.34), 'shift_target_is_last=1|train': (114, 120, 5.42)}
+behavior_diff {'all|dev': (69, 144, -0.04), 'all|train': (109, 240, -0.12), 'shift_target_is_last=0|dev': (37, 72, -0.01), 'shift_target_is_last=0|train': (56, 120, -0.12), 'shift_target_is_last=1|dev': (32, 72, -0.07), 'shift_target_is_last=1|train': (53, 120, -0.12)}
+behavior_same {'all|dev': (68, 144, 0.12), 'all|train': (135, 240, 0.53), 'shift_target_is_last=0|dev': (46, 72, 0.64), 'shift_target_is_last=0|train': (77, 120, 1.0), 'shift_target_is_last=1|dev': (22, 72, -0.39), 'shift_target_is_last=1|train': (58, 120, 0.07)}
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 23:44:47
+Job ID:        7822110
+User ID:       pdhawale3
+Account:       coc
+Job name:      recency_granite2b_fewshot4
+Resources:     cpu=4,gres/gpu:l40s=1,mem=96G,node=1
+Rsrc Used:     cput=00:14:20,vmem=0,walltime=00:03:35,mem=5024988K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-004-23-0
+---------------------------------------

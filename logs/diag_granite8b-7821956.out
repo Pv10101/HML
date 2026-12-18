@@ -1,0 +1,82 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 22:32:10
+Job ID:    7821956
+User ID:   pdhawale3
+Account:   coc
+Job name:  diag_granite8b
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA A100-PCIE-40GB, 40960 MiB
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 72.30it/s]
+  0/384
+  48/384
+  96/384
+  144/384
+  192/384
+  240/384
+  288/384
+  336/384
+{
+ "model": {
+  "id": "ibm-granite/granite-3.3-8b-instruct",
+  "rev": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+  "role": "replication"
+ },
+ "answer_ids": {
+  "Yes": 10922,
+  "No": 2023,
+  "A": 51,
+  "B": 52
+ },
+ "plain_route": "graded",
+ "ab_route": "graded",
+ "ab_label_bias": {
+  "ab_map1": {
+   "rate_A": 0.7638888888888888,
+   "mean_s_shift": -1.2062692907121446,
+   "mean_s_noshift": -4.398152020242479
+  },
+  "ab_map2": {
+   "rate_A": 0.006944444444444444,
+   "mean_s_shift": -2.0363897217644586,
+   "mean_s_noshift": -2.777125597000122
+  }
+ },
+ "recall": {
+  "recall_curr|order0.0": {
+   "acc": 1.0,
+   "mean_margin": 14.92694808027721
+  },
+  "recall_curr|order1.0": {
+   "acc": 1.0,
+   "mean_margin": 10.683555852875955
+  },
+  "recall_prev|order0.0": {
+   "acc": 0.5625,
+   "mean_margin": 2.6651626172714415
+  },
+  "recall_prev|order1.0": {
+   "acc": 0.5,
+   "mean_margin": -0.20665904603148372
+  }
+ },
+ "recall_by_condition": {
+  "recall_curr|no_shift": 1.0,
+  "recall_curr|shift": 1.0,
+  "recall_prev|no_shift": 1.0,
+  "recall_prev|shift": 0.0625
+ }
+}
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 22:35:15
+Job ID:        7821956
+User ID:       pdhawale3
+Account:       coc
+Job name:      diag_granite8b
+Resources:     cpu=4,gres/gpu:a100=1,mem=96G,node=1
+Rsrc Used:     cput=00:12:20,vmem=0,walltime=00:03:05,mem=1245052K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-007-35-0
+---------------------------------------

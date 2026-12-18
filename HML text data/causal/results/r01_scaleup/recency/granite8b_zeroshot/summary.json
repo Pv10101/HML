@@ -1,0 +1,192 @@
+{
+  "alignment_ok": 0,
+  "behavior_diff": {
+    "all|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 1.849784255027771,
+      "n_constructions": 6,
+      "pair_acc": 0.8819444444444444,
+      "pair_correct": 127,
+      "pairs": 144,
+      "ties": 0
+    },
+    "all|train": {
+      "constructions_positive": 10,
+      "mean_gap": 1.601390274365743,
+      "n_constructions": 10,
+      "pair_acc": 0.8958333333333334,
+      "pair_correct": 215,
+      "pairs": 240,
+      "ties": 0
+    },
+    "shift_target_is_last=0|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 2.3455898231930203,
+      "n_constructions": 6,
+      "pair_acc": 0.9444444444444444,
+      "pair_correct": 68,
+      "pairs": 72,
+      "ties": 0
+    },
+    "shift_target_is_last=0|train": {
+      "constructions_positive": 10,
+      "mean_gap": 1.9441519101460776,
+      "n_constructions": 10,
+      "pair_acc": 0.925,
+      "pair_correct": 111,
+      "pairs": 120,
+      "ties": 0
+    },
+    "shift_target_is_last=1|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 1.3539786868625217,
+      "n_constructions": 6,
+      "pair_acc": 0.8194444444444444,
+      "pair_correct": 59,
+      "pairs": 72,
+      "ties": 0
+    },
+    "shift_target_is_last=1|train": {
+      "constructions_positive": 9,
+      "mean_gap": 1.2586286385854086,
+      "n_constructions": 10,
+      "pair_acc": 0.8666666666666667,
+      "pair_correct": 104,
+      "pairs": 120,
+      "ties": 0
+    }
+  },
+  "behavior_same": {
+    "all|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 1.8901603751712375,
+      "n_constructions": 6,
+      "pair_acc": 0.8263888888888888,
+      "pair_correct": 119,
+      "pairs": 144,
+      "ties": 0
+    },
+    "all|train": {
+      "constructions_positive": 9,
+      "mean_gap": 1.7843951026598612,
+      "n_constructions": 10,
+      "pair_acc": 0.8458333333333333,
+      "pair_correct": 203,
+      "pairs": 240,
+      "ties": 0
+    },
+    "shift_target_is_last=0|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 2.1802128156026206,
+      "n_constructions": 6,
+      "pair_acc": 0.8611111111111112,
+      "pair_correct": 62,
+      "pairs": 72,
+      "ties": 0
+    },
+    "shift_target_is_last=0|train": {
+      "constructions_positive": 10,
+      "mean_gap": 2.281383991241455,
+      "n_constructions": 10,
+      "pair_acc": 0.9166666666666666,
+      "pair_correct": 110,
+      "pairs": 120,
+      "ties": 0
+    },
+    "shift_target_is_last=1|dev": {
+      "constructions_positive": 5,
+      "mean_gap": 1.6001079347398546,
+      "n_constructions": 6,
+      "pair_acc": 0.7916666666666666,
+      "pair_correct": 57,
+      "pairs": 72,
+      "ties": 0
+    },
+    "shift_target_is_last=1|train": {
+      "constructions_positive": 7,
+      "mean_gap": 1.2874062140782674,
+      "n_constructions": 10,
+      "pair_acc": 0.775,
+      "pair_correct": 93,
+      "pairs": 120,
+      "ties": 0
+    }
+  },
+  "env": {
+    "argv": [
+      "sx_recency.py",
+      "--model",
+      "granite8b",
+      "--prompt",
+      "zeroshot"
+    ],
+    "cuda": "12.4",
+    "git_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "git_rev": "a738c3a0b81be43ef7b86e773a4ae8a288113fb8",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "host": "atl1-1-03-013-8-0.pace.gatech.edu",
+    "python": "3.11.9",
+    "slurm_job": "7822111",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.51.3"
+  },
+  "frozen_readout": {
+    "all|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 5.772724547197488,
+      "n_constructions": 6,
+      "pair_acc": 0.9930555555555556,
+      "pair_correct": 143,
+      "pairs": 144,
+      "ties": 0
+    },
+    "all|train": {
+      "constructions_positive": 10,
+      "mean_gap": 6.630977328095144,
+      "n_constructions": 10,
+      "pair_acc": 1.0,
+      "pair_correct": 240,
+      "pairs": 240,
+      "ties": 0
+    },
+    "shift_target_is_last=0|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 5.6165512815279515,
+      "n_constructions": 6,
+      "pair_acc": 0.9861111111111112,
+      "pair_correct": 71,
+      "pairs": 72,
+      "ties": 0
+    },
+    "shift_target_is_last=0|train": {
+      "constructions_positive": 10,
+      "mean_gap": 6.3345575735824715,
+      "n_constructions": 10,
+      "pair_acc": 1.0,
+      "pair_correct": 120,
+      "pairs": 120,
+      "ties": 0
+    },
+    "shift_target_is_last=1|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 5.928897812867024,
+      "n_constructions": 6,
+      "pair_acc": 1.0,
+      "pair_correct": 72,
+      "pairs": 72,
+      "ties": 0
+    },
+    "shift_target_is_last=1|train": {
+      "constructions_positive": 10,
+      "mean_gap": 6.927397082607817,
+      "n_constructions": 10,
+      "pair_acc": 1.0,
+      "pair_correct": 120,
+      "pairs": 120,
+      "ties": 0
+    }
+  },
+  "model": "granite8b",
+  "n_pairs": 384,
+  "prompt": "zeroshot"
+}

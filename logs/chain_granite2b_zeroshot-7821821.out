@@ -1,0 +1,202 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 22:30:05
+Job ID:    7821821
+User ID:   pdhawale3
+Account:   coc
+Job name:  chain_granite2b_zeroshot
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA A100-PCIE-40GB, 40960 MiB
+[run ] probes: sx_probes.py --model granite2b --prompt zeroshot
+                site  block  dev_pair_acc  dev_story_auroc
+           pos_other      1      1.000000         0.895640
+      pos_pre_target     20      0.930556         0.680748
+       pos_prior_end     14      0.972222         0.776620
+   pos_prior_subject      0      0.583333         0.500000
+         pos_subject      4      1.000000         0.733603
+    pos_subject_next     13      1.000000         0.910108
+      pos_target_end     18      1.000000         0.987076
+pos_target_name_poss     13      1.000000         0.995756
+endpoint primary B30: pairs 72/72 AUROC 0.986 cons+ 6/6 C=0.01 usable=True
+status: usable wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/probes/granite2b_zeroshot
+[run ] patch_readout: sx_patch.py --model granite2b --prompt zeroshot --outcome readout
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 40.23it/s]
+  pair 8/192 0.2 min (~6 left)
+  pair 16/192 0.5 min (~5 left)
+  pair 24/192 0.7 min (~5 left)
+  pair 32/192 1.0 min (~5 left)
+  pair 40/192 1.2 min (~5 left)
+  pair 48/192 1.4 min (~4 left)
+  pair 56/192 1.7 min (~4 left)
+  pair 64/192 1.9 min (~4 left)
+  pair 72/192 2.2 min (~4 left)
+  pair 80/192 2.4 min (~3 left)
+  pair 88/192 2.7 min (~3 left)
+  pair 96/192 2.9 min (~3 left)
+  pair 104/192 3.2 min (~3 left)
+  pair 112/192 3.4 min (~2 left)
+  pair 120/192 3.6 min (~2 left)
+  pair 128/192 3.9 min (~2 left)
+  pair 136/192 4.1 min (~2 left)
+  pair 144/192 4.4 min (~1 left)
+  pair 152/192 4.6 min (~1 left)
+  pair 160/192 4.9 min (~1 left)
+  pair 168/192 5.1 min (~1 left)
+  pair 176/192 5.4 min (~0 left)
+  pair 184/192 5.7 min (~0 left)
+  pair 192/192 5.9 min (~0 left)
+site            pos_other  pos_pre_target  pos_prior_end  pos_prior_subject  pos_subject  pos_subject_next  pos_target_name_poss
+split question                                                                                                                  
+dev   diff          0.013           0.000          0.012              1.683        0.406             0.183                 0.036
+train diff          0.013           0.001          0.009              1.734        0.403             0.149                 0.042
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/patch_readout_granite2b_zeroshot
+[run ] select_readout: sx_select.py --model granite2b --prompt zeroshot --outcome readout
+{
+ "selected": {
+  "block": 13,
+  "site": "pos_subject",
+  "localization": "selected"
+ },
+ "candidates": [
+  [
+   15,
+   2.058,
+   true
+  ],
+  [
+   13,
+   2.633,
+   true
+  ],
+  [
+   16,
+   1.507,
+   true
+  ],
+  [
+   10,
+   0.609,
+   true
+  ]
+ ],
+ "alt": {
+  "site": "pos_prior_subject",
+  "block": 2,
+  "dev_mean": 5.962530429976593
+ }
+}
+[run ] interv_readout_bsite: sx_interv.py --model granite2b --prompt zeroshot --outcome readout --block 13 --label bsite
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 40.43it/s]
+Traceback (most recent call last):
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 285, in <module>
+    main()
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 215, in main
+    Pn, _, idn = S.positions(tok, pd.DataFrame([rn]).reset_index(drop=True), a.prompt, q)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/shiftlib.py", line 313, in positions
+    i, j = g.index
+    ^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+[run ] interv_readout_anchor: sx_interv.py --model granite2b --prompt zeroshot --outcome readout --block 10 --label anchor
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 39.99it/s]
+Traceback (most recent call last):
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 285, in <module>
+    main()
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 215, in main
+    Pn, _, idn = S.positions(tok, pd.DataFrame([rn]).reset_index(drop=True), a.prompt, q)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/shiftlib.py", line 313, in positions
+    i, j = g.index
+    ^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+[A] screen route: graded
+[run ] patch_behavior: sx_patch.py --model granite2b --prompt zeroshot --outcome behavior
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 39.78it/s]
+  pair 8/192 1.6 min (~37 left)
+  pair 16/192 3.2 min (~35 left)
+  pair 24/192 4.9 min (~34 left)
+  pair 32/192 6.5 min (~33 left)
+  pair 40/192 8.2 min (~31 left)
+  pair 48/192 9.8 min (~29 left)
+  pair 56/192 11.5 min (~28 left)
+  pair 64/192 13.2 min (~26 left)
+  pair 72/192 14.9 min (~25 left)
+  pair 80/192 16.6 min (~23 left)
+  pair 88/192 18.2 min (~22 left)
+  pair 96/192 19.8 min (~20 left)
+  pair 104/192 21.5 min (~18 left)
+  pair 112/192 23.2 min (~17 left)
+  pair 120/192 24.8 min (~15 left)
+  pair 128/192 26.4 min (~13 left)
+  pair 136/192 28.1 min (~12 left)
+  pair 144/192 29.8 min (~10 left)
+  pair 152/192 31.5 min (~8 left)
+  pair 160/192 33.2 min (~7 left)
+  pair 168/192 34.8 min (~5 left)
+  pair 176/192 36.5 min (~3 left)
+  pair 184/192 38.2 min (~2 left)
+  pair 192/192 40.0 min (~0 left)
+site            pos_final  pos_other  pos_pre_target  pos_prior_end  pos_prior_subject  pos_question_start  pos_subject  pos_subject_next  pos_target_end  pos_target_name_poss
+split question                                                                                                                                                                 
+dev   diff          0.128     -0.019           0.001          0.003              0.073               0.002        0.026            -0.001          -0.002                 0.006
+      same          0.849      0.002          -0.000         -0.004              0.504              -0.000        0.059             0.023           0.019                 0.022
+train diff          0.129     -0.002           0.002          0.003              0.077               0.002        0.025            -0.000           0.003                 0.005
+      same          0.572     -0.011          -0.000          0.000              0.407              -0.000        0.025             0.018           0.005                 0.010
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/patch_behavior_granite2b_zeroshot
+[run ] select_behavior: sx_select.py --model granite2b --prompt zeroshot --outcome behavior
+{
+ "selected": {
+  "block": 13,
+  "site": "pos_subject",
+  "localization": "selected"
+ },
+ "candidates": [
+  [
+   13,
+   0.459,
+   true
+  ],
+  [
+   10,
+   0.221,
+   true
+  ],
+  [
+   14,
+   0.214,
+   true
+  ]
+ ],
+ "alt": {
+  "site": "pos_prior_subject",
+  "block": 2,
+  "dev_mean": 1.504026969273885
+ }
+}
+[run ] interv_behavior_asite: sx_interv.py --model granite2b --prompt zeroshot --outcome behavior --block 13 --label asite
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 36.18it/s]
+Traceback (most recent call last):
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 285, in <module>
+    if __name__ == "__main__":
+        ^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 231, in main
+    meta_rows.append((op, j, float((hv - h).norm()), float(h @ u_t - m_u), float(hv @ u_t - m_u)))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 198, in run
+    hk.remove()
+ ^^^^^^^^^^^^^^^
+RuntimeError: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.
+chain finished
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 23:19:30
+Job ID:        7821821
+User ID:       pdhawale3
+Account:       coc
+Job name:      chain_granite2b_zeroshot
+Resources:     cpu=4,gres/gpu:a100=1,mem=128G,node=1
+Rsrc Used:     cput=03:17:48,vmem=0,walltime=00:49:27,mem=2239556K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-007-33-0
+---------------------------------------

@@ -1,0 +1,36 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 23:51:44
+Job ID:    7823140
+User ID:   pdhawale3
+Account:   coc
+Job name:  interv_behavior_granite2b_zeroshot_asite
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA L40S, 46068 MiB
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 50.49it/s]
+  story 12/144 5.0 min (~55 left)
+  story 24/144 10.1 min (~50 left)
+  story 36/144 15.3 min (~46 left)
+  story 48/144 20.5 min (~41 left)
+  story 60/144 25.4 min (~36 left)
+  story 72/144 30.3 min (~30 left)
+  story 84/144 35.4 min (~25 left)
+  story 96/144 40.5 min (~20 left)
+  story 108/144 45.7 min (~15 left)
+  story 120/144 50.8 min (~10 left)
+  story 132/144 56.2 min (~5 left)
+  story 144/144 61.5 min (~0 left)
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_behavior_granite2b_zeroshot_asite 639072 rows
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 00:54:04
+Job ID:        7823140
+User ID:       pdhawale3
+Account:       coc
+Job name:      interv_behavior_granite2b_zeroshot_asite
+Resources:     cpu=4,gres/gpu:l40s=1,mem=96G,node=1
+Rsrc Used:     cput=04:09:16,vmem=0,walltime=01:02:19,mem=3433M,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-004-21-0
+---------------------------------------

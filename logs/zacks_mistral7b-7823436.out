@@ -1,0 +1,39 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-18-2026 00:15:56
+Job ID:    7823436
+User ID:   pdhawale3
+Account:   coc
+Job name:  zacks_mistral7b
+Partition: ice-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA H200, 143771 MiB
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 49.91it/s]
+  50/753 0.8 min
+  100/753 1.6 min
+  150/753 2.4 min
+  200/753 3.2 min
+  250/753 4.1 min
+  300/753 4.9 min
+  350/753 5.7 min
+  400/753 6.7 min
+  450/753 7.5 min
+  500/753 8.3 min
+  550/753 9.1 min
+  600/753 10.0 min
+  650/753 10.9 min
+  700/753 11.8 min
+  750/753 12.7 min
+done 119829
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 00:29:45
+Job ID:        7823436
+User ID:       pdhawale3
+Account:       coc
+Job name:      zacks_mistral7b
+Resources:     cpu=4,gres/gpu:h200=1,mem=96G,node=1
+Rsrc Used:     cput=00:55:16,vmem=0,walltime=00:13:49,mem=9347976K,energy_used=0
+Partition:     ice-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-017-30-0
+---------------------------------------

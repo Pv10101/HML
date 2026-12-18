@@ -1,0 +1,44 @@
+{
+  "granite2b_fewshot4": {
+    "logistic_coef": [
+      -0.10446283491782675,
+      -0.1663454609222649
+    ],
+    "logistic_intercept": -0.29331036169952107
+  },
+  "granite2b_zeroshot": {
+    "logistic_coef": [
+      0.8601553384599949,
+      -0.4607895752082357
+    ],
+    "logistic_intercept": -3.5346921141382506
+  },
+  "granite8b_fewshot4": {
+    "logistic_coef": [
+      0.4256378952488375,
+      -0.1452484356399267
+    ],
+    "logistic_intercept": 0.27783425592916805
+  },
+  "granite8b_zeroshot": {
+    "logistic_coef": [
+      0.7281106082739409,
+      -0.4335254993844845
+    ],
+    "logistic_intercept": -1.2603895868604973
+  },
+  "mistral7b_fewshot4": {
+    "logistic_coef": [
+      0.18507941372253486,
+      -0.1605599469547544
+    ],
+    "logistic_intercept": 3.727220562367254
+  },
+  "mistral7b_zeroshot": {
+    "logistic_coef": [
+      0.5182240954866667,
+      -0.25169803637355526
+    ],
+    "logistic_intercept": -2.7435549637347787
+  }
+}

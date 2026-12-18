@@ -1,0 +1,38 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-18-2026 00:05:02
+Job ID:    7823228
+User ID:   pdhawale3
+Account:   coc
+Job name:  subspace_granite2b_zeroshot
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA A100 80GB PCIe, 81920 MiB
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.96s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:03<00:00,  1.98s/it]
+  12/144 0.7 min
+  24/144 1.4 min
+  36/144 2.1 min
+  48/144 2.8 min
+  60/144 3.4 min
+  72/144 4.1 min
+  84/144 4.8 min
+  96/144 5.5 min
+  108/144 6.2 min
+  120/144 6.8 min
+  132/144 7.6 min
+  144/144 8.3 min
+readout clean 5.8 {'pca2': (1.32, 0.23), 'pca4': (1.36, 0.23), 'pca8': (1.42, 0.24), 'meandiff': (1.3, 0.22), 'probe': (0.61, 0.1)}
+diff clean 0.26 {'pca2': (0.1, 0.42), 'pca4': (0.11, 0.39), 'pca8': (0.13, 0.55), 'meandiff': (0.08, 0.35), 'probe': (-0.04, -0.13)}
+same clean 1.75 {'pca2': (0.39, 0.2), 'pca4': (0.4, 0.23), 'pca8': (0.54, 0.29), 'meandiff': (0.36, 0.21), 'probe': (0.11, 0.04)}
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 00:14:00
+Job ID:        7823228
+User ID:       pdhawale3
+Account:       coc
+Job name:      subspace_granite2b_zeroshot
+Resources:     cpu=4,gres/gpu:a100=1,mem=96G,node=1
+Rsrc Used:     cput=00:35:52,vmem=0,walltime=00:08:58,mem=6344456K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-01-005-15-0
+---------------------------------------

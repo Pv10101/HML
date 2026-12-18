@@ -1,0 +1,254 @@
+{
+  "blocks": 32,
+  "chosen": {
+    "block": 24,
+    "exploratory": false,
+    "name": "primary"
+  },
+  "construction_halves": [
+    {
+      "cos_logistic_vs_direction": 0.7183027379908858,
+      "dev": {
+        "constructions_positive": 6,
+        "mean_gap": 9.200093592783986,
+        "n_constructions": 6,
+        "pair_acc": 1.0,
+        "pair_correct": 72,
+        "pairs": 72,
+        "ties": 0
+      },
+      "direction_half": [
+        "C4_ditransitive",
+        "C12_painted",
+        "C10_followed",
+        "C1_with_loc",
+        "C15_boxes"
+      ],
+      "logistic_half": [
+        "C7_passive_letter",
+        "C9_chess",
+        "C14_danced",
+        "C2_talk_about",
+        "C3_fronted_prior"
+      ]
+    },
+    {
+      "cos_logistic_vs_direction": 0.640186190000375,
+      "dev": {
+        "constructions_positive": 6,
+        "mean_gap": 9.131574979936946,
+        "n_constructions": 6,
+        "pair_acc": 1.0,
+        "pair_correct": 72,
+        "pairs": 72,
+        "ties": 0
+      },
+      "direction_half": [
+        "C7_passive_letter",
+        "C9_chess",
+        "C14_danced",
+        "C2_talk_about",
+        "C3_fronted_prior"
+      ],
+      "logistic_half": [
+        "C4_ditransitive",
+        "C12_painted",
+        "C10_followed",
+        "C1_with_loc",
+        "C15_boxes"
+      ]
+    }
+  ],
+  "evaluated": [
+    {
+      "C": 0.1,
+      "block": 24,
+      "constructions_positive": 6,
+      "cv_logloss": {
+        "0.01": 0.1691564648174349,
+        "0.1": 0.15271304342494701,
+        "1.0": 0.16825266155255633,
+        "10.0": 0.19885187609677665
+      },
+      "margins": {
+        "median": 10.219951850625149,
+        "q05": 6.387668997134067,
+        "q95": 15.782951134217493
+      },
+      "mean_gap": 10.742286739507804,
+      "n_constructions": 6,
+      "name": "primary",
+      "pair_acc": 1.0,
+      "pair_correct": 72,
+      "pairs": 72,
+      "per_construction": {
+        "C11_borrowed": {
+          "mean": 12.23423973545824,
+          "pair_acc": 1.0
+        },
+        "C13_cooked": {
+          "mean": 11.940638457309568,
+          "pair_acc": 1.0
+        },
+        "C16_umbrella": {
+          "mean": 10.121710613011311,
+          "pair_acc": 1.0
+        },
+        "C5_passive": {
+          "mean": 7.865204711786208,
+          "pair_acc": 1.0
+        },
+        "C6_together": {
+          "mean": 9.434068131064913,
+          "pair_acc": 1.0
+        },
+        "C8_nextto": {
+          "mean": 12.857858788416586,
+          "pair_acc": 1.0
+        }
+      },
+      "site": "pos_target_end",
+      "story_auroc": 0.9992283950617284,
+      "story_bal_acc": 0.9791666666666667,
+      "story_recall_no_shift": 0.9583333333333334,
+      "story_recall_shift": 1.0,
+      "ties": 0,
+      "train_pair_acc": 1.0,
+      "usable": true
+    }
+  ],
+  "meandiff_cross_check_dev": {
+    "constructions_positive": 6,
+    "mean_gap": 1.7688355830016524,
+    "n_constructions": 6,
+    "pair_acc": 1.0,
+    "pair_correct": 72,
+    "pairs": 72,
+    "ties": 0
+  },
+  "model": "mistral7b",
+  "oof_readouts": {
+    "C10_followed": {
+      "C": 0.1,
+      "heldout": {
+        "constructions_positive": 1,
+        "mean_gap": 11.709102969979467,
+        "n_constructions": 1,
+        "pair_acc": 1.0,
+        "pair_correct": 12,
+        "pairs": 12,
+        "ties": 0
+      }
+    },
+    "C12_painted": {
+      "C": 0.01,
+      "heldout": {
+        "constructions_positive": 1,
+        "mean_gap": 5.442888273565615,
+        "n_constructions": 1,
+        "pair_acc": 1.0,
+        "pair_correct": 12,
+        "pairs": 12,
+        "ties": 0
+      }
+    },
+    "C14_danced": {
+      "C": 0.1,
+      "heldout": {
+        "constructions_positive": 1,
+        "mean_gap": 10.640845686971007,
+        "n_constructions": 1,
+        "pair_acc": 1.0,
+        "pair_correct": 12,
+        "pairs": 12,
+        "ties": 0
+      }
+    },
+    "C15_boxes": {
+      "C": 0.1,
+      "heldout": {
+        "constructions_positive": 1,
+        "mean_gap": 8.545694461705294,
+        "n_constructions": 1,
+        "pair_acc": 1.0,
+        "pair_correct": 12,
+        "pairs": 12,
+        "ties": 0
+      }
+    },
+    "C1_with_loc": {
+      "C": 0.1,
+      "heldout": {
+        "constructions_positive": 1,
+        "mean_gap": 8.433452616583102,
+        "n_constructions": 1,
+        "pair_acc": 1.0,
+        "pair_correct": 12,
+        "pairs": 12,
+        "ties": 0
+      }
+    },
+    "C2_talk_about": {
+      "C": 0.1,
+      "heldout": {
+        "constructions_positive": 1,
+        "mean_gap": 11.577822874993108,
+        "n_constructions": 1,
+        "pair_acc": 1.0,
+        "pair_correct": 12,
+        "pairs": 12,
+        "ties": 0
+      }
+    },
+    "C3_fronted_prior": {
+      "C": 0.1,
+      "heldout": {
+        "constructions_positive": 1,
+        "mean_gap": 12.247436593910097,
+        "n_constructions": 1,
+        "pair_acc": 1.0,
+        "pair_correct": 12,
+        "pairs": 12,
+        "ties": 0
+      }
+    },
+    "C4_ditransitive": {
+      "C": 0.1,
+      "heldout": {
+        "constructions_positive": 1,
+        "mean_gap": 6.261847696215539,
+        "n_constructions": 1,
+        "pair_acc": 1.0,
+        "pair_correct": 12,
+        "pairs": 12,
+        "ties": 0
+      }
+    },
+    "C7_passive_letter": {
+      "C": 10.0,
+      "heldout": {
+        "constructions_positive": 1,
+        "mean_gap": 14.584554396701597,
+        "n_constructions": 1,
+        "pair_acc": 1.0,
+        "pair_correct": 12,
+        "pairs": 12,
+        "ties": 0
+      }
+    },
+    "C9_chess": {
+      "C": 0.1,
+      "heldout": {
+        "constructions_positive": 1,
+        "mean_gap": 16.213044126167357,
+        "n_constructions": 1,
+        "pair_acc": 1.0,
+        "pair_correct": 12,
+        "pairs": 12,
+        "ties": 0
+      }
+    }
+  },
+  "prompt": "zeroshot",
+  "status": "usable"
+}

@@ -1,0 +1,238 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 22:36:35
+Job ID:    7821822
+User ID:   pdhawale3
+Account:   coc
+Job name:  chain_granite2b_fewshot4
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA A100-PCIE-40GB, 40960 MiB
+[run ] probes: sx_probes.py --model granite2b --prompt fewshot4
+                site  block  dev_pair_acc  dev_story_auroc
+           pos_other      1      1.000000         0.896219
+      pos_pre_target     16      0.930556         0.585841
+       pos_prior_end     11      1.000000         0.758102
+   pos_prior_subject      0      0.583333         0.500000
+         pos_subject      5      1.000000         0.832176
+    pos_subject_next      7      1.000000         0.789159
+      pos_target_end     11      1.000000         0.834877
+pos_target_name_poss     10      1.000000         1.000000
+endpoint primary B30: pairs 72/72 AUROC 0.998 cons+ 6/6 C=0.01 usable=True
+status: usable wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/probes/granite2b_fewshot4
+[run ] patch_readout: sx_patch.py --model granite2b --prompt fewshot4 --outcome readout
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 38.92it/s]
+  pair 8/192 1.1 min (~26 left)
+  pair 16/192 2.3 min (~25 left)
+  pair 24/192 3.4 min (~24 left)
+  pair 32/192 4.6 min (~23 left)
+  pair 40/192 5.7 min (~22 left)
+  pair 48/192 6.9 min (~21 left)
+  pair 56/192 8.0 min (~20 left)
+  pair 64/192 9.2 min (~18 left)
+  pair 72/192 10.4 min (~17 left)
+  pair 80/192 11.6 min (~16 left)
+  pair 88/192 12.8 min (~15 left)
+  pair 96/192 13.9 min (~14 left)
+  pair 104/192 15.1 min (~13 left)
+  pair 112/192 16.2 min (~12 left)
+  pair 120/192 17.3 min (~10 left)
+  pair 128/192 18.5 min (~9 left)
+  pair 136/192 19.7 min (~8 left)
+  pair 144/192 20.8 min (~7 left)
+  pair 152/192 22.0 min (~6 left)
+  pair 160/192 23.2 min (~5 left)
+  pair 168/192 24.3 min (~3 left)
+  pair 176/192 25.5 min (~2 left)
+  pair 184/192 26.7 min (~1 left)
+  pair 192/192 27.8 min (~0 left)
+site            pos_other  pos_pre_target  pos_prior_end  pos_prior_subject  pos_subject  pos_subject_next  pos_target_name_poss
+split question                                                                                                                  
+dev   diff          0.020            -0.0         -0.006              2.165        0.603             0.084                 0.017
+train diff          0.073            -0.0         -0.005              2.170        0.466             0.048                 0.021
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/patch_readout_granite2b_fewshot4
+[run ] select_readout: sx_select.py --model granite2b --prompt fewshot4 --outcome readout
+{
+ "selected": {
+  "block": 15,
+  "site": "pos_subject",
+  "localization": "selected"
+ },
+ "candidates": [
+  [
+   15,
+   3.725,
+   true
+  ],
+  [
+   16,
+   3.261,
+   true
+  ],
+  [
+   13,
+   2.617,
+   true
+  ],
+  [
+   10,
+   0.619,
+   true
+  ]
+ ],
+ "alt": {
+  "site": "pos_prior_subject",
+  "block": 2,
+  "dev_mean": 7.744077233094725
+ }
+}
+[run ] interv_readout_bsite: sx_interv.py --model granite2b --prompt fewshot4 --outcome readout --block 15 --label bsite
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:04<00:04,  4.31s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.16s/it]
+Traceback (most recent call last):
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 285, in <module>
+    main()
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 231, in main
+    lg, rd = run(ids.expand(a.batch, -1), items, end, a.outcome == "behavior")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 191, in run
+    model.model(input_ids=ids[:, : end + 1], use_cache=False)
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/utils/generic.py", line 965, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/models/granite/modeling_granite.py", line 581, in forward
+    layer_outputs = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/models/granite/modeling_granite.py", line 294, in forward
+    hidden_states, self_attn_weights = self.self_attn(
+                                       ^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/models/granite/modeling_granite.py", line 192, in forward
+    attn_output, attn_weights = attention_interface(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/models/granite/modeling_granite.py", line 119, in eager_attention_forward
+    attn_weights = torch.matmul(query, key_states.transpose(2, 3)) * scaling
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 300.00 MiB. GPU 0 has a total capacity of 39.52 GiB of which 195.81 MiB is free. Including non-PyTorch memory, this process has 39.32 GiB memory in use. Of the allocated memory 38.46 GiB is allocated by PyTorch, and 377.07 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[run ] interv_readout_anchor: sx_interv.py --model granite2b --prompt fewshot4 --outcome readout --block 10 --label anchor
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 40.91it/s]
+Traceback (most recent call last):
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 285, in <module>
+    main()
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 231, in main
+    lg, rd = run(ids.expand(a.batch, -1), items, end, a.outcome == "behavior")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 191, in run
+    model.model(input_ids=ids[:, : end + 1], use_cache=False)
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/utils/generic.py", line 965, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/models/granite/modeling_granite.py", line 581, in forward
+    layer_outputs = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/models/granite/modeling_granite.py", line 294, in forward
+    hidden_states, self_attn_weights = self.self_attn(
+                                       ^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/models/granite/modeling_granite.py", line 192, in forward
+    attn_output, attn_weights = attention_interface(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/models/granite/modeling_granite.py", line 119, in eager_attention_forward
+    attn_weights = torch.matmul(query, key_states.transpose(2, 3)) * scaling
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 300.00 MiB. GPU 0 has a total capacity of 39.52 GiB of which 201.81 MiB is free. Including non-PyTorch memory, this process has 39.32 GiB memory in use. Of the allocated memory 38.45 GiB is allocated by PyTorch, and 380.33 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[A] screen route: weak
+[run ] interv_behavior_bsite: sx_interv.py --model granite2b --prompt fewshot4 --outcome behavior --block 15 --label bsite
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 40.78it/s]
+Traceback (most recent call last):
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 285, in <module>
+    main()
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 231, in main
+    lg, rd = run(ids.expand(a.batch, -1), items, end, a.outcome == "behavior")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_interv.py", line 186, in run
+    hs = model.model(input_ids=ids, use_cache=False).last_hidden_state[:, -1]
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/utils/generic.py", line 965, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/models/granite/modeling_granite.py", line 581, in forward
+    layer_outputs = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/models/granite/modeling_granite.py", line 294, in forward
+    hidden_states, self_attn_weights = self.self_attn(
+                                       ^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/models/granite/modeling_granite.py", line 192, in forward
+    attn_output, attn_weights = attention_interface(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/transformers/models/granite/modeling_granite.py", line 124, in eager_attention_forward
+    attn_weights = nn.functional.softmax(attn_weights, dim=-1, dtype=torch.float32).to(query.dtype)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/torch/nn/functional.py", line 2142, in softmax
+    ret = input.softmax(dim, dtype=dtype)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 744.00 MiB. GPU 0 has a total capacity of 39.52 GiB of which 627.81 MiB is free. Including non-PyTorch memory, this process has 38.90 GiB memory in use. Of the allocated memory 37.38 GiB is allocated by PyTorch, and 1.03 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+chain finished
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 23:09:15
+Job ID:        7821822
+User ID:       pdhawale3
+Account:       coc
+Job name:      chain_granite2b_fewshot4
+Resources:     cpu=4,gres/gpu:a100=1,mem=128G,node=1
+Rsrc Used:     cput=02:10:40,vmem=0,walltime=00:32:40,mem=6825944K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-007-33-0
+---------------------------------------

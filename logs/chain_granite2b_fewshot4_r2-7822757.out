@@ -1,0 +1,71 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 23:41:14
+Job ID:    7822757
+User ID:   pdhawale3
+Account:   coc
+Job name:  chain_granite2b_fewshot4_r2
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA L40S, 46068 MiB
+[skip] probes: readout_audit.json exists
+[skip] patch_readout: meta.json exists
+[skip] select_readout: selection_readout_granite2b_fewshot4.json exists
+[run ] interv_readout_bsite: sx_interv.py --model granite2b --prompt fewshot4 --outcome readout --block 15 --label bsite
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.98s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.00s/it]
+  story 12/144 2.5 min (~28 left)
+  story 24/144 5.0 min (~25 left)
+  story 36/144 7.4 min (~22 left)
+  story 48/144 9.9 min (~20 left)
+  story 60/144 12.3 min (~17 left)
+  story 72/144 14.7 min (~15 left)
+  story 84/144 17.1 min (~12 left)
+  story 96/144 19.6 min (~10 left)
+  story 108/144 22.0 min (~7 left)
+  story 120/144 24.4 min (~5 left)
+  story 132/144 26.9 min (~2 left)
+  story 144/144 29.4 min (~0 left)
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_readout_granite2b_fewshot4_bsite 101088 rows
+[run ] effects_readout_bsite: sx_effects.py /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_readout_granite2b_fewshot4_bsite
+[readout] clean G +6.505  A_learned +2.324 [2.016 2.623]  D_vs_rotated +2.329 [2.033 2.616]
+[run ] interv_readout_anchor: sx_interv.py --model granite2b --prompt fewshot4 --outcome readout --block 10 --label anchor
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 32.75it/s]
+  story 12/144 2.4 min (~27 left)
+  story 24/144 4.9 min (~24 left)
+  story 36/144 7.3 min (~22 left)
+  story 48/144 9.8 min (~20 left)
+  story 60/144 12.2 min (~17 left)
+  story 72/144 14.6 min (~15 left)
+  story 84/144 17.0 min (~12 left)
+  story 96/144 19.4 min (~10 left)
+  story 108/144 21.9 min (~7 left)
+  story 120/144 24.3 min (~5 left)
+  story 132/144 26.8 min (~2 left)
+  story 144/144 29.3 min (~0 left)
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_readout_granite2b_fewshot4_anchor 101088 rows
+[run ] effects_readout_anchor: sx_effects.py /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_readout_granite2b_fewshot4_anchor
+[readout] clean G +6.505  A_learned +0.497 [0.381 0.632]  D_vs_rotated +0.494 [0.382 0.628]
+[A] screen route: weak
+[run ] interv_behavior_bsite: sx_interv.py --model granite2b --prompt fewshot4 --outcome behavior --block 15 --label bsite
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 51.12it/s]
+  story 12/144 26.7 min (~294 left)
+  story 24/144 53.6 min (~268 left)
+  story 36/144 80.7 min (~242 left)
+  story 48/144 107.6 min (~215 left)
+  story 60/144 134.1 min (~188 left)
+  story 72/144 160.8 min (~161 left)
+  story 84/144 187.5 min (~134 left)
+  story 96/144 214.5 min (~107 left)
+[2026-12-18T04:41:42.274] error: *** JOB 7822757 ON atl1-1-03-004-23-0 CANCELLED AT 2026-12-18T04:41:42 DUE TO TIME LIMIT ***
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 04:41:44
+Job ID:        7822757
+User ID:       pdhawale3
+Account:       coc
+Job name:      chain_granite2b_fewshot4_r2
+Resources:     cpu=4,gres/gpu:l40s=1,mem=128G,node=1
+Rsrc Used:     cput=20:01:52,vmem=0,walltime=05:00:28,mem=2627644K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-004-23-0
+---------------------------------------

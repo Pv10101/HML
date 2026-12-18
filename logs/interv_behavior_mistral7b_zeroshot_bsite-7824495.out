@@ -1,0 +1,36 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-18-2026 01:47:36
+Job ID:    7824495
+User ID:   pdhawale3
+Account:   coc
+Job name:  interv_behavior_mistral7b_zeroshot_bsite
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA L40S, 46068 MiB
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 24.38it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 24.35it/s]
+  story 12/144 10.2 min (~112 left)
+  story 24/144 20.4 min (~102 left)
+  story 36/144 31.0 min (~93 left)
+  story 48/144 41.5 min (~83 left)
+  story 60/144 51.6 min (~72 left)
+  story 72/144 61.7 min (~62 left)
+  story 84/144 72.3 min (~52 left)
+  story 96/144 82.7 min (~41 left)
+  story 108/144 93.0 min (~31 left)
+  story 120/144 103.2 min (~21 left)
+  story 132/144 114.0 min (~10 left)
+  story 144/144 124.8 min (~0 left)
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_behavior_mistral7b_zeroshot_bsite 639072 rows
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 03:54:28
+Job ID:        7824495
+User ID:       pdhawale3
+Account:       coc
+Job name:      interv_behavior_mistral7b_zeroshot_bsite
+Resources:     cpu=4,gres/gpu:l40s=1,mem=96G,node=1
+Rsrc Used:     cput=08:27:28,vmem=0,walltime=02:06:52,mem=13976784K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-004-27-0
+---------------------------------------

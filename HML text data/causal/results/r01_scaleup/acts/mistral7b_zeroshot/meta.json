@@ -1,0 +1,40 @@
+{
+  "blocks": 32,
+  "convention": "axis2: 0=E, k=after block k",
+  "d": 4096,
+  "data_sha256": "a6479a02d034d19d4a61835637202bffa9c5ba12639c69b0d3de7981e21ba976",
+  "env": {
+    "argv": [
+      "sx_extract.py",
+      "--model",
+      "mistral7b",
+      "--prompt",
+      "zeroshot"
+    ],
+    "cuda": "12.4",
+    "git_diff_sha256": "aca349fa9819cac15b0cf3f0f3f5b159484f1c1939c66dc606e79ece8549be14",
+    "git_rev": "7f47df17f2a4a984a8e8ec100110d4a154810c1c",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "host": "atl1-1-03-007-33-0.pace.gatech.edu",
+    "python": "3.11.9",
+    "slurm_job": "7821823",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.51.3"
+  },
+  "model": {
+    "id": "mistralai/Mistral-7B-Instruct-v0.3",
+    "rev": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "role": "primary_behavior"
+  },
+  "prompt": "zeroshot",
+  "sites": [
+    "pos_prior_subject",
+    "pos_other",
+    "pos_target_name_poss",
+    "pos_prior_end",
+    "pos_pre_target",
+    "pos_subject",
+    "pos_subject_next",
+    "pos_target_end"
+  ]
+}

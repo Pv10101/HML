@@ -1,0 +1,124 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 23:44:51
+Job ID:    7823062
+User ID:   pdhawale3
+Account:   coc
+Job name:  numaudit_mistral7b
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA L40S, 46068 MiB
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 30.98it/s]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.20s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:02<00:01,  1.20s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:03<00:00,  1.15s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:03<00:00,  1.16s/it]
+{
+ "null_edit_max_abs": {
+  "M1|identical": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  },
+  "M1|self_patch": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  },
+  "M1|zero_steer": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  },
+  "M2|identical": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  },
+  "M2|self_patch": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  },
+  "M2|zero_steer": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  },
+  "M3|identical": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  },
+  "M3|self_patch": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  },
+  "M3|zero_steer": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  },
+  "M4|identical": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  },
+  "M4|self_patch": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  },
+  "M4|zero_steer": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  }
+ },
+ "fp32_effect_size_mean_abs": {
+  "ablate:learned": {
+   "d_s": 0.2897324562072754,
+   "d_readout": 3.908713720619434
+  },
+  "identical": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  },
+  "rotated/0": {
+   "d_s": 0.18485898971557618,
+   "d_readout": 0.21094011379672492
+  },
+  "rotated/1": {
+   "d_s": 0.19869551658630372,
+   "d_readout": 0.5119241231889253
+  },
+  "rotated/2": {
+   "d_s": 0.17139120101928712,
+   "d_readout": 0.3986423002650663
+  },
+  "self_patch": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  },
+  "steer:+1": {
+   "d_s": 0.27396254539489745,
+   "d_readout": 2.703154337645403
+  },
+  "zero_steer": {
+   "d_s": 0.0,
+   "d_readout": 0.0
+  }
+ },
+ "ratio_max_error_to_learned_effect": {
+  "M1": {
+   "s": 1.2097766176826368,
+   "readout": 0.054507453543680015
+  },
+  "M2": {
+   "s": 1.2097766176826368,
+   "readout": 0.054507453543680015
+  },
+  "M3": {
+   "s": 2.1274660022086427,
+   "readout": 0.06366343218440201
+  }
+ }
+}
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 23:46:41
+Job ID:        7823062
+User ID:       pdhawale3
+Account:       coc
+Job name:      numaudit_mistral7b
+Resources:     cpu=4,gres/gpu:l40s=1,mem=96G,node=1
+Rsrc Used:     cput=00:07:20,vmem=0,walltime=00:01:50,mem=41735400K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-004-23-0
+---------------------------------------

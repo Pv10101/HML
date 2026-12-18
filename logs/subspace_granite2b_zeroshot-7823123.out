@@ -1,0 +1,32 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 23:50:54
+Job ID:    7823123
+User ID:   pdhawale3
+Account:   coc
+Job name:  subspace_granite2b_zeroshot
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA L40S, 46068 MiB
+Traceback (most recent call last):
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_subspace.py", line 163, in <module>
+    main()
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_subspace.py", line 70, in main
+    U, mu = subspaces(X, idx[idx.split == "train"])
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_subspace.py", line 41, in subspaces
+    Dd = X[piv["shift"].to_numpy()] - X[piv["no_shift"].to_numpy()]
+         ~^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: arrays used as indices must be of integer (or boolean) type
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 23:50:58
+Job ID:        7823123
+User ID:       pdhawale3
+Account:       coc
+Job name:      subspace_granite2b_zeroshot
+Resources:     cpu=4,gres/gpu:l40s=1,mem=96G,node=1
+Rsrc Used:     cput=00:00:16,vmem=0,walltime=00:00:04,mem=324580K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-004-21-0
+---------------------------------------

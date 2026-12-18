@@ -1,0 +1,53 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 23:54:59
+Job ID:    7823079
+User ID:   pdhawale3
+Account:   coc
+Job name:  recint_granite2b_zeroshot
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA L40S, 46068 MiB
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 50.88it/s]
+  24/432 0.9 min
+  48/432 1.9 min
+  72/432 2.9 min
+  96/432 3.8 min
+  120/432 4.8 min
+  144/432 5.8 min
+  168/432 6.7 min
+  192/432 7.7 min
+  216/432 8.7 min
+  240/432 9.7 min
+  264/432 10.6 min
+  288/432 11.5 min
+  312/432 12.5 min
+  336/432 13.5 min
+  360/432 14.4 min
+  384/432 15.4 min
+  408/432 16.4 min
+  432/432 17.4 min
+orig_dev|all|readout clean 5.8 {'shift': (1.29, [0.99, 1.59]), 'recency': (-0.01, [-0.08, 0.06]), 'order': (0.06, [-0.02, 0.15])}
+orig_dev|all|diff clean 0.27 {'shift': (0.08, [0.04, 0.12]), 'recency': (-0.03, [-0.06, -0.01]), 'order': (0.07, [0.03, 0.11])}
+orig_dev|all|same clean 1.77 {'shift': (0.36, [0.22, 0.48]), 'recency': (-0.09, [-0.14, -0.05]), 'order': (-0.13, [-0.2, -0.05])}
+recency_dev|all|readout clean 5.58 {'shift': (1.22, [0.96, 1.5]), 'recency': (-0.06, [-0.11, -0.0]), 'order': (0.07, [-0.04, 0.18])}
+recency_dev|all|diff clean 0.3 {'shift': (0.1, [0.06, 0.14]), 'recency': (-0.03, [-0.08, 0.02]), 'order': (0.06, [0.01, 0.09])}
+recency_dev|all|same clean 1.57 {'shift': (0.34, [0.22, 0.46]), 'recency': (-0.06, [-0.13, 0.0]), 'order': (-0.15, [-0.23, -0.08])}
+recency_dev|stl=0|readout clean 5.1 {'shift': (1.19, [0.87, 1.52]), 'recency': (-0.08, [-0.17, -0.0]), 'order': (0.09, [-0.06, 0.23])}
+recency_dev|stl=0|diff clean 0.63 {'shift': (0.08, [0.04, 0.13]), 'recency': (0.15, [0.09, 0.21]), 'order': (0.02, [-0.05, 0.08])}
+recency_dev|stl=0|same clean 2.01 {'shift': (0.31, [0.2, 0.41]), 'recency': (0.27, [0.19, 0.35]), 'order': (-0.11, [-0.2, -0.03])}
+recency_dev|stl=1|readout clean 6.07 {'shift': (1.24, [0.98, 1.5]), 'recency': (-0.03, [-0.13, 0.1]), 'order': (0.05, [-0.07, 0.15])}
+recency_dev|stl=1|diff clean -0.02 {'shift': (0.12, [0.08, 0.17]), 'recency': (-0.2, [-0.25, -0.15]), 'order': (0.09, [0.04, 0.14])}
+recency_dev|stl=1|same clean 1.13 {'shift': (0.37, [0.2, 0.53]), 'recency': (-0.4, [-0.5, -0.32]), 'order': (-0.19, [-0.28, -0.1])}
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 00:13:10
+Job ID:        7823079
+User ID:       pdhawale3
+Account:       coc
+Job name:      recint_granite2b_zeroshot
+Resources:     cpu=4,gres/gpu:l40s=1,mem=96G,node=1
+Rsrc Used:     cput=01:12:44,vmem=0,walltime=00:18:11,mem=1801664K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-004-23-0
+---------------------------------------

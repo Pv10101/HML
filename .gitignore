@@ -6,3 +6,10 @@ __pycache__/
 # Large / regenerable files
 *.zip
 *.npy
+
+# Raw per-row experiment outputs (large, regenerable; summaries are committed)
+rows.partial.jsonl
+rows.partial.csv
+rows.csv.gz
+HML text data/causal/results/*/effects/patch_*/rows.csv
+HML text data/causal/results/*/effects/_duplicate/

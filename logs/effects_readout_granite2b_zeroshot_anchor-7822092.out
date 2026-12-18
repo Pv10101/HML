@@ -1,0 +1,23 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 23:49:10
+Job ID:    7822092
+User ID:   pdhawale3
+Account:   coc
+Job name:  effects_readout_granite2b_zeroshot_anchor
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA L40S, 46068 MiB
+[readout] clean G +5.802  A_learned +0.439 [0.289 0.603]  D_vs_rotated +0.429 [0.285 0.588]
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 23:49:24
+Job ID:        7822092
+User ID:       pdhawale3
+Account:       coc
+Job name:      effects_readout_granite2b_zeroshot_anchor
+Resources:     cpu=4,gres/gpu:l40s=1,mem=32G,node=1
+Rsrc Used:     cput=00:00:56,vmem=0,walltime=00:00:14,mem=298952K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-004-21-0
+---------------------------------------

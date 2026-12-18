@@ -1,0 +1,116 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 22:24:45
+Job ID:    7821820
+User ID:   pdhawale3
+Account:   coc
+Job name:  prep_granite2b
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA A100-PCIE-40GB, 40960 MiB
+[run ] audit_granite2b: sx_audit.py --model granite2b
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 39.82it/s]
+render_deterministic_zeroshot           True
+render_deterministic_fewshot4           True
+prefix_question_independent_zeroshot    True
+prefix_question_independent_fewshot4    True
+answer_ids_constant                     True
+answer_single_token                     True
+E_identical_at_subject                  True
+final_pos_after_BL_gives_donor          True
+future_patch_no_effect_on_earlier       True
+identity_edit_B1                        True
+identity_edit_B20                       True
+identity_edit_B40                       True
+logp_diff_equals_logit_diff             True
+nonfinal_after_BL_no_effect             True
+subject_patch_nonzero_effect            True
+zero_steer_B1                           True
+zero_steer_B20                          True
+zero_steer_B40                          True
+                                check       max_err  max_scale
+0                   batched_vs_single  3.944721e-01  29.164579
+1      final_pos_after_BL_gives_donor  0.000000e+00  29.042004
+2   future_patch_no_effect_on_earlier  0.000000e+00   1.000000
+3           head_fp32_vs_model_logits  6.211090e-02  29.125000
+4                    identity_edit_B1  0.000000e+00   1.000000
+5                   identity_edit_B20  0.000000e+00   1.000000
+6                   identity_edit_B40  0.000000e+00   1.000000
+7         logp_diff_equals_logit_diff  4.440892e-16   1.000000
+8         nonfinal_after_BL_no_effect  0.000000e+00   1.000000
+9        subject_patch_nonzero_effect  2.211380e-01   1.000000
+10                      zero_steer_B1  0.000000e+00   1.000000
+11                     zero_steer_B20  0.000000e+00   1.000000
+12                     zero_steer_B40  0.000000e+00   1.000000
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/audit/granite2b
+audit checks: {"E_identical_at_subject": true, "answer_ids_constant": true, "answer_single_token": true, "final_pos_after_BL_gives_donor": true, "future_patch_no_effect_on_earlier": true, "identity_edit_B1": true, "identity_edit_B20": true, "identity_edit_B40": true, "logp_diff_equals_logit_diff": true, "nonfinal_after_BL_no_effect": true, "prefix_question_independent_fewshot4": true, "prefix_question_independent_zeroshot": true, "render_deterministic_fewshot4": true, "render_deterministic_zeroshot": true, "subject_patch_nonzero_effect": true, "zero_steer_B1": true, "zero_steer_B20": true, "zero_steer_B40": true}
+[run ] screen_granite2b_zeroshot: sx_screen.py --model granite2b --prompt zeroshot
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 40.90it/s]
+  0/2688 1s
+  200/2688 9s
+  400/2688 16s
+  600/2688 23s
+  800/2688 31s
+  1000/2688 38s
+  1200/2688 46s
+  1400/2688 53s
+  1600/2688 61s
+  1800/2688 68s
+  2000/2688 76s
+  2200/2688 83s
+  2400/2688 91s
+  2600/2688 98s
+ROUTE: graded
+  different: pairs 53/72 bal 0.50 gap +0.244 mass 1.000 yes_rate 1.00
+  same: pairs 70/72 bal 0.60 gap +1.728 mass 1.000 yes_rate 0.81
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/screen/granite2b_zeroshot
+[run ] extract_granite2b_zeroshot: sx_extract.py --model granite2b --prompt zeroshot
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 40.12it/s]
+  0/384
+  64/384
+  128/384
+  192/384
+  256/384
+  320/384
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/acts/granite2b_zeroshot
+[run ] screen_granite2b_fewshot4: sx_screen.py --model granite2b --prompt fewshot4
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 40.49it/s]
+  0/2688 0s
+  200/2688 8s
+  400/2688 16s
+  600/2688 23s
+  800/2688 31s
+  1000/2688 39s
+  1200/2688 47s
+  1400/2688 55s
+  1600/2688 62s
+  1800/2688 70s
+  2000/2688 78s
+  2200/2688 86s
+  2400/2688 94s
+  2600/2688 102s
+ROUTE: weak
+  different: pairs 31/72 bal 0.50 gap -0.079 mass 1.000 yes_rate 1.00
+  same: pairs 42/72 bal 0.50 gap +0.222 mass 1.000 yes_rate 0.00
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/screen/granite2b_fewshot4
+[run ] extract_granite2b_fewshot4: sx_extract.py --model granite2b --prompt fewshot4
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 39.84it/s]
+  0/384
+  64/384
+  128/384
+  192/384
+  256/384
+  320/384
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/acts/granite2b_fewshot4
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 22:30:00
+Job ID:        7821820
+User ID:       pdhawale3
+Account:       coc
+Job name:      prep_granite2b
+Resources:     cpu=4,gres/gpu:a100=1,mem=96G,node=1
+Rsrc Used:     cput=00:21:00,vmem=0,walltime=00:05:15,mem=2082976K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-007-33-0
+---------------------------------------

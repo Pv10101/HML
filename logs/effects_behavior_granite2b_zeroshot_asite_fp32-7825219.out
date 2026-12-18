@@ -1,0 +1,23 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-18-2026 08:09:17
+Job ID:    7825219
+User ID:   pdhawale3
+Account:   coc
+Job name:  effects_behavior_granite2b_zeroshot_asite_fp32
+Partition: coc-cpu
+QOS:       coc-ice
+---------------------------------------
+usage: sx_effects.py [-h] dir
+sx_effects.py: error: unrecognized arguments: text data/causal/results/r01_scaleup/effects/interv_behavior_granite2b_zeroshot_asite_fp32
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 08:09:35
+Job ID:        7825219
+User ID:       pdhawale3
+Account:       coc
+Job name:      effects_behavior_granite2b_zeroshot_asite_fp32
+Resources:     cpu=4,mem=32G,node=1
+Rsrc Used:     cput=00:01:12,vmem=0,walltime=00:00:18,mem=540000K,energy_used=0
+Partition:     coc-cpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-003-16-1
+---------------------------------------

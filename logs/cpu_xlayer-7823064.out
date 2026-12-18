@@ -1,0 +1,111 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 23:45:48
+Job ID:    7823064
+User ID:   pdhawale3
+Account:   coc
+Job name:  cpu_xlayer
+Partition: coc-cpu
+QOS:       coc-ice
+---------------------------------------
+{
+ "granite2b|zeroshot|pos_subject": {
+  "diag_mean": 0.9791666666666666,
+  "offdiag_ge_0.9_frac": 0.76375
+ },
+ "granite2b|zeroshot|pos_target_end": {
+  "diag_mean": 0.9572916666666668,
+  "offdiag_ge_0.9_frac": 0.695625
+ },
+ "granite2b|fewshot4|pos_subject": {
+  "diag_mean": 0.978125,
+  "offdiag_ge_0.9_frac": 0.7725
+ },
+ "granite2b|fewshot4|pos_target_end": {
+  "diag_mean": 0.9534722222222222,
+  "offdiag_ge_0.9_frac": 0.69125
+ },
+ "granite2b|frozen_readout_zeroshot->fewshot4": {
+  "pair_correct": 72,
+  "pairs": 72,
+  "pair_acc": 1.0,
+  "ties": 0,
+  "mean_gap": 5.462074320521027,
+  "constructions_positive": 6,
+  "n_constructions": 6,
+  "story_auroc": 0.9986496913580247
+ },
+ "granite2b|frozen_readout_fewshot4->zeroshot": {
+  "pair_correct": 72,
+  "pairs": 72,
+  "pair_acc": 1.0,
+  "ties": 0,
+  "mean_gap": 4.645944835923981,
+  "constructions_positive": 6,
+  "n_constructions": 6,
+  "story_auroc": 0.9762731481481483
+ },
+ "mistral7b|zeroshot|pos_subject": {
+  "diag_mean": 0.9891493055555556,
+  "offdiag_ge_0.9_frac": 0.876953125
+ },
+ "mistral7b|zeroshot|pos_target_end": {
+  "diag_mean": 0.9565972222222222,
+  "offdiag_ge_0.9_frac": 0.8203125
+ },
+ "mistral7b|fewshot4|pos_subject": {
+  "diag_mean": 0.9895833333333333,
+  "offdiag_ge_0.9_frac": 0.908203125
+ },
+ "mistral7b|fewshot4|pos_target_end": {
+  "diag_mean": 0.9622395833333333,
+  "offdiag_ge_0.9_frac": 0.8076171875
+ },
+ "mistral7b|frozen_readout_zeroshot->fewshot4": {
+  "pair_correct": 72,
+  "pairs": 72,
+  "pair_acc": 1.0,
+  "ties": 0,
+  "mean_gap": 6.432645789694151,
+  "constructions_positive": 6,
+  "n_constructions": 6,
+  "story_auroc": 0.9855324074074073
+ },
+ "mistral7b|frozen_readout_fewshot4->zeroshot": {
+  "pair_correct": 72,
+  "pairs": 72,
+  "pair_acc": 1.0,
+  "ties": 0,
+  "mean_gap": 4.037974982506228,
+  "constructions_positive": 6,
+  "n_constructions": 6,
+  "story_auroc": 0.9388503086419754
+ },
+ "granite8b|zeroshot|pos_subject": {
+  "diag_mean": 0.9895833333333333,
+  "offdiag_ge_0.9_frac": 0.85625
+ },
+ "granite8b|zeroshot|pos_target_end": {
+  "diag_mean": 0.9614583333333332,
+  "offdiag_ge_0.9_frac": 0.728125
+ },
+ "granite8b|fewshot4|pos_subject": {
+  "diag_mean": 0.9815972222222223,
+  "offdiag_ge_0.9_frac": 0.8575
+ },
+ "granite8b|fewshot4|pos_target_end": {
+  "diag_mean": 0.9565972222222221,
+  "offdiag_ge_0.9_frac": 0.715
+ }
+}
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 23:49:25
+Job ID:        7823064
+User ID:       pdhawale3
+Account:       coc
+Job name:      cpu_xlayer
+Resources:     cpu=8,mem=64G,node=1
+Rsrc Used:     cput=00:28:56,vmem=0,walltime=00:03:37,mem=3166204K,energy_used=0
+Partition:     coc-cpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-004-5-1
+---------------------------------------

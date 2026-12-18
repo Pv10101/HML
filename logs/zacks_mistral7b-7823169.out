@@ -1,0 +1,41 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-18-2026 00:14:02
+Job ID:    7823169
+User ID:   pdhawale3
+Account:   coc
+Job name:  zacks_mistral7b
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA A100 80GB PCIe, 81920 MiB
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 58.64it/s]
+Traceback (most recent call last):
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_zacks.py", line 174, in <module>
+    main()
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_zacks.py", line 159, in main
+    fh.write(json.dumps(x) + "\n")
+             ^^^^^^^^^^^^^
+  File "/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/python-3.11.9-gez6evjb3kmoe3n3tinddqlajwxaph4c/lib/python3.11/json/__init__.py", line 231, in dumps
+    return _default_encoder.encode(obj)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/python-3.11.9-gez6evjb3kmoe3n3tinddqlajwxaph4c/lib/python3.11/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/python-3.11.9-gez6evjb3kmoe3n3tinddqlajwxaph4c/lib/python3.11/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/python-3.11.9-gez6evjb3kmoe3n3tinddqlajwxaph4c/lib/python3.11/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type method is not JSON serializable
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 00:15:55
+Job ID:        7823169
+User ID:       pdhawale3
+Account:       coc
+Job name:      zacks_mistral7b
+Resources:     cpu=4,gres/gpu:a100=1,mem=96G,node=1
+Rsrc Used:     cput=00:05:36,vmem=0,walltime=00:01:24,mem=1277600K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-01-005-15-0
+---------------------------------------

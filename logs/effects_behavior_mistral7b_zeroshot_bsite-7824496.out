@@ -1,0 +1,26 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-18-2026 03:54:29
+Job ID:    7824496
+User ID:   pdhawale3
+Account:   coc
+Job name:  effects_behavior_mistral7b_zeroshot_bsite
+Partition: coc-cpu
+QOS:       coc-ice
+---------------------------------------
+[diff] clean G +3.902  A_learned +0.437 [0.16 0.79]  D_vs_rotated +0.418 [0.13  0.825]
+[same] clean G +3.094  A_learned +0.295 [0.101 0.497]  D_vs_rotated +0.348 [0.066 0.603]
+[team] clean G +7.356  A_learned +0.873 [0.508 1.484]  D_vs_rotated +0.795 [0.441 1.371]
+[readout] clean G +10.763  A_learned +5.999 [5.231 6.817]  D_vs_rotated +5.810 [5.11  6.562]
+[A primary] D(mean wordings) +0.383 [0.259 0.521]
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 03:55:58
+Job ID:        7824496
+User ID:       pdhawale3
+Account:       coc
+Job name:      effects_behavior_mistral7b_zeroshot_bsite
+Resources:     cpu=4,mem=32G,node=1
+Rsrc Used:     cput=00:05:56,vmem=0,walltime=00:01:29,mem=813044K,energy_used=0
+Partition:     coc-cpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-004-5-1
+---------------------------------------

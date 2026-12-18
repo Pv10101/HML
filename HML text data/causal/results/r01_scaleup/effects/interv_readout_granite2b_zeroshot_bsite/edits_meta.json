@@ -1,0 +1,52 @@
+{
+  "block": 13,
+  "cos_shift_order": -0.5409226380339295,
+  "dir_norm": 1.5212255547822033,
+  "env": {
+    "argv": [
+      "sx_interv.py",
+      "--model",
+      "granite2b",
+      "--prompt",
+      "zeroshot",
+      "--outcome",
+      "readout",
+      "--block",
+      "13",
+      "--label",
+      "bsite"
+    ],
+    "cuda": "12.4",
+    "git_diff_sha256": "1815018eab3d257bc5ee9333aa76f6342cc4e81d3a68a4de8ee27a086e01c414",
+    "git_rev": "828c7f19282d210ee9a67cf6035696a67f7cf179",
+    "gpu": "NVIDIA L40S",
+    "host": "atl1-1-03-004-21-0.pace.gatech.edu",
+    "python": "3.11.9",
+    "slurm_job": "7822089",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.51.3"
+  },
+  "label": "bsite",
+  "leace_floor": 3.825398354355267e-06,
+  "mean_abs_cos_shuffled_vs_learned": 0.5669104038856757,
+  "model": {
+    "id": "ibm-granite/granite-3.3-2b-instruct",
+    "rev": "707f574c62054322f6b5b04b6d075f0a8f05e0f0",
+    "role": "primary_internal"
+  },
+  "n_ctrl": 200,
+  "n_rows": 91296,
+  "outcome": "readout",
+  "prompt": "zeroshot",
+  "readout": {
+    "block": 30
+  },
+  "resid_norm_frac": 0.8410723510271958,
+  "sigma": 0.8989641847338368,
+  "site": "pos_subject",
+  "splits": "dev",
+  "train_proj_central95": [
+    -1.5164740732983593,
+    1.4855094735551555
+  ]
+}

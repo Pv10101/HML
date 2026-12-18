@@ -1,0 +1,51 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 22:22:42
+Job ID:    7821777
+User ID:   pdhawale3
+Account:   coc
+Job name:  prep_mistral7b
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA A100-PCIE-40GB, 40960 MiB
+[run ] audit_mistral7b: sx_audit.py --model mistral7b
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  5.45it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 11.77it/s]
+Traceback (most recent call last):
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_audit.py", line 199, in <module>
+    main()
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_audit.py", line 192, in main
+    S.write_json(out / "audit.json", rep)
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/shiftlib.py", line 69, in write_json
+    atomic_write(path, json.dumps(obj, indent=2, sort_keys=True, default=_jsonable) + "\n")
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/python-3.11.9-gez6evjb3kmoe3n3tinddqlajwxaph4c/lib/python3.11/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/python-3.11.9-gez6evjb3kmoe3n3tinddqlajwxaph4c/lib/python3.11/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/python-3.11.9-gez6evjb3kmoe3n3tinddqlajwxaph4c/lib/python3.11/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/python-3.11.9-gez6evjb3kmoe3n3tinddqlajwxaph4c/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/python-3.11.9-gez6evjb3kmoe3n3tinddqlajwxaph4c/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/local/pace-apps/spack/packages/linux-rhel9-x86_64_v3/gcc-12.3.0/python-3.11.9-gez6evjb3kmoe3n3tinddqlajwxaph4c/lib/python3.11/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/shiftlib.py", line 85, in _jsonable
+    raise TypeError(type(x))
+TypeError: <class 'numpy.bool'>
+audit failed
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 22:24:20
+Job ID:        7821777
+User ID:       pdhawale3
+Account:       coc
+Job name:      prep_mistral7b
+Resources:     cpu=4,gres/gpu:a100=1,mem=96G,node=1
+Rsrc Used:     cput=00:06:32,vmem=0,walltime=00:01:38,mem=13966852K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-007-33-0
+---------------------------------------

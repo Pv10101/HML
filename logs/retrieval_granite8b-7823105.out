@@ -1,0 +1,60 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 23:49:01
+Job ID:    7823105
+User ID:   pdhawale3
+Account:   coc
+Job name:  retrieval_granite8b
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA L40S, 46068 MiB
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.23s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.07s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.05s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.32it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.14it/s]
+  0/144
+  24/144
+  48/144
+  72/144
+  96/144
+  120/144
+             variant   style condition   acc  margin  picks_current    n  acc_first_listed_minus_not
+0      V1_prev_alone     pos  no_shift  0.81    6.50           0.00  144                        0.38
+1      V1_prev_alone     pos     shift  0.65    4.25           0.35  144                        0.65
+2      V1_prev_alone  quoted  no_shift  0.93    9.13           0.00  144                        0.14
+3      V1_prev_alone  quoted     shift  0.90    6.44           0.10  144                        0.15
+4            V2_both    curr  no_shift  1.00   13.26           0.00  144                        0.00
+5            V2_both    curr     shift  1.00   12.28           0.00  144                        0.00
+6            V2_both     pos  no_shift  1.00    8.92           0.00  144                        0.00
+7            V2_both     pos     shift  0.07   -6.35           0.93  144                        0.14
+8            V2_both  quoted  no_shift  0.97    7.72           0.00  144                        0.06
+9            V2_both  quoted     shift  0.52    0.40           0.48  144                        0.18
+10        V3_neutral    curr  no_shift  1.00   13.23           0.00  144                        0.00
+11        V3_neutral    curr     shift  0.99   12.21           0.00  144                        0.01
+12        V3_neutral     pos  no_shift  0.97    8.63           0.00  144                        0.06
+13        V3_neutral     pos     shift  0.27   -3.36           0.73  144                        0.46
+14        V3_neutral  quoted  no_shift  0.98    8.64           0.00  144                        0.04
+15        V3_neutral  quoted     shift  0.46    0.02           0.54  144                        0.39
+16     V4_distractor    curr  no_shift  1.00   12.70           0.00  144                        0.00
+17     V4_distractor    curr     shift  0.99   12.12           0.00  144                        0.01
+18     V4_distractor     pos  no_shift  0.99    7.83           0.00  216                        0.01
+19     V4_distractor     pos     shift  0.09   -3.83           0.91  216                        0.19
+20     V4_distractor  quoted  no_shift  0.99    8.78           0.00  216                        0.01
+21     V4_distractor  quoted     shift  0.51    0.38           0.49  216                        0.33
+22    V5_other_first     pos  no_shift  1.00    9.01           0.00  144                        0.00
+23    V5_other_first     pos     shift  0.01   -8.06           0.99  144                        0.03
+24    V5_other_first  quoted  no_shift  0.97    5.89           0.00  144                        0.07
+25    V5_other_first  quoted     shift  0.45   -0.51           0.55  144                        0.10
+26  V6_subject_first     pos  no_shift  1.00    9.59           0.00  144                        0.00
+27  V6_subject_first     pos     shift  0.02   -7.63           0.98  144                        0.04
+28  V6_subject_first  quoted  no_shift  0.98    7.53           0.00  144                        0.04
+29  V6_subject_first  quoted     shift  0.57    0.68           0.43  144                        0.11
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 23:56:27
+Job ID:        7823105
+User ID:       pdhawale3
+Account:       coc
+Job name:      retrieval_granite8b
+Resources:     cpu=4,gres/gpu:l40s=1,mem=64G,node=1
+Rsrc Used:     cput=00:29:44,vmem=0,walltime=00:07:26,mem=14840616K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-004-23-0
+---------------------------------------

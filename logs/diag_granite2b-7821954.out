@@ -1,0 +1,82 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 22:31:57
+Job ID:    7821954
+User ID:   pdhawale3
+Account:   coc
+Job name:  diag_granite2b
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA A100-PCIE-40GB, 40960 MiB
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 39.98it/s]
+  0/384
+  48/384
+  96/384
+  144/384
+  192/384
+  240/384
+  288/384
+  336/384
+{
+ "model": {
+  "id": "ibm-granite/granite-3.3-2b-instruct",
+  "rev": "707f574c62054322f6b5b04b6d075f0a8f05e0f0",
+  "role": "primary_internal"
+ },
+ "answer_ids": {
+  "Yes": 10922,
+  "No": 2023,
+  "A": 51,
+  "B": 52
+ },
+ "plain_route": "graded",
+ "ab_route": "graded",
+ "ab_label_bias": {
+  "ab_map1": {
+   "rate_A": 0.6944444444444444,
+   "mean_s_shift": -0.1114913092719184,
+   "mean_s_noshift": -1.9090178542666965
+  },
+  "ab_map2": {
+   "rate_A": 0.8680555555555556,
+   "mean_s_shift": 1.5544304847717285,
+   "mean_s_noshift": 0.852593289481269
+  }
+ },
+ "recall": {
+  "recall_curr|order0.0": {
+   "acc": 1.0,
+   "mean_margin": 9.53168064264277
+  },
+  "recall_curr|order1.0": {
+   "acc": 0.9375,
+   "mean_margin": 2.9882626554110936
+  },
+  "recall_prev|order0.0": {
+   "acc": 0.8402777777777778,
+   "mean_margin": 5.17141411101707
+  },
+  "recall_prev|order1.0": {
+   "acc": 0.6111111111111112,
+   "mean_margin": 0.46204732484390765
+  }
+ },
+ "recall_by_condition": {
+  "recall_curr|no_shift": 1.0,
+  "recall_curr|shift": 0.9375,
+  "recall_prev|no_shift": 1.0,
+  "recall_prev|shift": 0.4513888888888889
+ }
+}
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 22:34:56
+Job ID:        7821954
+User ID:       pdhawale3
+Account:       coc
+Job name:      diag_granite2b
+Resources:     cpu=4,gres/gpu:a100=1,mem=96G,node=1
+Rsrc Used:     cput=00:11:56,vmem=0,walltime=00:02:59,mem=1275000K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-007-33-0
+---------------------------------------

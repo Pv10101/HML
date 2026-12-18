@@ -1,0 +1,32 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-18-2026 00:37:17
+Job ID:    7823142
+User ID:   pdhawale3
+Account:   coc
+Job name:  interv_behavior_granite2b_zeroshot_asite_fp32
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA A100 80GB PCIe, 81920 MiB
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.33s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.49it/s]
+  story 12/144 35.9 min (~395 left)
+  story 24/144 72.2 min (~361 left)
+  story 36/144 108.9 min (~327 left)
+  story 48/144 145.3 min (~291 left)
+  story 60/144 180.3 min (~252 left)
+  story 72/144 215.5 min (~215 left)
+  story 84/144 251.3 min (~180 left)
+  story 96/144 287.8 min (~144 left)
+[2026-12-18T05:37:38.253] error: *** JOB 7823142 ON atl1-1-01-005-15-0 CANCELLED AT 2026-12-18T05:37:38 DUE TO TIME LIMIT ***
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 05:37:40
+Job ID:        7823142
+User ID:       pdhawale3
+Account:       coc
+Job name:      interv_behavior_granite2b_zeroshot_asite_fp32
+Resources:     cpu=4,gres/gpu:a100=1,mem=96G,node=1
+Rsrc Used:     cput=20:01:20,vmem=0,walltime=05:00:20,mem=10770636K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-01-005-15-0
+---------------------------------------

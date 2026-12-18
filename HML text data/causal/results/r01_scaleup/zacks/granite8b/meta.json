@@ -1,0 +1,30 @@
+{
+  "block": 13,
+  "env": {
+    "argv": [
+      "sx_zacks.py",
+      "--model",
+      "granite8b"
+    ],
+    "cuda": "12.4",
+    "git_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "git_rev": "7670513a20db4be923af642582af4e1a4dc427e5",
+    "gpu": "NVIDIA A40",
+    "host": "atl1-1-01-005-11-0.pace.gatech.edu",
+    "python": "3.11.9",
+    "slurm_job": "7823497",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.51.3"
+  },
+  "human_reviewed": false,
+  "model": "granite8b",
+  "n_items": 753,
+  "parser_only": true,
+  "readout_block": 30,
+  "site_kind": "selected",
+  "synthetic_train_proj": {
+    "max": 6.147046318841943,
+    "min": -2.4943962572152314,
+    "mu_u": 1.2422852698167821
+  }
+}

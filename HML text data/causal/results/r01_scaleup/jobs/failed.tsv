@@ -1,0 +1,11 @@
+2026-12-17T22:24:19	audit_granite8b	rc=1	1.1min	sx_audit.py --model granite8b
+2026-12-17T22:24:19	audit_granite2b	rc=1	1.1min	sx_audit.py --model granite2b
+2026-12-17T22:24:19	audit_mistral7b	rc=1	1.1min	sx_audit.py --model mistral7b
+2026-12-17T22:38:19	interv_readout_bsite	rc=1	0.3min	sx_interv.py --model granite2b --prompt zeroshot --outcome readout --block 13 --label bsite
+2026-12-17T22:38:38	interv_readout_anchor	rc=1	0.3min	sx_interv.py --model granite2b --prompt zeroshot --outcome readout --block 10 --label anchor
+2026-12-17T23:08:31	interv_readout_bsite	rc=1	1.2min	sx_interv.py --model granite2b --prompt fewshot4 --outcome readout --block 15 --label bsite
+2026-12-17T23:08:51	interv_readout_anchor	rc=1	0.3min	sx_interv.py --model granite2b --prompt fewshot4 --outcome readout --block 10 --label anchor
+2026-12-17T23:09:14	interv_behavior_bsite	rc=1	0.4min	sx_interv.py --model granite2b --prompt fewshot4 --outcome behavior --block 15 --label bsite
+2026-12-17T23:19:29	interv_behavior_asite	rc=1	0.5min	sx_interv.py --model granite2b --prompt zeroshot --outcome behavior --block 13 --label asite
+2026-12-17T23:38:45	interv_readout_bsite	rc=1	0.9min	sx_interv.py --model mistral7b --prompt zeroshot --outcome readout --block 13 --label bsite
+2026-12-17T23:39:35	interv_readout_anchor	rc=1	0.8min	sx_interv.py --model mistral7b --prompt zeroshot --outcome readout --block 8 --label anchor

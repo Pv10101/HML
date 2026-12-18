@@ -1,0 +1,51 @@
+{
+  "blocks": 40,
+  "complete": true,
+  "env": {
+    "argv": [
+      "sx_patch.py",
+      "--model",
+      "granite8b",
+      "--prompt",
+      "zeroshot",
+      "--outcome",
+      "behavior"
+    ],
+    "cuda": "12.4",
+    "git_diff_sha256": "d3a9f490457892f00776a2e9d76db86e88c19c62f2f4c2e20f59ed4f52262472",
+    "git_rev": "62773b6d956ff083019a58dbd2772f29a495d154",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "host": "atl1-1-03-007-35-0.pace.gatech.edu",
+    "python": "3.11.9",
+    "slurm_job": "7821827",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.51.3"
+  },
+  "expected_rows": 307200,
+  "final_check_max_err": 0.8396358489990234,
+  "model": {
+    "id": "ibm-granite/granite-3.3-8b-instruct",
+    "rev": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+    "role": "replication"
+  },
+  "outcome": "behavior",
+  "patched_blocks": [
+    1,
+    40
+  ],
+  "prompt": "zeroshot",
+  "readout_block": null,
+  "rows": 307200,
+  "sites": [
+    "pos_prior_subject",
+    "pos_other",
+    "pos_target_name_poss",
+    "pos_prior_end",
+    "pos_pre_target",
+    "pos_subject",
+    "pos_subject_next",
+    "pos_target_end",
+    "pos_question_start",
+    "pos_final"
+  ]
+}

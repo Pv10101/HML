@@ -1,0 +1,53 @@
+{
+  "block": 13,
+  "cos_shift_order": -0.3398554437905258,
+  "dir_norm": 1.1287062853907632,
+  "dtype": "bf16",
+  "env": {
+    "argv": [
+      "sx_interv.py",
+      "--model",
+      "mistral7b",
+      "--prompt",
+      "fewshot4",
+      "--outcome",
+      "readout",
+      "--block",
+      "13",
+      "--label",
+      "bsite"
+    ],
+    "cuda": "12.4",
+    "git_diff_sha256": "dca7e598d1b14f3c76f35bc5044e823022add57a7d45350655246d8b80619007",
+    "git_rev": "a738c3a0b81be43ef7b86e773a4ae8a288113fb8",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "host": "atl1-1-03-007-33-0.pace.gatech.edu",
+    "python": "3.11.9",
+    "slurm_job": "7821825",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.51.3"
+  },
+  "label": "bsite",
+  "leace_floor": 4.1603254581793654e-07,
+  "mean_abs_cos_shuffled_vs_learned": 0.4843917503318926,
+  "model": {
+    "id": "mistralai/Mistral-7B-Instruct-v0.3",
+    "rev": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "role": "primary_behavior"
+  },
+  "n_ctrl": 200,
+  "n_rows": 101088,
+  "outcome": "readout",
+  "prompt": "fewshot4",
+  "readout": {
+    "block": 24
+  },
+  "resid_norm_frac": 0.9404776857139913,
+  "sigma": 0.6058700014563287,
+  "site": "pos_subject",
+  "splits": "dev",
+  "train_proj_central95": [
+    -0.9270195249793696,
+    0.8499472666166744
+  ]
+}

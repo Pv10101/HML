@@ -1,0 +1,145 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 23:19:30
+Job ID:    7821825
+User ID:   pdhawale3
+Account:   coc
+Job name:  chain_mistral7b_fewshot4
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA A100-PCIE-40GB, 40960 MiB
+[run ] probes: sx_probes.py --model mistral7b --prompt fewshot4
+                site  block  dev_pair_acc  dev_story_auroc
+           pos_other      1      1.000000         1.000000
+      pos_pre_target     14      1.000000         0.710262
+       pos_prior_end     10      1.000000         0.747685
+   pos_prior_subject     22      0.555556         0.514853
+         pos_subject      2      1.000000         0.803048
+    pos_subject_next      3      1.000000         0.926505
+      pos_target_end      4      1.000000         0.742284
+pos_target_name_poss      3      1.000000         1.000000
+endpoint primary B24: pairs 72/72 AUROC 1.000 cons+ 6/6 C=0.01 usable=True
+status: usable wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/probes/mistral7b_fewshot4
+[run ] patch_readout: sx_patch.py --model mistral7b --prompt fewshot4 --outcome readout
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 68.63it/s]
+  pair 8/192 1.7 min (~38 left)
+  pair 16/192 3.4 min (~37 left)
+  pair 24/192 5.1 min (~35 left)
+  pair 32/192 6.8 min (~34 left)
+  pair 40/192 8.5 min (~32 left)
+  pair 48/192 10.2 min (~31 left)
+  pair 56/192 11.9 min (~29 left)
+  pair 64/192 13.7 min (~27 left)
+  pair 72/192 15.4 min (~26 left)
+  pair 80/192 17.2 min (~24 left)
+  pair 88/192 18.9 min (~22 left)
+  pair 96/192 20.6 min (~21 left)
+  pair 104/192 22.4 min (~19 left)
+  pair 112/192 24.1 min (~17 left)
+  pair 120/192 25.8 min (~15 left)
+  pair 128/192 27.6 min (~14 left)
+  pair 136/192 29.3 min (~12 left)
+  pair 144/192 31.0 min (~10 left)
+  pair 152/192 32.7 min (~9 left)
+  pair 160/192 34.5 min (~7 left)
+  pair 168/192 36.2 min (~5 left)
+  pair 176/192 37.9 min (~3 left)
+  pair 184/192 39.7 min (~2 left)
+  pair 192/192 41.5 min (~0 left)
+site            pos_other  pos_pre_target  pos_prior_end  pos_prior_subject  pos_subject  pos_subject_next  pos_target_name_poss
+split question                                                                                                                  
+dev   diff          0.232           0.001          0.015              2.460        1.571             0.079                 0.076
+train diff          0.218           0.003          0.023              2.414        1.047             0.074                 0.094
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/patch_readout_mistral7b_fewshot4
+[run ] select_readout: sx_select.py --model mistral7b --prompt fewshot4 --outcome readout
+{
+ "selected": {
+  "block": 13,
+  "site": "pos_subject",
+  "localization": "selected"
+ },
+ "candidates": [
+  [
+   13,
+   6.883,
+   true
+  ],
+  [
+   10,
+   6.494,
+   true
+  ],
+  [
+   11,
+   6.033,
+   true
+  ],
+  [
+   8,
+   2.381,
+   true
+  ]
+ ],
+ "alt": {
+  "site": "pos_prior_subject",
+  "block": 1,
+  "dev_mean": 10.588891659938273
+ }
+}
+[run ] interv_readout_bsite: sx_interv.py --model mistral7b --prompt fewshot4 --outcome readout --block 13 --label bsite
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 34.31it/s]
+  story 12/144 4.6 min (~50 left)
+  story 24/144 9.1 min (~46 left)
+  story 36/144 13.8 min (~41 left)
+  story 48/144 18.5 min (~37 left)
+  story 60/144 23.1 min (~32 left)
+  story 72/144 27.7 min (~28 left)
+  story 84/144 32.4 min (~23 left)
+  story 96/144 37.1 min (~19 left)
+  story 108/144 41.7 min (~14 left)
+  story 120/144 46.2 min (~9 left)
+  story 132/144 50.9 min (~5 left)
+  story 144/144 55.6 min (~0 left)
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_readout_mistral7b_fewshot4_bsite 101088 rows
+[run ] effects_readout_bsite: sx_effects.py /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_readout_mistral7b_fewshot4_bsite
+[readout] clean G +10.066  A_learned +5.471 [4.765 6.222]  D_vs_rotated +5.293 [4.621 6.012]
+[run ] interv_readout_anchor: sx_interv.py --model mistral7b --prompt fewshot4 --outcome readout --block 8 --label anchor
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  5.28it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.60it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.44it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.58it/s]
+  story 12/144 4.5 min (~50 left)
+  story 24/144 9.1 min (~45 left)
+  story 36/144 13.7 min (~41 left)
+  story 48/144 18.4 min (~37 left)
+  story 60/144 23.0 min (~32 left)
+  story 72/144 27.5 min (~28 left)
+  story 84/144 32.2 min (~23 left)
+  story 96/144 36.9 min (~18 left)
+  story 108/144 41.5 min (~14 left)
+  story 120/144 46.1 min (~9 left)
+  story 132/144 50.8 min (~5 left)
+  story 144/144 55.4 min (~0 left)
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_readout_mistral7b_fewshot4_anchor 101088 rows
+[run ] effects_readout_anchor: sx_effects.py /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_readout_mistral7b_fewshot4_anchor
+[readout] clean G +10.066  A_learned +0.827 [0.637 1.044]  D_vs_rotated +0.810 [0.633 1.022]
+[A] screen route: graded
+[run ] patch_behavior: sx_patch.py --model mistral7b --prompt fewshot4 --outcome behavior
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00,  6.54it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.19it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  2.53it/s]
+  pair 8/192 10.2 min (~234 left)
+  pair 16/192 20.4 min (~224 left)
+  pair 24/192 30.6 min (~214 left)
+  pair 32/192 40.8 min (~204 left)
+  pair 40/192 50.9 min (~194 left)
+  pair 48/192 61.2 min (~184 left)
+  pair 56/192 71.3 min (~173 left)
+[2026-12-18T04:19:41.243] error: *** JOB 7821825 ON atl1-1-03-007-33-0 CANCELLED AT 2026-12-18T04:19:41 DUE TO TIME LIMIT ***
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 04:19:41
+Job ID:        7821825
+User ID:       pdhawale3
+Account:       coc
+Job name:      chain_mistral7b_fewshot4
+Resources:     cpu=4,gres/gpu:a100=1,mem=128G,node=1
+Rsrc Used:     cput=20:00:44,vmem=0,walltime=05:00:11,mem=9724672K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-007-33-0
+---------------------------------------

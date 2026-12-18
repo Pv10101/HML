@@ -1,0 +1,82 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 22:31:57
+Job ID:    7821955
+User ID:   pdhawale3
+Account:   coc
+Job name:  diag_mistral7b
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA A100-PCIE-40GB, 40960 MiB
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:00<00:00, 18.68it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 16.39it/s]
+  0/384
+  48/384
+  96/384
+  144/384
+  192/384
+  240/384
+  288/384
+  336/384
+{
+ "model": {
+  "id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "rev": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "role": "primary_behavior"
+ },
+ "answer_ids": {
+  "Yes": 6360,
+  "No": 2538,
+  "A": 1098,
+  "B": 1133
+ },
+ "plain_route": "graded",
+ "ab_route": "graded",
+ "ab_label_bias": {
+  "ab_map1": {
+   "rate_A": 0.8263888888888888,
+   "mean_s_shift": -4.726478788587782,
+   "mean_s_noshift": -14.168744855456882
+  },
+  "ab_map2": {
+   "rate_A": 0.4027777777777778,
+   "mean_s_shift": 2.176468438572354,
+   "mean_s_noshift": -4.344783544540405
+  }
+ },
+ "recall": {
+  "recall_curr|order0.0": {
+   "acc": 1.0,
+   "mean_margin": 22.870201708541977
+  },
+  "recall_curr|order1.0": {
+   "acc": 1.0,
+   "mean_margin": 18.86194107267592
+  },
+  "recall_prev|order0.0": {
+   "acc": 0.5,
+   "mean_margin": 3.3102480462855763
+  },
+  "recall_prev|order1.0": {
+   "acc": 0.5,
+   "mean_margin": -0.7623526205619177
+  }
+ },
+ "recall_by_condition": {
+  "recall_curr|no_shift": 1.0,
+  "recall_curr|shift": 1.0,
+  "recall_prev|no_shift": 1.0,
+  "recall_prev|shift": 0.0
+ }
+}
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 22:34:39
+Job ID:        7821955
+User ID:       pdhawale3
+Account:       coc
+Job name:      diag_mistral7b
+Resources:     cpu=4,gres/gpu:a100=1,mem=96G,node=1
+Rsrc Used:     cput=00:10:48,vmem=0,walltime=00:02:42,mem=13330368K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-007-35-0
+---------------------------------------

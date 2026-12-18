@@ -1,0 +1,38 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-18-2026 04:41:14
+Job ID:    7825224
+User ID:   pdhawale3
+Account:   coc
+Job name:  chain_granite8b_fewshot4_r2
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA L40S, 46068 MiB
+[skip] probes: readout_audit.json exists
+[skip] patch_readout: meta.json exists
+[skip] select_readout: selection_readout_granite8b_fewshot4.json exists
+[skip] interv_readout_bsite: edits_meta.json exists
+[skip] effects_readout_bsite: effects.json exists
+[skip] interv_readout_anchor: edits_meta.json exists
+[run ] effects_readout_anchor: sx_effects.py /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_readout_granite8b_fewshot4_anchor
+[readout] clean G +8.498  A_learned +1.278 [0.955 1.62 ]  D_vs_rotated +1.277 [0.961 1.613]
+[A] screen route: graded
+[run ] patch_behavior: sx_patch.py --model granite8b --prompt fewshot4 --outcome behavior
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:03,  1.31s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.16s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:03<00:01,  1.08s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.32it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:03<00:00,  1.11it/s]
+  pair 8/192 14.0 min (~321 left)
+  pair 16/192 27.9 min (~307 left)
+  pair 24/192 42.0 min (~294 left)
+  pair 32/192 56.2 min (~281 left)
+  pair 40/192 70.2 min (~267 left)
+  pair 48/192 84.3 min (~253 left)
+  pair 56/192 98.3 min (~239 left)
+  pair 64/192 112.4 min (~225 left)
+  pair 72/192 126.5 min (~211 left)
+  pair 80/192 140.6 min (~197 left)
+  pair 88/192 154.6 min (~183 left)
+  pair 96/192 168.5 min (~169 left)
+  pair 104/192 182.4 min (~154 left)
+  pair 112/192 196.4 min (~140 left)
+  pair 120/192 210.3 min (~126 left)
+  pair 128/192 224.3 min (~112 left)
+  pair 136/192 238.3 min (~98 left)

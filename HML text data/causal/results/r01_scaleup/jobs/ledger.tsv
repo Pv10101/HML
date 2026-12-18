@@ -1,0 +1,134 @@
+2026-12-17T22:22:42-05:00	START	prep_granite8b	7821780	sx_prep.py --model granite8b
+2026-12-17T22:22:42-05:00	START	prep_mistral7b	7821777	sx_prep.py --model mistral7b
+2026-12-17T22:22:42-05:00	START	prep_granite2b	7821774	sx_prep.py --model granite2b
+2026-12-17T22:24:19-05:00	FAIL(1)	prep_granite8b	7821780	sx_prep.py --model granite8b
+2026-12-17T22:24:19-05:00	FAIL(1)	prep_granite2b	7821774	sx_prep.py --model granite2b
+2026-12-17T22:24:20-05:00	FAIL(1)	prep_mistral7b	7821777	sx_prep.py --model mistral7b
+2026-12-17T22:24:45-05:00	START	prep_granite8b	7821826	sx_prep.py --model granite8b
+2026-12-17T22:24:45-05:00	START	prep_granite2b	7821820	sx_prep.py --model granite2b
+2026-12-17T22:24:45-05:00	START	prep_mistral7b	7821823	sx_prep.py --model mistral7b
+2026-12-17T22:30:00-05:00	OK	prep_granite2b	7821820	sx_prep.py --model granite2b
+2026-12-17T22:30:05-05:00	START	chain_granite2b_zeroshot	7821821	sx_chain.py --model granite2b --prompt zeroshot
+2026-12-17T22:31:15-05:00	OK	prep_mistral7b	7821823	sx_prep.py --model mistral7b
+2026-12-17T22:31:57-05:00	START	diag_granite2b	7821954	sx_diag.py --model granite2b
+2026-12-17T22:31:57-05:00	START	diag_mistral7b	7821955	sx_diag.py --model mistral7b
+2026-12-17T22:32:08-05:00	OK	prep_granite8b	7821826	sx_prep.py --model granite8b
+2026-12-17T22:32:10-05:00	START	diag_granite8b	7821956	sx_diag.py --model granite8b
+2026-12-17T22:34:39-05:00	OK	diag_mistral7b	7821955	sx_diag.py --model mistral7b
+2026-12-17T22:34:42-05:00	START	recency_granite2b_zeroshot	7822002	sx_recency.py --model granite2b --prompt zeroshot
+2026-12-17T22:34:56-05:00	OK	diag_granite2b	7821954	sx_diag.py --model granite2b
+2026-12-17T22:35:15-05:00	OK	diag_granite8b	7821956	sx_diag.py --model granite8b
+2026-12-17T22:36:33-05:00	OK	recency_granite2b_zeroshot	7822002	sx_recency.py --model granite2b --prompt zeroshot
+2026-12-17T22:36:35-05:00	START	chain_granite2b_fewshot4	7821822	sx_chain.py --model granite2b --prompt fewshot4
+2026-12-17T23:09:15-05:00	OK	chain_granite2b_fewshot4	7821822	sx_chain.py --model granite2b --prompt fewshot4
+2026-12-17T23:09:16-05:00	START	chain_mistral7b_zeroshot	7821824	sx_chain.py --model mistral7b --prompt zeroshot
+2026-12-17T23:19:30-05:00	OK	chain_granite2b_zeroshot	7821821	sx_chain.py --model granite2b --prompt zeroshot
+2026-12-17T23:19:30-05:00	START	chain_mistral7b_fewshot4	7821825	sx_chain.py --model mistral7b --prompt fewshot4
+2026-12-17T23:41:12-05:00	START	chain_granite8b_fewshot4	7821828	sx_chain.py --model granite8b --prompt fewshot4
+2026-12-17T23:41:12-05:00	START	chain_granite8b_zeroshot	7821827	sx_chain.py --model granite8b --prompt zeroshot
+2026-12-17T23:41:12-05:00	START	interv_readout_granite2b_zeroshot_anchor	7822091	sx_interv.py --model granite2b --prompt zeroshot --outcome readout --block 10 --label anchor
+2026-12-17T23:41:12-05:00	START	interv_readout_granite2b_zeroshot_bsite	7822089	sx_interv.py --model granite2b --prompt zeroshot --outcome readout --block 13 --label bsite
+2026-12-17T23:41:12-05:00	START	recency_granite2b_fewshot4	7822110	sx_recency.py --model granite2b --prompt fewshot4
+2026-12-17T23:41:14-05:00	START	chain_granite2b_fewshot4_r2	7822757	sx_chain.py --model granite2b --prompt fewshot4
+2026-12-17T23:42:09-05:00	START	smoke_interv	7823018	sx_smoke.py
+2026-12-17T23:44:23-05:00	OK	smoke_interv	7823018	sx_smoke.py
+2026-12-17T23:44:47-05:00	OK	recency_granite2b_fewshot4	7822110	sx_recency.py --model granite2b --prompt fewshot4
+2026-12-17T23:44:51-05:00	START	numaudit_granite2b	7823061	sx_numaudit.py --model granite2b --block 13
+2026-12-17T23:44:51-05:00	START	numaudit_mistral7b	7823062	sx_numaudit.py --model mistral7b --block 13
+2026-12-17T23:45:29-05:00	OK	numaudit_granite2b	7823061	sx_numaudit.py --model granite2b --block 13
+2026-12-17T23:45:48-05:00	START	cpu_calib	7823063	sx_calib.py
+2026-12-17T23:45:48-05:00	START	cpu_xlayer	7823064	sx_xlayer.py
+2026-12-17T23:46:02-05:00	FAIL(1)	cpu_calib	7823063	sx_calib.py
+2026-12-17T23:46:41-05:00	OK	numaudit_mistral7b	7823062	sx_numaudit.py --model mistral7b --block 13
+2026-12-17T23:47:20-05:00	START	cpu_calib	7823080	sx_calib.py
+2026-12-17T23:47:31-05:00	OK	cpu_calib	7823080	sx_calib.py
+2026-12-17T23:48:52-05:00	START	retrieval_granite2b	7823103	sx_retrieval.py --model granite2b
+2026-12-17T23:49:00-05:00	OK	interv_readout_granite2b_zeroshot_bsite	7822089	sx_interv.py --model granite2b --prompt zeroshot --outcome readout --block 13 --label bsite
+2026-12-17T23:49:01-05:00	START	effects_readout_granite2b_zeroshot_bsite	7822090	sx_effects.py results/r01_scaleup/effects/interv_readout_granite2b_zeroshot_bsite
+2026-12-17T23:49:01-05:00	START	retrieval_granite8b	7823105	sx_retrieval.py --model granite8b
+2026-12-17T23:49:01-05:00	START	retrieval_mistral7b	7823104	sx_retrieval.py --model mistral7b
+2026-12-17T23:49:08-05:00	OK	interv_readout_granite2b_zeroshot_anchor	7822091	sx_interv.py --model granite2b --prompt zeroshot --outcome readout --block 10 --label anchor
+2026-12-17T23:49:10-05:00	START	effects_readout_granite2b_zeroshot_anchor	7822092	sx_effects.py results/r01_scaleup/effects/interv_readout_granite2b_zeroshot_anchor
+2026-12-17T23:49:12-05:00	START	cpu_identity	7823113	sx_identity.py
+2026-12-17T23:49:15-05:00	OK	effects_readout_granite2b_zeroshot_bsite	7822090	sx_effects.py results/r01_scaleup/effects/interv_readout_granite2b_zeroshot_bsite
+2026-12-17T23:49:24-05:00	OK	effects_readout_granite2b_zeroshot_anchor	7822092	sx_effects.py results/r01_scaleup/effects/interv_readout_granite2b_zeroshot_anchor
+2026-12-17T23:49:25-05:00	OK	cpu_xlayer	7823064	sx_xlayer.py
+2026-12-17T23:50:54-05:00	START	subspace_granite2b_zeroshot	7823123	sx_subspace.py --model granite2b --prompt zeroshot --block 13
+2026-12-17T23:50:58-05:00	FAIL(1)	subspace_granite2b_zeroshot	7823123	sx_subspace.py --model granite2b --prompt zeroshot --block 13
+2026-12-17T23:51:44-05:00	START	interv_behavior_granite2b_zeroshot_asite	7823140	sx_interv.py --model granite2b --prompt zeroshot --outcome behavior --block 13 --label asite
+2026-12-17T23:53:29-05:00	OK	retrieval_granite2b	7823103	sx_retrieval.py --model granite2b
+2026-12-17T23:54:58-05:00	OK	retrieval_mistral7b	7823104	sx_retrieval.py --model mistral7b
+2026-12-17T23:54:59-05:00	START	recint_granite2b_zeroshot	7823079	sx_recint.py --model granite2b --prompt zeroshot --block 13
+2026-12-17T23:56:27-05:00	OK	retrieval_granite8b	7823105	sx_retrieval.py --model granite8b
+2026-12-18T00:00:27-05:00	START	cpu_report_loop	7823229	sx_report.py --loop 900 --until 08:30
+2026-12-18T00:00:29-05:00	START	recency_mistral7b_fewshot4	7822109	sx_recency.py --model mistral7b --prompt fewshot4
+2026-12-18T00:01:01-05:00	START	cpu_report_loop	7823236	sx_report.py --loop 900 --until 08:30
+2026-12-18T00:02:35-05:00	START	recency_mistral7b_zeroshot	7822112	sx_recency.py --model mistral7b --prompt zeroshot
+2026-12-18T00:03:38-05:00	OK	recency_mistral7b_fewshot4	7822109	sx_recency.py --model mistral7b --prompt fewshot4
+2026-12-18T00:03:39-05:00	START	interv_readout_mistral7b_zeroshot_bsite	7823145	sx_interv.py --model mistral7b --prompt zeroshot --outcome readout --block 13 --label bsite
+2026-12-18T00:04:01-05:00	OK	recency_mistral7b_zeroshot	7822112	sx_recency.py --model mistral7b --prompt zeroshot
+2026-12-18T00:05:02-05:00	START	subspace_granite2b_zeroshot	7823228	sx_subspace.py --model granite2b --prompt zeroshot --block 13
+2026-12-18T00:07:35-05:00	START	recency_granite8b_fewshot4	7822108	sx_recency.py --model granite8b --prompt fewshot4
+2026-12-18T00:09:21-05:00	OK	recency_granite8b_fewshot4	7822108	sx_recency.py --model granite8b --prompt fewshot4
+2026-12-18T00:09:36-05:00	START	recency_granite8b_zeroshot	7822111	sx_recency.py --model granite8b --prompt zeroshot
+2026-12-18T00:11:13-05:00	OK	recency_granite8b_zeroshot	7822111	sx_recency.py --model granite8b --prompt zeroshot
+2026-12-18T00:12:17-05:00	START	interv_readout_mistral7b_zeroshot_anchor	7823147	sx_interv.py --model mistral7b --prompt zeroshot --outcome readout --block 8 --label anchor
+2026-12-18T00:13:10-05:00	OK	recint_granite2b_zeroshot	7823079	sx_recint.py --model granite2b --prompt zeroshot --block 13
+2026-12-18T00:13:36-05:00	START	zacks_granite2b	7823168	sx_zacks.py --model granite2b
+2026-12-18T00:13:54-05:00	FAIL(1)	zacks_granite2b	7823168	sx_zacks.py --model granite2b
+2026-12-18T00:14:00-05:00	OK	subspace_granite2b_zeroshot	7823228	sx_subspace.py --model granite2b --prompt zeroshot --block 13
+2026-12-18T00:14:02-05:00	START	zacks_mistral7b	7823169	sx_zacks.py --model mistral7b
+2026-12-18T00:15:13-05:00	FAIL(1)	zacks_mistral7b	7823169	sx_zacks.py --model mistral7b
+2026-12-18T00:15:56-05:00	START	zacks_granite2b	7823434	sx_zacks.py --model granite2b
+2026-12-18T00:15:56-05:00	START	zacks_mistral7b	7823436	sx_zacks.py --model mistral7b
+2026-12-18T00:27:12-05:00	START	zacks_granite8b	7823497	sx_zacks.py --model granite8b
+2026-12-18T00:29:45-05:00	OK	zacks_mistral7b	7823436	sx_zacks.py --model mistral7b
+2026-12-18T00:31:54-05:00	OK	zacks_granite2b	7823434	sx_zacks.py --model granite2b
+2026-12-18T00:37:17-05:00	START	interv_behavior_granite2b_zeroshot_asite_fp32	7823142	sx_interv.py --model granite2b --prompt zeroshot --outcome behavior --block 13 --label asite_fp32 --dtype fp32
+2026-12-18T00:45:17-05:00	OK	interv_readout_mistral7b_zeroshot_bsite	7823145	sx_interv.py --model mistral7b --prompt zeroshot --outcome readout --block 13 --label bsite
+2026-12-18T00:45:33-05:00	START	effects_readout_mistral7b_zeroshot_bsite	7823146	sx_effects.py results/r01_scaleup/effects/interv_readout_mistral7b_zeroshot_bsite
+2026-12-18T00:46:10-05:00	OK	effects_readout_mistral7b_zeroshot_bsite	7823146	sx_effects.py results/r01_scaleup/effects/interv_readout_mistral7b_zeroshot_bsite
+2026-12-18T00:54:03-05:00	OK	interv_behavior_granite2b_zeroshot_asite	7823140	sx_interv.py --model granite2b --prompt zeroshot --outcome behavior --block 13 --label asite
+2026-12-18T00:54:05-05:00	START	effects_behavior_granite2b_zeroshot_asite	7823141	sx_effects.py results/r01_scaleup/effects/interv_behavior_granite2b_zeroshot_asite
+2026-12-18T00:55:31-05:00	OK	effects_behavior_granite2b_zeroshot_asite	7823141	sx_effects.py results/r01_scaleup/effects/interv_behavior_granite2b_zeroshot_asite
+2026-12-18T01:02:15-05:00	OK	interv_readout_mistral7b_zeroshot_anchor	7823147	sx_interv.py --model mistral7b --prompt zeroshot --outcome readout --block 8 --label anchor
+2026-12-18T01:02:16-05:00	START	effects_readout_mistral7b_zeroshot_anchor	7823148	sx_effects.py results/r01_scaleup/effects/interv_readout_mistral7b_zeroshot_anchor
+2026-12-18T01:02:40-05:00	OK	effects_readout_mistral7b_zeroshot_anchor	7823148	sx_effects.py results/r01_scaleup/effects/interv_readout_mistral7b_zeroshot_anchor
+2026-12-18T01:15:42-05:00	START	cpu_identity_v2	7824128	sx_identity.py
+2026-12-18T01:37:36-05:00	OK	zacks_granite8b	7823497	sx_zacks.py --model granite8b
+2026-12-18T01:47:36-05:00	START	interv_behavior_mistral7b_zeroshot_bsite	7824495	sx_interv.py --model mistral7b --prompt zeroshot --outcome behavior --block 13 --label bsite
+2026-12-18T01:47:36-05:00	START	interv_behavior_granite8b_zeroshot_bsite	7824493	sx_interv.py --model granite8b --prompt zeroshot --outcome behavior --block 13 --label bsite
+2026-12-18T01:49:25-05:00	START	cpu_lock_draft	7824530	sx_lock.py
+2026-12-18T01:49:33-05:00	OK	cpu_lock_draft	7824530	sx_lock.py
+2026-12-18T03:37:26-05:00	START	cpu_lock_draft	7825638	sx_lock.py
+2026-12-18T03:37:37-05:00	OK	cpu_lock_draft	7825638	sx_lock.py
+2026-12-18T03:54:28-05:00	OK	interv_behavior_mistral7b_zeroshot_bsite	7824495	sx_interv.py --model mistral7b --prompt zeroshot --outcome behavior --block 13 --label bsite
+2026-12-18T03:54:29-05:00	START	effects_behavior_mistral7b_zeroshot_bsite	7824496	sx_effects.py results/r01_scaleup/effects/interv_behavior_mistral7b_zeroshot_bsite
+2026-12-18T03:55:58-05:00	OK	effects_behavior_mistral7b_zeroshot_bsite	7824496	sx_effects.py results/r01_scaleup/effects/interv_behavior_mistral7b_zeroshot_bsite
+2026-12-18T04:19:42-05:00	START	chain_mistral7b_fewshot4_r2	7825223	sx_chain.py --model mistral7b --prompt fewshot4
+2026-12-18T04:26:42-05:00	OK	interv_behavior_granite8b_zeroshot_bsite	7824493	sx_interv.py --model granite8b --prompt zeroshot --outcome behavior --block 13 --label bsite
+2026-12-18T04:26:43-05:00	START	effects_behavior_granite8b_zeroshot_bsite	7824494	sx_effects.py results/r01_scaleup/effects/interv_behavior_granite8b_zeroshot_bsite
+2026-12-18T04:28:23-05:00	OK	effects_behavior_granite8b_zeroshot_bsite	7824494	sx_effects.py results/r01_scaleup/effects/interv_behavior_granite8b_zeroshot_bsite
+2026-12-18T04:31:29-05:00	START	cpu_lock_draft	7826182	sx_lock.py
+2026-12-18T04:31:36-05:00	OK	cpu_lock_draft	7826182	sx_lock.py
+2026-12-18T04:41:14-05:00	START	chain_granite8b_fewshot4_r2	7825224	sx_chain.py --model granite8b --prompt fewshot4
+2026-12-18T04:41:46-05:00	START	interv_behavior_granite2b_fewshot4_bsite_resume	7824497	sx_interv.py --model granite2b --prompt fewshot4 --outcome behavior --block 15 --label bsite
+2026-12-18T05:07:57-05:00	OK	cpu_identity_v2	7824128	sx_identity.py
+2026-12-18T05:37:42-05:00	START	interv_behavior_granite2b_zeroshot_asite_fp32_resume	7825218	sx_interv.py --model granite2b --prompt zeroshot --outcome behavior --block 13 --label asite_fp32 --dtype fp32
+2026-12-18T06:08:33-05:00	OK	interv_behavior_granite2b_fewshot4_bsite_resume	7824497	sx_interv.py --model granite2b --prompt fewshot4 --outcome behavior --block 15 --label bsite
+2026-12-18T06:08:34-05:00	START	effects_behavior_granite2b_fewshot4_bsite_resume	7824498	sx_effects.py results/r01_scaleup/effects/interv_behavior_granite2b_fewshot4_bsite
+2026-12-18T06:10:05-05:00	OK	effects_behavior_granite2b_fewshot4_bsite_resume	7824498	sx_effects.py results/r01_scaleup/effects/interv_behavior_granite2b_fewshot4_bsite
+2026-12-18T07:20:16-05:00	START	cpu_lock_draft	7827426	sx_lock.py
+2026-12-18T07:20:34-05:00	OK	cpu_lock_draft	7827426	sx_lock.py
+2026-12-18T07:21:22-05:00	START	cpu_report_once	7827456	sx_report.py
+2026-12-18T07:24:27-05:00	OK	cpu_report_once	7827456	sx_report.py
+2026-12-18T07:25:11-05:00	START	cpu_report_once	7827486	sx_report.py
+2026-12-18T07:28:13-05:00	OK	cpu_report_once	7827486	sx_report.py
+2026-12-18T08:09:16-05:00	OK	interv_behavior_granite2b_zeroshot_asite_fp32_resume	7825218	sx_interv.py --model granite2b --prompt zeroshot --outcome behavior --block 13 --label asite_fp32 --dtype fp32
+2026-12-18T08:09:17-05:00	START	effects_behavior_granite2b_zeroshot_asite_fp32	7825219	sx_effects.py /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_behavior_granite2b_zeroshot_asite_fp32
+2026-12-18T08:09:35-05:00	FAIL(2)	effects_behavior_granite2b_zeroshot_asite_fp32	7825219	sx_effects.py /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_behavior_granite2b_zeroshot_asite_fp32
+2026-12-18T08:28:12-05:00	START	effects_behavior_granite2b_zeroshot_asite_fp32_r2	7827939	sx_effects.py /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_behavior_granite2b_zeroshot_asite_fp32
+2026-12-18T08:29:54-05:00	OK	effects_behavior_granite2b_zeroshot_asite_fp32_r2	7827939	sx_effects.py /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_behavior_granite2b_zeroshot_asite_fp32
+2026-12-18T08:30:34-05:00	START	cpu_report_once	7827960	sx_report.py
+2026-12-18T08:32:13-05:00	OK	cpu_report_loop	7823236	sx_report.py --loop 900 --until 08:30
+2026-12-18T08:33:51-05:00	OK	cpu_report_once	7827960	sx_report.py

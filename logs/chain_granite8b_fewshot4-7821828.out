@@ -1,0 +1,132 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 23:41:12
+Job ID:    7821828
+User ID:   pdhawale3
+Account:   coc
+Job name:  chain_granite8b_fewshot4
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA A100-PCIE-40GB, 40960 MiB
+[run ] probes: sx_probes.py --model granite8b --prompt fewshot4
+                site  block  dev_pair_acc  dev_story_auroc
+           pos_other      1      1.000000         0.931713
+      pos_pre_target     12      1.000000         0.636188
+       pos_prior_end     11      1.000000         0.869599
+   pos_prior_subject     18      0.583333         0.487558
+         pos_subject      2      1.000000         0.722801
+    pos_subject_next      5      1.000000         0.865355
+      pos_target_end      7      1.000000         0.695602
+pos_target_name_poss      4      1.000000         0.992670
+endpoint primary B30: pairs 72/72 AUROC 0.999 cons+ 6/6 C=0.01 usable=True
+status: usable wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/probes/granite8b_fewshot4
+[run ] patch_readout: sx_patch.py --model granite8b --prompt fewshot4 --outcome readout
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:00<00:00, 23.90it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 28.91it/s]
+  pair 8/192 2.4 min (~56 left)
+  pair 16/192 4.9 min (~54 left)
+  pair 24/192 7.3 min (~51 left)
+  pair 32/192 9.8 min (~49 left)
+  pair 40/192 12.2 min (~46 left)
+  pair 48/192 14.7 min (~44 left)
+  pair 56/192 17.1 min (~42 left)
+  pair 64/192 19.6 min (~39 left)
+  pair 72/192 22.1 min (~37 left)
+  pair 80/192 24.5 min (~34 left)
+  pair 88/192 27.0 min (~32 left)
+  pair 96/192 29.4 min (~29 left)
+  pair 104/192 31.9 min (~27 left)
+  pair 112/192 34.4 min (~25 left)
+  pair 120/192 36.8 min (~22 left)
+  pair 128/192 39.3 min (~20 left)
+  pair 136/192 41.7 min (~17 left)
+  pair 144/192 44.2 min (~15 left)
+  pair 152/192 46.7 min (~12 left)
+  pair 160/192 49.1 min (~10 left)
+  pair 168/192 51.6 min (~7 left)
+  pair 176/192 54.1 min (~5 left)
+  pair 184/192 56.5 min (~2 left)
+  pair 192/192 59.0 min (~0 left)
+site            pos_other  pos_pre_target  pos_prior_end  pos_prior_subject  pos_subject  pos_subject_next  pos_target_name_poss
+split question                                                                                                                  
+dev   diff          0.104          -0.001          0.018              2.080        0.910             0.069                 0.061
+train diff          0.111           0.004          0.023              2.142        0.674             0.048                 0.048
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/patch_readout_granite8b_fewshot4
+[run ] select_readout: sx_select.py --model granite8b --prompt fewshot4 --outcome readout
+{
+ "selected": {
+  "block": 13,
+  "site": "pos_subject",
+  "localization": "selected"
+ },
+ "candidates": [
+  [
+   15,
+   3.495,
+   true
+  ],
+  [
+   13,
+   4.363,
+   true
+  ],
+  [
+   14,
+   3.588,
+   true
+  ],
+  [
+   10,
+   1.551,
+   true
+  ]
+ ],
+ "alt": {
+  "site": "pos_prior_subject",
+  "block": 4,
+  "dev_mean": 7.856358647393997
+ }
+}
+[run ] interv_readout_bsite: sx_interv.py --model granite8b --prompt fewshot4 --outcome readout --block 13 --label bsite
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.19it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.54it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.17it/s]
+  story 12/144 5.3 min (~59 left)
+  story 24/144 10.6 min (~53 left)
+  story 36/144 15.9 min (~48 left)
+  story 48/144 21.3 min (~43 left)
+  story 60/144 26.5 min (~37 left)
+  story 72/144 31.8 min (~32 left)
+  story 84/144 37.1 min (~26 left)
+  story 96/144 42.4 min (~21 left)
+  story 108/144 47.7 min (~16 left)
+  story 120/144 52.9 min (~11 left)
+  story 132/144 58.3 min (~5 left)
+  story 144/144 63.6 min (~0 left)
+wrote /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_readout_granite8b_fewshot4_bsite 101088 rows
+[run ] effects_readout_bsite: sx_effects.py /storage/ice1/8/3/pdhawale3/HML/HML text data/causal/results/r01_scaleup/effects/interv_readout_granite8b_fewshot4_bsite
+[readout] clean G +8.498  A_learned +2.314 [1.731 2.927]  D_vs_rotated +2.354 [1.774 2.965]
+[run ] interv_readout_anchor: sx_interv.py --model granite8b --prompt fewshot4 --outcome readout --block 10 --label anchor
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:00<00:00,  2.17it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00,  4.23it/s]
+  story 12/144 5.3 min (~58 left)
+  story 24/144 10.6 min (~53 left)
+  story 36/144 15.9 min (~48 left)
+  story 48/144 21.2 min (~42 left)
+  story 60/144 26.4 min (~37 left)
+  story 72/144 31.7 min (~32 left)
+  story 84/144 37.0 min (~26 left)
+  story 96/144 42.2 min (~21 left)
+  story 108/144 47.5 min (~16 left)
+  story 120/144 52.8 min (~11 left)
+  story 132/144 58.2 min (~5 left)
+  story 144/144 63.5 min (~0 left)
+[2026-12-18T04:41:12.026] error: *** JOB 7821828 ON atl1-1-03-007-35-0 CANCELLED AT 2026-12-18T04:41:12 DUE TO TIME LIMIT ***
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 04:41:13
+Job ID:        7821828
+User ID:       pdhawale3
+Account:       coc
+Job name:      chain_granite8b_fewshot4
+Resources:     cpu=4,gres/gpu:a100=1,mem=128G,node=1
+Rsrc Used:     cput=20:00:00,vmem=0,walltime=05:00:00,mem=7570908K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-007-35-0
+---------------------------------------

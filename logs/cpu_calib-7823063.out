@@ -1,0 +1,45 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 23:45:48
+Job ID:    7823063
+User ID:   pdhawale3
+Account:   coc
+Job name:  cpu_calib
+Partition: coc-cpu
+QOS:       coc-ice
+---------------------------------------
+figure failed: False
+Traceback (most recent call last):
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3816, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 172, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 180, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 671, in pandas._libs.index.StringObjectEngine._check_type
+KeyError: False
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_calib.py", line 106, in <module>
+    main()
+  File "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal/sx_calib.py", line 102, in main
+    print(C[C.eval == "dev"].pivot(index="condition", columns="method", values="bal_acc").round(2).to_string())
+          ~^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/ice1/8/3/pdhawale3/envs/shift/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3823, in get_loc
+    raise KeyError(key) from err
+KeyError: False
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 23:46:02
+Job ID:        7823063
+User ID:       pdhawale3
+Account:       coc
+Job name:      cpu_calib
+Resources:     cpu=8,mem=64G,node=1
+Rsrc Used:     cput=00:01:52,vmem=0,walltime=00:00:14,mem=733512K,energy_used=0
+Partition:     coc-cpu
+QOS:           coc-ice
+Nodes:         atl1-1-02-003-20-1
+---------------------------------------

@@ -1,0 +1,26 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-18-2026 06:08:34
+Job ID:    7824498
+User ID:   pdhawale3
+Account:   coc
+Job name:  effects_behavior_granite2b_fewshot4_bsite_resume
+Partition: coc-cpu
+QOS:       coc-ice
+---------------------------------------
+[diff] clean G -0.073  A_learned -0.073 [-0.127 -0.014]  D_vs_rotated -0.059 [-0.11  -0.005]
+[same] clean G +0.193  A_learned +0.114 [0.028 0.196]  D_vs_rotated +0.112 [0.02  0.199]
+[team] clean G +0.237  A_learned -0.075 [-0.176  0.022]  D_vs_rotated -0.062 [-0.163  0.04 ]
+[readout] clean G +6.491  A_learned +2.321 [2.019 2.616]  D_vs_rotated +2.327 [2.036 2.603]
+[A primary] D(mean wordings) +0.027 [-0.014  0.069]
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 06:10:05
+Job ID:        7824498
+User ID:       pdhawale3
+Account:       coc
+Job name:      effects_behavior_granite2b_fewshot4_bsite_resume
+Resources:     cpu=4,mem=32G,node=1
+Rsrc Used:     cput=00:06:04,vmem=0,walltime=00:01:31,mem=823192K,energy_used=0
+Partition:     coc-cpu
+QOS:           coc-ice
+Nodes:         atl1-1-02-004-15-2
+---------------------------------------

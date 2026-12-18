@@ -1,0 +1,192 @@
+{
+  "alignment_ok": 0,
+  "behavior_diff": {
+    "all|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 3.953085031774309,
+      "n_constructions": 6,
+      "pair_acc": 0.8333333333333334,
+      "pair_correct": 120,
+      "pairs": 144,
+      "ties": 0
+    },
+    "all|train": {
+      "constructions_positive": 10,
+      "mean_gap": 3.210699963569641,
+      "n_constructions": 10,
+      "pair_acc": 0.8583333333333333,
+      "pair_correct": 206,
+      "pairs": 240,
+      "ties": 0
+    },
+    "shift_target_is_last=0|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 5.2773442135916815,
+      "n_constructions": 6,
+      "pair_acc": 0.8888888888888888,
+      "pair_correct": 64,
+      "pairs": 72,
+      "ties": 0
+    },
+    "shift_target_is_last=0|train": {
+      "constructions_positive": 10,
+      "mean_gap": 4.3300622463226315,
+      "n_constructions": 10,
+      "pair_acc": 0.9,
+      "pair_correct": 108,
+      "pairs": 120,
+      "ties": 0
+    },
+    "shift_target_is_last=1|dev": {
+      "constructions_positive": 5,
+      "mean_gap": 2.6288258499569364,
+      "n_constructions": 6,
+      "pair_acc": 0.7777777777777778,
+      "pair_correct": 56,
+      "pairs": 72,
+      "ties": 0
+    },
+    "shift_target_is_last=1|train": {
+      "constructions_positive": 9,
+      "mean_gap": 2.0913376808166504,
+      "n_constructions": 10,
+      "pair_acc": 0.8166666666666667,
+      "pair_correct": 98,
+      "pairs": 120,
+      "ties": 0
+    }
+  },
+  "behavior_same": {
+    "all|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 3.360825558503469,
+      "n_constructions": 6,
+      "pair_acc": 0.8333333333333334,
+      "pair_correct": 120,
+      "pairs": 144,
+      "ties": 0
+    },
+    "all|train": {
+      "constructions_positive": 7,
+      "mean_gap": 3.075011308987935,
+      "n_constructions": 10,
+      "pair_acc": 0.7458333333333333,
+      "pair_correct": 179,
+      "pairs": 240,
+      "ties": 0
+    },
+    "shift_target_is_last=0|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 5.2748724354637995,
+      "n_constructions": 6,
+      "pair_acc": 1.0,
+      "pair_correct": 72,
+      "pairs": 72,
+      "ties": 0
+    },
+    "shift_target_is_last=0|train": {
+      "constructions_positive": 10,
+      "mean_gap": 5.9614894469579065,
+      "n_constructions": 10,
+      "pair_acc": 0.9333333333333333,
+      "pair_correct": 112,
+      "pairs": 120,
+      "ties": 0
+    },
+    "shift_target_is_last=1|dev": {
+      "constructions_positive": 5,
+      "mean_gap": 1.4467786815431383,
+      "n_constructions": 6,
+      "pair_acc": 0.6666666666666666,
+      "pair_correct": 48,
+      "pairs": 72,
+      "ties": 0
+    },
+    "shift_target_is_last=1|train": {
+      "constructions_positive": 5,
+      "mean_gap": 0.18853317101796468,
+      "n_constructions": 10,
+      "pair_acc": 0.5583333333333333,
+      "pair_correct": 67,
+      "pairs": 120,
+      "ties": 0
+    }
+  },
+  "env": {
+    "argv": [
+      "sx_recency.py",
+      "--model",
+      "mistral7b",
+      "--prompt",
+      "zeroshot"
+    ],
+    "cuda": "12.4",
+    "git_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "git_rev": "a738c3a0b81be43ef7b86e773a4ae8a288113fb8",
+    "gpu": "NVIDIA H200",
+    "host": "atl1-1-03-017-30-0.pace.gatech.edu",
+    "python": "3.11.9",
+    "slurm_job": "7822112",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.51.3"
+  },
+  "frozen_readout": {
+    "all|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 10.037918994887807,
+      "n_constructions": 6,
+      "pair_acc": 1.0,
+      "pair_correct": 144,
+      "pairs": 144,
+      "ties": 0
+    },
+    "all|train": {
+      "constructions_positive": 10,
+      "mean_gap": 10.94648792106181,
+      "n_constructions": 10,
+      "pair_acc": 1.0,
+      "pair_correct": 240,
+      "pairs": 240,
+      "ties": 0
+    },
+    "shift_target_is_last=0|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 10.79012461512413,
+      "n_constructions": 6,
+      "pair_acc": 1.0,
+      "pair_correct": 72,
+      "pairs": 72,
+      "ties": 0
+    },
+    "shift_target_is_last=0|train": {
+      "constructions_positive": 10,
+      "mean_gap": 11.775912601822334,
+      "n_constructions": 10,
+      "pair_acc": 1.0,
+      "pair_correct": 120,
+      "pairs": 120,
+      "ties": 0
+    },
+    "shift_target_is_last=1|dev": {
+      "constructions_positive": 6,
+      "mean_gap": 9.285713374651484,
+      "n_constructions": 6,
+      "pair_acc": 1.0,
+      "pair_correct": 72,
+      "pairs": 72,
+      "ties": 0
+    },
+    "shift_target_is_last=1|train": {
+      "constructions_positive": 10,
+      "mean_gap": 10.117063240301283,
+      "n_constructions": 10,
+      "pair_acc": 1.0,
+      "pair_correct": 120,
+      "pairs": 120,
+      "ties": 0
+    }
+  },
+  "model": "mistral7b",
+  "n_pairs": 384,
+  "prompt": "zeroshot"
+}

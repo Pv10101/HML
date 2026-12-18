@@ -1,0 +1,60 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-17-2026 23:49:01
+Job ID:    7823104
+User ID:   pdhawale3
+Account:   coc
+Job name:  retrieval_mistral7b
+Partition: coc-gpu
+QOS:       coc-ice
+---------------------------------------
+NVIDIA L40S, 46068 MiB
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 88.55it/s]
+  0/144
+  24/144
+  48/144
+  72/144
+  96/144
+  120/144
+             variant   style condition   acc  margin  picks_current    n  acc_first_listed_minus_not
+0      V1_prev_alone     pos  no_shift  0.99   14.16           0.00  144                       -0.03
+1      V1_prev_alone     pos     shift  0.82    5.51           0.18  144                        0.08
+2      V1_prev_alone  quoted  no_shift  0.97   12.36           0.00  144                        0.07
+3      V1_prev_alone  quoted     shift  0.94    9.90           0.06  144                        0.12
+4            V2_both    curr  no_shift  1.00   21.04           0.00  144                        0.00
+5            V2_both    curr     shift  1.00   20.70           0.00  144                        0.00
+6            V2_both     pos  no_shift  1.00   18.17           0.00  144                        0.00
+7            V2_both     pos     shift  0.00  -15.67           1.00  144                        0.00
+8            V2_both  quoted  no_shift  1.00   14.01           0.00  144                        0.00
+9            V2_both  quoted     shift  0.31   -2.81           0.69  144                        0.17
+10        V3_neutral    curr  no_shift  1.00   21.29           0.00  144                        0.00
+11        V3_neutral    curr     shift  1.00   20.82           0.00  144                        0.00
+12        V3_neutral     pos  no_shift  1.00   17.34           0.00  144                        0.00
+13        V3_neutral     pos     shift  0.05   -7.63           0.95  144                       -0.10
+14        V3_neutral  quoted  no_shift  0.99   12.72           0.00  144                        0.03
+15        V3_neutral  quoted     shift  0.44   -1.74           0.56  144                        0.24
+16     V4_distractor    curr  no_shift  1.00   21.03           0.00  144                        0.00
+17     V4_distractor    curr     shift  1.00   20.64           0.00  144                        0.00
+18     V4_distractor     pos  no_shift  1.00   14.96           0.00  216                        0.00
+19     V4_distractor     pos     shift  0.06   -8.31           0.94  216                        0.08
+20     V4_distractor  quoted  no_shift  1.00   13.51           0.00  216                        0.00
+21     V4_distractor  quoted     shift  0.33   -2.11           0.67  216                        0.30
+22    V5_other_first     pos  no_shift  1.00   16.09           0.00  144                        0.00
+23    V5_other_first     pos     shift  0.00  -18.15           1.00  144                        0.00
+24    V5_other_first  quoted  no_shift  0.97   10.17           0.00  144                        0.06
+25    V5_other_first  quoted     shift  0.44   -1.04           0.56  144                        0.42
+26  V6_subject_first     pos  no_shift  1.00   18.16           0.00  144                        0.00
+27  V6_subject_first     pos     shift  0.00  -15.03           1.00  144                        0.00
+28  V6_subject_first  quoted  no_shift  0.91    9.68           0.00  144                        0.18
+29  V6_subject_first  quoted     shift  0.26   -2.49           0.74  144                        0.38
+---------------------------------------
+Begin Slurm Epilog: Dec-17-2026 23:54:58
+Job ID:        7823104
+User ID:       pdhawale3
+Account:       coc
+Job name:      retrieval_mistral7b
+Resources:     cpu=4,gres/gpu:l40s=1,mem=64G,node=1
+Rsrc Used:     cput=00:23:48,vmem=0,walltime=00:05:57,mem=1253156K,energy_used=0
+Partition:     coc-gpu
+QOS:           coc-ice
+Nodes:         atl1-1-03-004-23-0
+---------------------------------------

@@ -1,0 +1,22 @@
+---------------------------------------
+Begin Slurm Prolog: Dec-18-2026 00:45:33
+Job ID:    7823146
+User ID:   pdhawale3
+Account:   coc
+Job name:  effects_readout_mistral7b_zeroshot_bsite
+Partition: coc-cpu
+QOS:       coc-ice
+---------------------------------------
+[readout] clean G +10.764  A_learned +5.950 [5.194 6.756]  D_vs_rotated +5.786 [5.08  6.537]
+---------------------------------------
+Begin Slurm Epilog: Dec-18-2026 00:46:10
+Job ID:        7823146
+User ID:       pdhawale3
+Account:       coc
+Job name:      effects_readout_mistral7b_zeroshot_bsite
+Resources:     cpu=4,mem=32G,node=1
+Rsrc Used:     cput=00:03:04,vmem=0,walltime=00:00:46,mem=563876K,energy_used=0
+Partition:     coc-cpu
+QOS:           coc-ice
+Nodes:         atl1-1-02-003-20-1
+---------------------------------------

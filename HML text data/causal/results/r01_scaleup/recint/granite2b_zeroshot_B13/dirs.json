@@ -1,0 +1,9 @@
+{
+  "block": 13,
+  "cos": {
+    "order|recency": -0.06571554614722828,
+    "order|shift": -0.5409226380339295,
+    "recency|shift": 0.17068723484083229
+  },
+  "recency_train_n": 480
+}

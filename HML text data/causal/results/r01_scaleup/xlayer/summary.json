@@ -1,0 +1,90 @@
+{
+  "granite2b|fewshot4|pos_subject": {
+    "diag_mean": 0.978125,
+    "offdiag_ge_0.9_frac": 0.7725
+  },
+  "granite2b|fewshot4|pos_target_end": {
+    "diag_mean": 0.9534722222222222,
+    "offdiag_ge_0.9_frac": 0.69125
+  },
+  "granite2b|frozen_readout_fewshot4->zeroshot": {
+    "constructions_positive": 6,
+    "mean_gap": 4.645944835923981,
+    "n_constructions": 6,
+    "pair_acc": 1.0,
+    "pair_correct": 72,
+    "pairs": 72,
+    "story_auroc": 0.9762731481481483,
+    "ties": 0
+  },
+  "granite2b|frozen_readout_zeroshot->fewshot4": {
+    "constructions_positive": 6,
+    "mean_gap": 5.462074320521027,
+    "n_constructions": 6,
+    "pair_acc": 1.0,
+    "pair_correct": 72,
+    "pairs": 72,
+    "story_auroc": 0.9986496913580247,
+    "ties": 0
+  },
+  "granite2b|zeroshot|pos_subject": {
+    "diag_mean": 0.9791666666666666,
+    "offdiag_ge_0.9_frac": 0.76375
+  },
+  "granite2b|zeroshot|pos_target_end": {
+    "diag_mean": 0.9572916666666668,
+    "offdiag_ge_0.9_frac": 0.695625
+  },
+  "granite8b|fewshot4|pos_subject": {
+    "diag_mean": 0.9815972222222223,
+    "offdiag_ge_0.9_frac": 0.8575
+  },
+  "granite8b|fewshot4|pos_target_end": {
+    "diag_mean": 0.9565972222222221,
+    "offdiag_ge_0.9_frac": 0.715
+  },
+  "granite8b|zeroshot|pos_subject": {
+    "diag_mean": 0.9895833333333333,
+    "offdiag_ge_0.9_frac": 0.85625
+  },
+  "granite8b|zeroshot|pos_target_end": {
+    "diag_mean": 0.9614583333333332,
+    "offdiag_ge_0.9_frac": 0.728125
+  },
+  "mistral7b|fewshot4|pos_subject": {
+    "diag_mean": 0.9895833333333333,
+    "offdiag_ge_0.9_frac": 0.908203125
+  },
+  "mistral7b|fewshot4|pos_target_end": {
+    "diag_mean": 0.9622395833333333,
+    "offdiag_ge_0.9_frac": 0.8076171875
+  },
+  "mistral7b|frozen_readout_fewshot4->zeroshot": {
+    "constructions_positive": 6,
+    "mean_gap": 4.037974982506228,
+    "n_constructions": 6,
+    "pair_acc": 1.0,
+    "pair_correct": 72,
+    "pairs": 72,
+    "story_auroc": 0.9388503086419754,
+    "ties": 0
+  },
+  "mistral7b|frozen_readout_zeroshot->fewshot4": {
+    "constructions_positive": 6,
+    "mean_gap": 6.432645789694151,
+    "n_constructions": 6,
+    "pair_acc": 1.0,
+    "pair_correct": 72,
+    "pairs": 72,
+    "story_auroc": 0.9855324074074073,
+    "ties": 0
+  },
+  "mistral7b|zeroshot|pos_subject": {
+    "diag_mean": 0.9891493055555556,
+    "offdiag_ge_0.9_frac": 0.876953125
+  },
+  "mistral7b|zeroshot|pos_target_end": {
+    "diag_mean": 0.9565972222222222,
+    "offdiag_ge_0.9_frac": 0.8203125
+  }
+}
