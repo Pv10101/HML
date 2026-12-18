@@ -1,0 +1,54 @@
+===== zeroshot / diff =====
+<|start_of_role|>system<|end_of_role|>You are a precise cognitive-science annotator coding narrative clauses according to Zacks et al. (2009) Event Indexing criteria. Reply with only Yes or No.<|end_of_text|>
+<|start_of_role|>user<|end_of_role|>Narrative context so far:
+"Emma stood with Jack by Jack's locker."
+
+Target clause (the very next clause):
+"Jack checked the time."
+
+Situation dimension: Character
+Question: Is the subject of the target clause a different person from the subject of the immediately preceding clause?
+Answer with a single word: Yes or No.<|end_of_text|>
+<|start_of_role|>assistant<|end_of_role|>
+
+===== fewshot4 / diff =====
+<|start_of_role|>system<|end_of_role|>You are a precise cognitive-science annotator coding narrative clauses according to Zacks et al. (2009) Event Indexing criteria. Reply with only Yes or No.<|end_of_text|>
+<|start_of_role|>user<|end_of_role|>Worked examples:
+Example 1. Context: "Ben stood with Lisa by Lisa's bike." Target clause: "Lisa found a pen."
+  Is the subject of the target clause a different person from the subject of the immediately preceding clause? Yes
+  Is the subject of the target clause the same person as the subject of the immediately preceding clause? No
+Example 2. Context: "Joe followed Anna into Anna's garage." Target clause: "Joe dropped a key."
+  Is the subject of the target clause a different person from the subject of the immediately preceding clause? No
+  Is the subject of the target clause the same person as the subject of the immediately preceding clause? Yes
+Example 3. Context: "Against Tom, Emma played chess at Tom's club." Target clause: "Tom hummed a song."
+  Is the subject of the target clause a different person from the subject of the immediately preceding clause? Yes
+  Is the subject of the target clause the same person as the subject of the immediately preceding clause? No
+Example 4. Context: "With Jack, Fred danced at Fred's party." Target clause: "Fred clapped."
+  Is the subject of the target clause a different person from the subject of the immediately preceding clause? No
+  Is the subject of the target clause the same person as the subject of the immediately preceding clause? Yes
+
+Now the item to answer.
+
+Narrative context so far:
+"Emma stood with Jack by Jack's locker."
+
+Target clause (the very next clause):
+"Jack checked the time."
+
+Situation dimension: Character
+Question: Is the subject of the target clause a different person from the subject of the immediately preceding clause?
+Answer with a single word: Yes or No.<|end_of_text|>
+<|start_of_role|>assistant<|end_of_role|>
+
+===== zeroshot / diff + answer Yes =====
+<|start_of_role|>system<|end_of_role|>You are a precise cognitive-science annotator coding narrative clauses according to Zacks et al. (2009) Event Indexing criteria. Reply with only Yes or No.<|end_of_text|>
+<|start_of_role|>user<|end_of_role|>Narrative context so far:
+"Emma stood with Jack by Jack's locker."
+
+Target clause (the very next clause):
+"Jack checked the time."
+
+Situation dimension: Character
+Question: Is the subject of the target clause a different person from the subject of the immediately preceding clause?
+Answer with a single word: Yes or No.<|end_of_text|>
+<|start_of_role|>assistant<|end_of_role|>Yes<|end_of_text|>

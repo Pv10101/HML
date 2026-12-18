@@ -1,0 +1,92 @@
+# protocol.yaml — run r01_scaleup
+# Written 2026-12-17T22:05-05:00, BEFORE any score from the new models was produced or read.
+# Operating instructions: character_shift_agent.md (repo root). Deviations are listed under `deviations`.
+# Any later change to a decision below gets a new run_id plus a rationale (see changes: at the bottom).
+
+run_id: r01_scaleup
+created: 2026-12-17T22:05:00-05:00
+code_revision_at_start: 2e1b728dea46a0a891a6464d5cce77abedf7415f   # branch causal-scale-up
+seeds: {ordering: 1729, controls: 1730, resampling: 1731}
+
+models:   # roster replaced by researcher instruction 2026-12-17 (Llama access pending)
+  primary_behavior:   {id: mistralai/Mistral-7B-Instruct-v0.3,  revision: c170c708c41dac9275d15a8fff4eca08d52bab71, blocks: 32}
+  primary_internal:   {id: ibm-granite/granite-3.3-2b-instruct, revision: 707f574c62054322f6b5b04b6d075f0a8f05e0f0, blocks: 40}
+  replication:        {id: ibm-granite/granite-3.3-8b-instruct, revision: 51dd4bc2ade4059a6bd87649d68aa11e4fb2529b, blocks: 40}
+  conditional_scale:  {id: microsoft/phi-4,                     revision: 2db69c1c3e91a05d2c64a3185acfbaf36f744e25, blocks: 40,
+                       run_if: "dev screen route is 'weak' (or format_check unresolved) for ALL of Mistral-7B, granite-2B, granite-8B in BOTH zero-shot and four-shot"}
+  historical_only:    {id: unsloth/Llama-3.2-1B-Instruct, note: "prior pilot; CPU audit of saved outputs only, no new runs"}
+  precision: {weights: bfloat16, reductions_and_audits: float32, near_tie_replay: float64-on-cpu for |r| < 1e-2}
+  depth_rule_counts_blocks_from: 1   # B0 := raw token embedding E; Bk := residual after decoder block k; BL+norm := final normalized state
+
+prompts:
+  source: causal/prompts.py (unchanged wording)
+  conditions: [zeroshot, fewshot4]   # fewshot4 = prompts.FEWSHOT, fixed order
+  primary_questions: {different: diff, same: same}   # co-primary
+  secondary_question: team            # CharacterNew definition
+  control_questions: [mentioned, tense]
+  chat_template: "each model's own tokenizer chat template, add_generation_prompt=True; system message passed as role=system; if a template rejects role=system, the system text is prepended to the user message and this is logged per model"
+  date_pin: "date_string='26 Jul 2024' passed to every template (ignored by templates that do not use it); any template that inserts a run-time date is checked by hashing the rendered prefix across two calls"
+  answer_tokens: "context-dependent: the first token of tokenize(prompt + 'Yes') minus tokenize(prompt), likewise for 'No'; if either answer needs more than one token, teacher-forced sequence log-prob is used and logged as a variant"
+
+data:
+  trainside: {path: causal/data/stimuli_trainside.csv, sha256_lf: a6479a02d034d19d4a61835637202bffa9c5ba12639c69b0d3de7981e21ba976,
+              sha256_crlf: f67c354936fc228346c84a7327a1d5a2387831c6a1ee134527feeb9f83e1e9af}
+  sealed:    {path: causal/data/sealed/stimuli_sealed.csv, sha256_lf: d6763db208e51362d3d6372f4c769219b39c8ca61e07f8723f7ae86090655b2c,
+              sha256_crlf: 0cf94c52e45c8736f720c8c17c4ed4a90eacdffa29e8cf34d2d9fe073bf2cd8f,
+              access: "hash check only until confirmation.lock.json is written AND the researcher approves; this run stops before sealed evaluation"}
+  manifest_hash_note: "manifest.json hashes match the CRLF form; the checked-out files are LF (git normalisation). Contents verified identical."
+  splits: {train: "10 constructions / 120 pairs", dev: "6 / 72", sealed: "6 families / 72"}
+  token_positions: "recomputed per tokenizer from the text columns; stored Llama positions are never reused for other tokenizers"
+  multi_token_subjects: "last subtoken of the annotated span"
+  fewshot_exclusion: "train pairs whose prior+target text (either story) equals a demonstration are dropped from fitting/training diagnostics in the four-shot condition; effective n is reported"
+
+screen:
+  scorer: score_shift_screen.py (shift-screen-v1), dev only, one CSV per model x prompt condition
+  thresholds: "as in score_shift_screen.LIMITS (proposed defaults, frozen here)"
+  routes: [behavior, graded, format_check, weak]; incomplete -> pending (no route)
+  priority: "Mistral-7B is the prespecified behavioral model; zero-shot preferred if it passes, then four-shot. If Mistral fails both, granite-8B then granite-2B may serve as a separately named behavioral case study, in that order."
+  tie_tol: 1.0e-6
+
+study_B_readout:
+  endpoint: "last token of the target clause (incl. final punctuation), output of block ceil(0.75*L)"
+  endpoints_by_model: {Mistral-7B: B24, granite-2B: B30, granite-8B: B30, phi-4: B30}
+  probe: "L2 logistic regression; one record per unique pre-question prefix; train-only centering+scaling; class_weight=balanced; C in {0.01,0.1,1,10} chosen by leave-one-training-construction-out mean log loss, ties -> smaller C"
+  usability: {pair_correct_min: 60, story_auroc_min: 0.75, constructions_positive_min: 5}
+  alternatives_in_order: ["clause end after ceil(0.50*L)", "clause end after BL"]
+  cross_check: "mean-difference readout; disjoint construction-half fits with swapped halves"
+
+sites:
+  anchor: "target subject (last subtoken) after block ceil(0.25*L)"   # Mistral B8, granite B10, phi-4 B10
+  selection: "train rank by mean signed whole-state patch effect at target-subject blocks (ties -> earlier); top 3 + anchor; dev picks one: largest mean effect among candidates positive in both donor directions and >= 4/6 constructions (A additionally: positive under both wordings). Else anchor, localization inconclusive."
+  must_precede_readout: true
+
+interventions:
+  direction: "unit vector of construction-equal-weighted mean of within-pair (h_shift - h_noshift), train, same model/prompt/block/hook/role"
+  operators: [whole_state_patch, direction_patch, mean_ablation, steering, leace]
+  steering_alphas: [-2, -1, -0.5, 0, 0.5, 1, 2]
+  controls: {random_directions: 200, rotated_learned_change: 200, shuffled_label_directions: 200, order_direction: true,
+             order_residualized_shift: true, same_label_distractor_donors: true, same_label_identity_donors: true,
+             control_questions: [mentioned, tense], erasure_diagnostic_probe: true}
+
+primary_contrasts:
+  A: "Mistral-7B, first condition routed 'behavior' (zero-shot first): mean ablation at frozen subject site vs size-matched random; D averaged equally over both wordings"
+  B: "granite-2B zero-shot: mean ablation at frozen subject site vs size-matched random; outcome = frozen readout log-odds"
+  multiplicity: "Holm across the (at most two) primary contrasts"
+  inference: "10,000 hierarchical bootstrap replicates (construction/family, then matched unit); seed 1731; descriptive on train/dev; inferential only on sealed (not run in this session)"
+
+autonomy:
+  stop_before_sealed: true    # researcher instruction 2026-12-17
+  zacks_spans: "parser-only (spaCy) exploratory; no human review available in this run"
+  compute: "sbatch pinned to atl1-1-03-004-27-0 (8x L40S 48GB)"
+
+known_before_this_run:   # from the researcher's summary and repo files; NOT re-derived yet
+  llama1b_zeroshot_dev: "pair acc .56/.58, balanced .51/.53, gaps ~0, high mass; mention/tense .90/.93"
+  llama1b_fewshot_dev:  "complete (1920 rows, CPU). diff pair .58 bal .50 gap +.002; same pair .42 bal .50 gap -.020; mass ~.999 (from summary.json)"
+  llama1b_probe: "'layer 0' in probe_check.py = output of decoder block 1 (hooks on model.model.layers), so relabel to B1. Subject-site pair acc reported .75 at B1"
+  hash_note: "see data.manifest_hash_note"
+
+deviations:
+  - "Model roster replaced (Llama -> Mistral/granite/phi-4) by researcher; Llama results historical only."
+  - "Sealed confirmation and natural-transfer human review deferred: this session stops at the confirmation lock."
+
+changes: []

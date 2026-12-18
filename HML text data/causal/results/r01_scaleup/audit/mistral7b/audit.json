@@ -1,0 +1,418 @@
+{
+  "answer_ids": {
+    "fewshot4/diff": {
+      "decoded_yes_answer": [
+        "Yes",
+        "</s>"
+      ],
+      "multi": false,
+      "no": [
+        2538
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        6360
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "fewshot4/mentioned": {
+      "decoded_yes_answer": [
+        "Yes",
+        "</s>"
+      ],
+      "multi": false,
+      "no": [
+        2538
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        6360
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "fewshot4/same": {
+      "decoded_yes_answer": [
+        "Yes",
+        "</s>"
+      ],
+      "multi": false,
+      "no": [
+        2538
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        6360
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "fewshot4/team": {
+      "decoded_yes_answer": [
+        "Yes",
+        "</s>"
+      ],
+      "multi": false,
+      "no": [
+        2538
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        6360
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "fewshot4/tense": {
+      "decoded_yes_answer": [
+        "Yes",
+        "</s>"
+      ],
+      "multi": false,
+      "no": [
+        2538
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        6360
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "zeroshot/diff": {
+      "decoded_yes_answer": [
+        "Yes",
+        "</s>"
+      ],
+      "multi": false,
+      "no": [
+        2538
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        6360
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "zeroshot/mentioned": {
+      "decoded_yes_answer": [
+        "Yes",
+        "</s>"
+      ],
+      "multi": false,
+      "no": [
+        2538
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        6360
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "zeroshot/same": {
+      "decoded_yes_answer": [
+        "Yes",
+        "</s>"
+      ],
+      "multi": false,
+      "no": [
+        2538
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        6360
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "zeroshot/team": {
+      "decoded_yes_answer": [
+        "Yes",
+        "</s>"
+      ],
+      "multi": false,
+      "no": [
+        2538
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        6360
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "zeroshot/tense": {
+      "decoded_yes_answer": [
+        "Yes",
+        "</s>"
+      ],
+      "multi": false,
+      "no": [
+        2538
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        6360
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    }
+  },
+  "checks": {
+    "answer_ids_constant": true,
+    "answer_single_token": true,
+    "prefix_question_independent_fewshot4": true,
+    "prefix_question_independent_zeroshot": true,
+    "render_deterministic_fewshot4": true,
+    "render_deterministic_zeroshot": true
+  },
+  "coverage": {
+    "fewshot4": {
+      "aligned": 125,
+      "by_split": {
+        "dev": {
+          "count": 72,
+          "sum": 48
+        },
+        "train": {
+          "count": 120,
+          "sum": 77
+        }
+      },
+      "misaligned": [
+        "C10_followed_i2_canon",
+        "C10_followed_i3_canon",
+        "C10_followed_i4_canon",
+        "C10_followed_i5_canon",
+        "C11_borrowed_i0_canon",
+        "C11_borrowed_i1_canon",
+        "C11_borrowed_i3_canon",
+        "C11_borrowed_i4_canon",
+        "C12_painted_i1_canon",
+        "C12_painted_i2_canon",
+        "C12_painted_i3_canon",
+        "C12_painted_i4_canon",
+        "C13_cooked_i2_canon",
+        "C13_cooked_i3_canon",
+        "C13_cooked_i4_canon",
+        "C13_cooked_i5_canon",
+        "C14_danced_i0_canon",
+        "C14_danced_i1_canon",
+        "C14_danced_i2_canon",
+        "C14_danced_i3_canon",
+        "C14_danced_i4_canon",
+        "C14_danced_i5_canon",
+        "C15_boxes_i0_canon",
+        "C15_boxes_i1_canon",
+        "C15_boxes_i2_canon",
+        "C15_boxes_i4_canon",
+        "C15_boxes_i5_canon",
+        "C16_umbrella_i1_canon",
+        "C16_umbrella_i2_canon",
+        "C16_umbrella_i4_canon",
+        "C16_umbrella_i5_canon",
+        "C1_with_loc_i0_canon",
+        "C1_with_loc_i1_canon",
+        "C1_with_loc_i2_canon",
+        "C1_with_loc_i3_canon",
+        "C1_with_loc_i4_canon",
+        "C1_with_loc_i5_canon",
+        "C2_talk_about_i0_canon",
+        "C2_talk_about_i1_canon",
+        "C2_talk_about_i2_canon",
+        "C2_talk_about_i4_canon",
+        "C2_talk_about_i5_canon",
+        "C4_ditransitive_i0_canon",
+        "C4_ditransitive_i2_canon",
+        "C4_ditransitive_i3_canon",
+        "C4_ditransitive_i5_canon",
+        "C5_passive_i0_canon",
+        "C5_passive_i1_canon",
+        "C5_passive_i2_canon",
+        "C5_passive_i3_canon",
+        "C6_together_i0_canon",
+        "C6_together_i2_canon",
+        "C6_together_i3_canon",
+        "C6_together_i5_canon",
+        "C7_passive_letter_i0_canon",
+        "C7_passive_letter_i1_canon",
+        "C7_passive_letter_i4_canon",
+        "C7_passive_letter_i5_canon",
+        "C8_nextto_i0_canon",
+        "C8_nextto_i1_canon",
+        "C8_nextto_i4_canon",
+        "C8_nextto_i5_canon",
+        "C9_chess_i0_canon",
+        "C9_chess_i1_canon",
+        "C9_chess_i3_canon",
+        "C9_chess_i4_canon",
+        "C9_chess_i5_canon"
+      ],
+      "pairs": 192,
+      "subject_pieces": {
+        "1": 248,
+        "2": 136
+      },
+      "subject_tok_clean": 1.0,
+      "target_end_tokens": {
+        ".\"": 384
+      }
+    },
+    "zeroshot": {
+      "aligned": 125,
+      "by_split": {
+        "dev": {
+          "count": 72,
+          "sum": 48
+        },
+        "train": {
+          "count": 120,
+          "sum": 77
+        }
+      },
+      "misaligned": [
+        "C10_followed_i2_canon",
+        "C10_followed_i3_canon",
+        "C10_followed_i4_canon",
+        "C10_followed_i5_canon",
+        "C11_borrowed_i0_canon",
+        "C11_borrowed_i1_canon",
+        "C11_borrowed_i3_canon",
+        "C11_borrowed_i4_canon",
+        "C12_painted_i1_canon",
+        "C12_painted_i2_canon",
+        "C12_painted_i3_canon",
+        "C12_painted_i4_canon",
+        "C13_cooked_i2_canon",
+        "C13_cooked_i3_canon",
+        "C13_cooked_i4_canon",
+        "C13_cooked_i5_canon",
+        "C14_danced_i0_canon",
+        "C14_danced_i1_canon",
+        "C14_danced_i2_canon",
+        "C14_danced_i3_canon",
+        "C14_danced_i4_canon",
+        "C14_danced_i5_canon",
+        "C15_boxes_i0_canon",
+        "C15_boxes_i1_canon",
+        "C15_boxes_i2_canon",
+        "C15_boxes_i4_canon",
+        "C15_boxes_i5_canon",
+        "C16_umbrella_i1_canon",
+        "C16_umbrella_i2_canon",
+        "C16_umbrella_i4_canon",
+        "C16_umbrella_i5_canon",
+        "C1_with_loc_i0_canon",
+        "C1_with_loc_i1_canon",
+        "C1_with_loc_i2_canon",
+        "C1_with_loc_i3_canon",
+        "C1_with_loc_i4_canon",
+        "C1_with_loc_i5_canon",
+        "C2_talk_about_i0_canon",
+        "C2_talk_about_i1_canon",
+        "C2_talk_about_i2_canon",
+        "C2_talk_about_i4_canon",
+        "C2_talk_about_i5_canon",
+        "C4_ditransitive_i0_canon",
+        "C4_ditransitive_i2_canon",
+        "C4_ditransitive_i3_canon",
+        "C4_ditransitive_i5_canon",
+        "C5_passive_i0_canon",
+        "C5_passive_i1_canon",
+        "C5_passive_i2_canon",
+        "C5_passive_i3_canon",
+        "C6_together_i0_canon",
+        "C6_together_i2_canon",
+        "C6_together_i3_canon",
+        "C6_together_i5_canon",
+        "C7_passive_letter_i0_canon",
+        "C7_passive_letter_i1_canon",
+        "C7_passive_letter_i4_canon",
+        "C7_passive_letter_i5_canon",
+        "C8_nextto_i0_canon",
+        "C8_nextto_i1_canon",
+        "C8_nextto_i4_canon",
+        "C8_nextto_i5_canon",
+        "C9_chess_i0_canon",
+        "C9_chess_i1_canon",
+        "C9_chess_i3_canon",
+        "C9_chess_i4_canon",
+        "C9_chess_i5_canon"
+      ],
+      "pairs": 192,
+      "subject_pieces": {
+        "1": 248,
+        "2": 136
+      },
+      "subject_tok_clean": 1.0,
+      "target_end_tokens": {
+        ".\"": 384
+      }
+    }
+  },
+  "date_strings_in_prompt": [],
+  "env": {
+    "argv": [
+      "sx_audit.py",
+      "--model",
+      "mistral7b",
+      "--cpu-only"
+    ],
+    "cuda": "12.4",
+    "git_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "git_rev": "2e1b728dea46a0a891a6464d5cce77abedf7415f",
+    "host": "login-ice-gnr-1.pace.gatech.edu",
+    "python": "3.11.9",
+    "slurm_job": null,
+    "torch": "2.5.1+cu124",
+    "transformers": "4.51.3"
+  },
+  "fewshot_demo_pairs_in_train": [],
+  "model": {
+    "id": "mistralai/Mistral-7B-Instruct-v0.3",
+    "rev": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "role": "primary_behavior"
+  },
+  "naive_ids_old_code": {
+    "match_context": true,
+    "no": 2538,
+    "yes": 6360
+  },
+  "no_id": 2538,
+  "notes": [],
+  "template_note": "system role accepted",
+  "yes_id": 6360
+}

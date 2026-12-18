@@ -1,0 +1,280 @@
+{
+  "answer_ids": {
+    "fewshot4/diff": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "fewshot4/mentioned": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "fewshot4/same": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "fewshot4/team": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "fewshot4/tense": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "zeroshot/diff": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "zeroshot/mentioned": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "zeroshot/same": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "zeroshot/team": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "zeroshot/tense": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    }
+  },
+  "checks": {
+    "answer_ids_constant": true,
+    "answer_single_token": true,
+    "prefix_question_independent_fewshot4": true,
+    "prefix_question_independent_zeroshot": true,
+    "render_deterministic_fewshot4": true,
+    "render_deterministic_zeroshot": true
+  },
+  "coverage": {
+    "fewshot4": {
+      "aligned": 192,
+      "by_split": {
+        "dev": {
+          "count": 72,
+          "sum": 72
+        },
+        "train": {
+          "count": 120,
+          "sum": 120
+        }
+      },
+      "misaligned": [],
+      "pairs": 192,
+      "subject_pieces": {
+        "1": 384
+      },
+      "subject_tok_clean": 1.0,
+      "target_end_tokens": {
+        ".\"\n\n": 384
+      }
+    },
+    "zeroshot": {
+      "aligned": 192,
+      "by_split": {
+        "dev": {
+          "count": 72,
+          "sum": 72
+        },
+        "train": {
+          "count": 120,
+          "sum": 120
+        }
+      },
+      "misaligned": [],
+      "pairs": 192,
+      "subject_pieces": {
+        "1": 384
+      },
+      "subject_tok_clean": 1.0,
+      "target_end_tokens": {
+        ".\"\n\n": 384
+      }
+    }
+  },
+  "date_strings_in_prompt": [],
+  "env": {
+    "argv": [
+      "sx_audit.py",
+      "--model",
+      "phi4",
+      "--cpu-only"
+    ],
+    "cuda": "12.4",
+    "git_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "git_rev": "2e1b728dea46a0a891a6464d5cce77abedf7415f",
+    "host": "login-ice-gnr-1.pace.gatech.edu",
+    "python": "3.11.9",
+    "slurm_job": null,
+    "torch": "2.5.1+cu124",
+    "transformers": "4.51.3"
+  },
+  "fewshot_demo_pairs_in_train": [],
+  "model": {
+    "id": "microsoft/phi-4",
+    "rev": "2db69c1c3e91a05d2c64a3185acfbaf36f744e25",
+    "role": "conditional_scale"
+  },
+  "naive_ids_old_code": {
+    "match_context": true,
+    "no": 2822,
+    "yes": 9642
+  },
+  "no_id": 2822,
+  "notes": [],
+  "template_note": "system role accepted",
+  "yes_id": 9642
+}
