@@ -248,6 +248,19 @@ def main():
             hx.append(dict(logistic_half=halves[h], direction_half=halves[1 - h],
                            cos_logistic_vs_direction=cos, dev=pair_stats(dv, zz[dv.row])))
         res["construction_halves"] = hx
+        # out-of-fold readouts for ranking TRAIN sites in Study B: for each train construction c, a
+        # fresh readout fitted on the other nine with inner grouped C selection
+        oof = {}
+        (out / "oof").mkdir(exist_ok=True)
+        for c in cons:
+            rest = tr[tr.construction != c]
+            Cc, _ = choose_C(X[rest.row], rest.label.to_numpy(), rest.construction.to_numpy())
+            mean, scale, coef, b = fit_logistic(X[rest.row], rest.label.to_numpy(), C=Cc)
+            r_c = FrozenReadout(mean, scale, coef, b, Cc, chosen[1].block, "pos_target_end", rest.story_id.tolist())
+            r_c.save(out / "oof" / f"{c}.npz")
+            held = tr[tr.construction == c]
+            oof[c] = dict(C=Cc, heldout=pair_stats(held, r_c.decision(X[held.row])))
+        res["oof_readouts"] = oof
     S.write_json(out / "readout_audit.json", res)
     best = cur.loc[cur.groupby("site").dev_pair_acc.idxmax()][["site", "block", "dev_pair_acc", "dev_story_auroc"]]
     print(best.to_string(index=False))

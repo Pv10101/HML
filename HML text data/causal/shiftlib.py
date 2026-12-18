@@ -351,6 +351,33 @@ class Edit:
         self.h = []
 
 
+class RowEdit:
+    """Per-batch-row edits: items = list of (row, block k>=1, pos, fn) where fn maps the [d] vector
+    at (row, pos) after block k to its replacement. Rows without items are untouched."""
+
+    def __init__(self, model, items):
+        self.model, self.h = model, []
+        self.by_k = {}
+        for row, k, pos, fn in items:
+            self.by_k.setdefault(k, []).append((row, pos, fn))
+
+    def __enter__(self):
+        for k, lst in self.by_k.items():
+            def hook(m, i, o, lst=lst):
+                h = o[0] if isinstance(o, tuple) else o
+                h = h.clone()
+                for row, pos, fn in lst:
+                    h[row, pos] = fn(h[row, pos].float()).to(h.dtype)
+                return (h,) + tuple(o[1:]) if isinstance(o, tuple) else h
+            self.h.append(blocks(self.model)[k - 1].register_forward_hook(hook))
+        return self
+
+    def __exit__(self, *a):
+        for x in self.h:
+            x.remove()
+        self.h = []
+
+
 class Stop(Exception):
     pass
 
