@@ -48,10 +48,11 @@ def run(m, p):
             X = np.asarray(A[tr.row.to_numpy(), si, k], np.float32)
             for target in ("prior_subject", "target_name"):
                 y = tr[target].map(nid).to_numpy()
-                alt = np.where(tr[target] == tr.prior_subject, tr.other, tr.prior_subject)
-                alt = np.where(tr[target] == tr.target_name, np.where(tr.other == tr.target_name, tr.prior_subject, tr.other), alt) \
-                    if target == "target_name" else alt
+                # the story's other candidate: names are {target_name, other}; prior_subject is one of them
+                alt = (np.where(tr.prior_subject == tr.target_name, tr.other, tr.target_name) if target == "prior_subject"
+                       else tr.other.to_numpy())
                 alt = pd.Series(alt).map(nid).to_numpy()
+                assert (alt != y).all(), "alternative equals the correct name"
                 hit = np.zeros(len(tr))
                 for c in tr.construction.unique():
                     te = (tr.construction == c).to_numpy()

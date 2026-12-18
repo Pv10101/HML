@@ -112,3 +112,49 @@ New analyses are all EXPLORATORY unless they are the existing protocol contrasts
 recency-interventions (`sx_recint.py`, granite-2B zs B13; recency direction from a separate counterbalanced TRAIN set with predicates rotated, 0 overlap with the challenge), retrieval diagnostic (`sx_retrieval.py`, 3 models, dev), identity accessibility (`sx_identity.py`, CPU, train LOCO), calibration (`sx_calib.py`, CPU), cross-layer/cross-prompt (`sx_xlayer.py`, CPU), subspace (`sx_subspace.py`), Zacks parser-only transfer (`sx_zacks_annot.py` → `sx_zacks.py` → `sx_zacks_report.py`), morning report (`sx_report.py`).
 - `sx_calib.py` first run failed (`C.eval` is the pandas method, not the column); fixed and rerun. `sx_subspace.py` first run failed (float pair indices); fixed and resubmitted.
 - Zacks annotation ran on the login node (spaCy small, <1 min CPU). Eligibility frozen before any model run: sha256 f11b8a17…; 558 eligible (explicit subject), 195 behaviour-only (implied subject), 4 excluded (initial clauses). human_reviewed = false.
+
+## 2026-12-18 00:15 · Recency intervention study (exploratory; granite-2B zs, B13, target-subject site)
+Directions fitted on TRAIN only: shift (original train mean-diff), order, recency (separate counterbalanced train set, 480 stories, 0 overlap with challenge). cos(recency, shift) = +.17, cos(order, shift) = −.54, cos(recency, order) = −.07.
+D vs size-matched rotated controls (dev; G = shift − no_shift gap; positive D = edit shrinks the gap):
+- Frozen B30 readout: shift +1.29 [0.99, 1.59] (orig dev), +1.22 (recency dev), the same whether or not the shift target is the last-mentioned name. Recency −0.01…−0.08 (≈0). Order +0.05…+0.09 (CI includes 0).
+- Answer 'diff': shift +0.08 [0.04, 0.12] orig, +0.10 recency dev. Recency: +0.15 [0.09, 0.21] when the target is NOT last; −0.20 [−0.25, −0.15] when it IS last (removing the recency component improves discrimination where clean behaviour fails).
+- Answer 'same': shift +0.36 [0.22, 0.48] orig; recency +0.27 (not last) vs −0.40 [−0.50, −0.32] (last).
+- Direction patch (shift): readout P 1.58–1.66; answers 0.10–0.48. Recency steering ±1 SD: readout |Δ| ≤ .07, answers ±0.1–0.2.
+Reading: the readout carries the shift variable and ignores recency; the answer pathway mixes shift and recency information present at the same token. This matches the recency-challenge behaviour (35/72 when the target is last). Caveats: answer effects are small (0.1–0.4 logits) and near the per-story bf16 noise (SD ~0.1, unbiased), and the recency direction comes from a different stimulus family.
+
+## 2026-12-18 00:20 · Subspace analysis (conditional item 12, exploratory; granite-2B zs B13, dev)
+Subspaces fitted on TRAIN within-pair differences (uncentred SVD), plus the regularised probe direction; 50 random orthonormal k-frames per subspace as size-matched controls.
+- Readout D vs rotated: meandiff (rank 1) +1.30 [1.01, 1.60] (22% of G); pca2 +1.32; pca4 +1.36; pca8 +1.42 [1.11, 1.73] (24%). L2 probe direction +0.61 [0.49, 0.75] (10%; cos .69 with meandiff).
+- Answers: 'diff' meandiff +0.08 → pca8 +0.13; 'same' +0.36 → +0.54. Probe direction ~0.
+- Reading: extra linear dimensions of the within-pair difference add almost nothing. Mean ablation of a rank-k subspace is not the missing ingredient. For comparison on the per-story patch scale: direction patching (swapping only the shift projection with the partner's) gives readout P = 1.66 vs whole-state patching P = 2.63 at B13, so one direction carries ~63% of the whole-state swap. Mean-ablation (to the train mean) is a weaker intervention than a swap. The primary rank-1 result is unchanged.
+- Zacks: the first granite-2B/Mistral runs failed (`r.item` is the pandas Series method, not the column); fixed and resubmitted (7823434/7823436). No outputs were produced.
+
+## 2026-12-18 00:50 · Cross-condition Study-B interventions (frozen readout endpoint, dev)
+- granite-2B four-shot, B15 (selected): clean G +6.51; D vs rotated **+2.33 [2.03, 2.62]** (36% of G).
+- Mistral-7B zero-shot, B13 (selected): clean G +10.76; D vs rotated **+5.79 [5.08, 6.54]** (54% of G).
+- Site selections: granite-8B zs B13, Mistral fs B13 (both "selected").
+The learned-direction effect replicates across prompt formats and across models.
+
+## 2026-12-18 00:50 · Zacks granite-2B (EXPLORATORY, parser-only spans, zero-shot frame, immediately preceding clause)
+- Behaviour vs human CharacterNew (753 clauses with a predecessor, 225 positive): team AUROC .78 (bal .75), same .79 (bal .72), diff .71 (bal .54, Yes 90%), team with 3-clause context .75. Goal wording vs Goal: AUROC .47 (chance).
+- Frozen synthetic readout at the clause end: AUROC .85 (all) / .82 (eligible) for CharacterNew, .68 for Goal. Correlation with the diff answer r = .30.
+- Lexical/context baselines: named subject .78, sentence start .74, begins "Raymond" .66, capitalised name .59. The readout beats the best single baseline only modestly (.85 vs .78).
+- Frozen B13 ablation vs 50 rotated controls (558 eligible, class-balanced margin): readout +0.063 [0.050, 0.074]; team +0.073; same +0.047; diff +0.015; goal −0.009. Consistent in every leave-one-story-out fold. The effect is real in sign but tiny next to synthetic (+1.28 on the gap scale).
+- Analysis-script fixes: clean-only questions skipped in the ablation loop; projection ranges taken from 'diff' rows. Analysis code only, no data changed.
+
+## 2026-12-18 01:20 · granite-2B behavioural intervention at B13 (bf16, dev; same forward passes as the readout)
+- PRIMARY behavioural contrast (D vs rotated, averaged over the diff and same wordings): **+0.216 [0.153, 0.276]**. Leave-one-construction-out estimates range 0.197–0.235.
+- Per wording, D vs rotated: diff +0.078 [0.039, 0.119] (G 0.27); same +0.354 [0.217, 0.477] (G 1.77); team +0.766 [0.663, 0.874] (G 1.78). Readout on the same runs +1.28 (identical to the readout-only run).
+- Shuffled-label controls are weaker but non-zero: diff +0.035, same +0.26, team +0.50. Ablating the order direction moves the answers somewhat: diff +0.085, same −0.10, team +0.16.
+- Steering is monotone on all wordings (team −0.49 … +0.95 for α −2 … +2).
+- Control-question selectivity (learned − rotated drop in correct-answer margin): tense +0.003, tense_future +0.046, mentioned_absent −0.004, but **mentioned +0.11**. The edit at the subject token also slightly perturbs whether the other name counts as "mentioned", so the edit is not perfectly specific.
+- Behavioural effects are 0.08–0.8 logits. The numerics audit puts per-story bf16 noise at SD ~0.1 (unbiased); with 72 pairs, noise SE is ≈0.01, well inside the CIs. FP32 replicate still running.
+- Anchor sites (readout): Mistral zs B8 +1.12 [0.91, 1.35]; granite-2B fs B10 +0.49 [0.38, 0.63].
+
+## 2026-12-18 01:20 · Zacks Mistral-7B (EXPLORATORY, parser-only)
+- Behaviour vs CharacterNew (753): diff AUROC .85 (bal .63, Yes 81%), team .82, team_ctx3 .79, same .72 (Yes 4%). Goal .60.
+- Frozen synthetic readout: AUROC .68 (all) / .66 (eligible). Weaker than granite-2B's .85 and below the named-subject baseline .78. The Mistral readout transfers less well to natural text.
+- Frozen B13 ablation (558 eligible): readout margin +0.144 [0.112, 0.175]; diff +0.029, same +0.020, team +0.027; goal +0.006 (CI includes 0). Stable across leave-one-story-out. Post-ablation projection collapses to the train mean (−0.044) from a pre range of −1.00…1.09.
+
+## 2026-12-18 01:20 · Identity analysis INVALID (v1), rerun
+- Bug in `sx_identity.py`: for shift stories the comparison name was the prior subject itself (`other` = prior subject in shift stories), so prior-subject accuracy was 0 by construction. The v1 outputs are kept in identity/_invalid_v1 and excluded from the report. Fixed (alternative = the story's other name, with an assert) and resubmitted (7824128).

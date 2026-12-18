@@ -87,11 +87,13 @@ def analyse(m):
     summ["char_x_goal_eligible"] = pd.crosstab(cells.CharacterNew, cells.Goal).to_dict()
     E = R[R.inclusion == "eligible"]
     if (E.op == "ablate:learned").any():
-        proj = E.drop_duplicates("item")[["proj_pre", "proj_post"]] if "proj_pre" in E else None
+        proj = E[E.question == "diff"].drop_duplicates("item")[["proj_pre", "proj_post"]] if "proj_pre" in E else None
         if proj is not None:
             summ["projection"] = dict(pre_min=float(proj.proj_pre.min()), pre_max=float(proj.proj_pre.max()),
                                       post_min=float(proj.proj_post.min()), post_max=float(proj.proj_post.max()))
         for q, g in E.groupby("question"):
+            if not (g.op == "ablate:learned").any():
+                continue
             ylab = "y_goal" if q == "goal_x" else "y_char"
             sign = 2 * g[ylab] - 1
             g = g.assign(margin=sign * g.s_adj, ro_margin=sign * g.ro_adj)
@@ -116,7 +118,7 @@ def analyse(m):
                     leave_one_story_out={st: bal(D[D.story != st]) for st in D.story.unique()},
                     by_class={int(k): float(v) for k, v in D.groupby("y").D.mean().items()}, n_items=int(len(D)))
         # Character x Goal: movement of character vs goal answers under the same edit
-        mv = E.pivot_table(index=["item", "question"], columns="op", values="s_adj", aggfunc="mean")
+        mv = E[E.question.isin(["diff", "same", "team", "goal_x"])].pivot_table(index=["item", "question"], columns="op", values="s_adj", aggfunc="mean")
         mv = (mv["ablate:learned"] - mv["rotated"]).unstack()
         mv = mv.join(I[["CharacterNew", "Goal"]])
         summ["char_x_goal_movement"] = {f"C{c}G{g_}": dict(n=int(len(h)), d_diff=float(h["diff"].mean()),

@@ -127,10 +127,10 @@ def main():
     per = a.batch - 1
     t0 = time.time()
     for n, r in I.iterrows():
-        if r.item in done:
+        if r["item"] in done:
             continue
         recs = []
-        base = dict(item=r.item, story=r.story, inclusion=r.inclusion, subj_type=r.subj_type)
+        base = dict(item=r["item"], story=r.story, inclusion=r.inclusion, subj_type=r.subj_type)
         ids, pos = prompt_and_pos(r, "team", r.prev3_text)
         rr, rd, ms = run(torch.tensor([ids], device="cuda"), [], pos["end"], 1)
         recs.append(dict(base, question="team_ctx3", op="clean", j=0, batch=0, r=float(rr[0]), r_cb=float(rr[0]),
