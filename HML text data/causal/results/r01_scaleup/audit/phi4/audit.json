@@ -38,6 +38,25 @@
         "Yes"
       ]
     },
+    "fewshot4/mentioned_absent": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
     "fewshot4/same": {
       "decoded_yes_answer": [
         "Yes",
@@ -95,6 +114,25 @@
         "Yes"
       ]
     },
+    "fewshot4/tense_future": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
     "zeroshot/diff": {
       "decoded_yes_answer": [
         "Yes",
@@ -115,6 +153,25 @@
       ]
     },
     "zeroshot/mentioned": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "zeroshot/mentioned_absent": {
       "decoded_yes_answer": [
         "Yes",
         "<|im_end|>"
@@ -172,6 +229,25 @@
       ]
     },
     "zeroshot/tense": {
+      "decoded_yes_answer": [
+        "Yes",
+        "<|im_end|>"
+      ],
+      "multi": false,
+      "no": [
+        2822
+      ],
+      "no_tok": [
+        "No"
+      ],
+      "yes": [
+        9642
+      ],
+      "yes_tok": [
+        "Yes"
+      ]
+    },
+    "zeroshot/tense_future": {
       "decoded_yes_answer": [
         "Yes",
         "<|im_end|>"
@@ -254,8 +330,8 @@
       "--cpu-only"
     ],
     "cuda": "12.4",
-    "git_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "git_rev": "2e1b728dea46a0a891a6464d5cce77abedf7415f",
+    "git_diff_sha256": "25931e5c7acdbc4e88ec58a6b251491a355bd6279accdd00c713d5eac6c2e797",
+    "git_rev": "a0628a8b1120b8b30f420daf26bc9d6263ab1a75",
     "host": "login-ice-gnr-1.pace.gatech.edu",
     "python": "3.11.9",
     "slurm_job": null,

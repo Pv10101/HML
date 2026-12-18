@@ -1,0 +1,145 @@
+{
+ "zeroshot": {
+  "n": 1920,
+  "stories": 384,
+  "per_q": {
+   "diff": 384,
+   "same": 384,
+   "team": 384,
+   "mentioned": 384,
+   "tense": 384
+  },
+  "log_odds_quantiles": {
+   "0.0": -0.6211,
+   "0.01": -0.373,
+   "0.25": -0.1134,
+   "0.5": 0.1026,
+   "0.75": 0.3663,
+   "0.99": 0.893,
+   "1.0": 1.1262
+  },
+  "exact_zero": 0,
+  "near_tie_lt_0p01": 49,
+  "mass_quantiles": {
+   "0.0": 0.999,
+   "0.05": 0.9992,
+   "0.5": 0.9995
+  },
+  "yes_rate_by_q": {
+   "dev/diff": 0.062,
+   "dev/mentioned": 0.903,
+   "dev/same": 0.312,
+   "dev/team": 1.0,
+   "dev/tense": 0.931,
+   "train/diff": 0.021,
+   "train/mentioned": 0.842,
+   "train/same": 0.2,
+   "train/team": 0.988,
+   "train/tense": 0.862
+  },
+  "looks_like_logit_difference": true,
+  "route": "weak",
+  "pooled": {
+   "different": {
+    "pair_correct": 40,
+    "balanced_accuracy": 0.507,
+    "mean_gap": 0.002,
+    "median_mass": 0.999,
+    "yes_rate": 0.062,
+    "min_recall": 0.069
+   },
+   "same": {
+    "pair_correct": 42,
+    "balanced_accuracy": 0.535,
+    "mean_gap": 0.006,
+    "median_mass": 0.999,
+    "yes_rate": 0.312,
+    "min_recall": 0.347
+   }
+  },
+  "reversal_rate": 0.25
+ },
+ "fewshot4": {
+  "n": 1920,
+  "stories": 384,
+  "per_q": {
+   "diff": 384,
+   "same": 384,
+   "team": 384,
+   "mentioned": 384,
+   "tense": 384
+  },
+  "log_odds_quantiles": {
+   "0.0": 0.7173,
+   "0.01": 0.8715,
+   "0.25": 1.1718,
+   "0.5": 1.2778,
+   "0.75": 1.4061,
+   "0.99": 2.0797,
+   "1.0": 2.3699
+  },
+  "exact_zero": 0,
+  "near_tie_lt_0p01": 0,
+  "mass_quantiles": {
+   "0.0": 0.9988,
+   "0.05": 0.9991,
+   "0.5": 0.9995
+  },
+  "yes_rate_by_q": {
+   "dev/diff": 1.0,
+   "dev/mentioned": 1.0,
+   "dev/same": 1.0,
+   "dev/team": 1.0,
+   "dev/tense": 1.0,
+   "train/diff": 1.0,
+   "train/mentioned": 1.0,
+   "train/same": 1.0,
+   "train/team": 1.0,
+   "train/tense": 1.0
+  },
+  "looks_like_logit_difference": true,
+  "route": "weak",
+  "pooled": {
+   "different": {
+    "pair_correct": 42,
+    "balanced_accuracy": 0.5,
+    "mean_gap": 0.002,
+    "median_mass": 0.999,
+    "yes_rate": 1.0,
+    "min_recall": 0.0
+   },
+   "same": {
+    "pair_correct": 30,
+    "balanced_accuracy": 0.5,
+    "mean_gap": -0.02,
+    "median_mass": 0.999,
+    "yes_rate": 1.0,
+    "min_recall": 0.0
+   }
+  },
+  "reversal_rate": 0.0
+ },
+ "probe_check_relabelled": {
+  "pos_subject": {
+   "1": 0.75,
+   "2": 0.958,
+   "3": 1.0,
+   "4": 1.0,
+   "5": 1.0,
+   "6": 1.0,
+   "7": 0.944,
+   "8": 0.972
+  },
+  "pos_target_end": {
+   "1": 0.5,
+   "2": 0.667,
+   "3": 0.75,
+   "4": 1.0,
+   "5": 1.0,
+   "6": 1.0,
+   "7": 0.972,
+   "8": 0.972
+  }
+ },
+ "note": "logit_no set to 0 and logit_yes to stored log_odds: the scorer uses only the difference. Historical activations (.npy) were not transferred, so for Llama the B1-vs-E question is settled by code reading only: probe_check hooks decoder-layer outputs, so old layer 0 = B1. The E-tie test is run numerically on the new models."
+}

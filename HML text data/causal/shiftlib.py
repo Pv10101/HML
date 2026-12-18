@@ -167,10 +167,33 @@ def head_logits(model, h_final_normed):
 # ----------------------------------------------------------------------------- prompts
 _TEMPLATE_NOTES = {}
 
+# Added control questions (protocol change C1, 2026-12-17, before any new-model score): the two original
+# controls always have the answer Yes, so a Yes-biased model passes them. These use the same frames with
+# answer No. Registered into prompts.QUESTIONS for the sx_* pipeline only (old scripts unaffected unless
+# they import shiftlib).
+QUESTIONS.setdefault("mentioned_absent", dict(dimension="Character", polarity=0,
+                                              text=QUESTIONS["mentioned"]["text"]))
+QUESTIONS.setdefault("tense_future", dict(dimension="Tense", polarity=0, text=(
+    "Is the target clause written in the future tense?")))
+CONTROL_ANSWER = {"mentioned": 1, "tense": 1, "mentioned_absent": 0, "tense_future": 0}  # 1 = Yes correct
+
+
+def absent_name(row):
+    """Deterministic same-split pool name that does not occur in the story."""
+    from build_stimuli import POOLS
+    pool = POOLS["train" if row["split"] == "train" else "dev"]
+    text = " ".join(str(row.get(c, "")) for c in ("setup", "prior", "target"))
+    cands = [n for n in pool if not re.search(r"\b" + n + r"\b", text)]
+    h = int(hashlib.sha256(str(row["pair_id"]).encode()).hexdigest(), 16)
+    return cands[h % len(cands)]
+
 
 def render(tok, row, q, prompt_cond="zeroshot", answer=None):
     """Chat-rendered prompt string (generation prompt appended), or prompt+answer if answer given."""
     fewshot = prompt_cond == "fewshot4"
+    if q == "mentioned_absent":
+        row = dict(row)
+        row["other"] = absent_name(row)   # only the question uses `other`; context/target unchanged
     user = user_message(row, q, fewshot)
     msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}]
     kw = dict(tokenize=False, date_string="26 Jul 2024")

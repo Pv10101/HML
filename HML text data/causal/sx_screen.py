@@ -50,7 +50,9 @@ def metrics(rows):
             pol = S.polarity(q)
             m = dict(n=len(r), median_mass=float(r.yesno_mass.median()), yes_rate=float((r.r > 0).mean()))
             if pol == 0:
-                m["accuracy"] = float((r.r > 0).mean())  # correct answer is always Yes for both controls
+                yes_ok = S.CONTROL_ANSWER[q] == 1
+                m["accuracy"] = float(((r.r > 0) == yes_ok).mean())
+                m["correct_answer"] = "Yes" if yes_ok else "No"
             else:
                 s = pol * r.r
                 pred = s > 1e-6

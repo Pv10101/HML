@@ -26,3 +26,10 @@ Entries are in time order. Each entry gives a hypothesis or decision, what was d
 - Token alignment (pairs aligned outside name tokens, all / dev): granite-2B 127/42, granite-8B 127/42 (same tokenizer), Mistral 125/48, phi-4 192/72.
 - Clause-final token: granite and Mistral `."`. phi-4 `."\n\n` (the token also absorbs the blank-line separator, before "Situation dimension"). Recorded rather than changed.
 - The old code's context-free `encode("Yes")[0]` IDs happen to match the context-dependent IDs in all four tokenizers.
+
+## 2026-12-17 23:40 · Historical Llama-1B audit (CPU) and protocol change C1
+- Stored `log_odds` is a raw logit difference (|max| > 1; FP32 CPU run). No exact zeros. 49 near-ties (|r| < .01) in zero-shot, 0 in four-shot.
+- Re-scored with score_shift_screen.py (logit_no := 0, logit_yes := log_odds): **zero-shot → weak** (different: 40/72 pairs, bal .507, yes-rate .06; same: 42/72, bal .535; reversal .25). **Four-shot → weak**: the model answers **Yes on 100% of prompts for all five questions** in train and dev (bal .50, reversal 0).
+- The probe_check CSV relabelled to blocks: at the subject, B1 .75, B2 .96, B3+ 1.00. At the clause end, B1 .50, B3 .75, B4+ 1.00. Llama activations were not transferred, so the E-vs-B1 question is settled by code reading only: the hooks are on decoder-layer outputs, so the old "layer 0" = B1.
+- **Design flaw found:** both original control questions (mentioned, tense) always have the answer Yes, so the old control accuracies (.90/.93) cannot separate competence from Yes-bias. The four-shot model "passes" them by always saying Yes.
+- **Protocol change C1** (before any new score): added `mentioned_absent` and `tense_future`, both with answer No (see protocol.yaml `changes`). The original questions are kept.

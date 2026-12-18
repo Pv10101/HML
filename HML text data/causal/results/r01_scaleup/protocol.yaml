@@ -89,4 +89,10 @@ deviations:
   - "Model roster replaced (Llama -> Mistral/granite/phi-4) by researcher; Llama results historical only."
   - "Sealed confirmation and natural-transfer human review deferred: this session stops at the confirmation lock."
 
-changes: []
+changes:
+  - id: C1
+    when: 2026-12-17T23:40-05:00
+    before_any_new_score: true
+    what: "Added control questions mentioned_absent (same 'Is X mentioned' frame, X = same-split pool name absent from the story; answer No) and tense_future ('Is the target clause written in the future tense?'; answer No). Original five questions unchanged."
+    why: "Both original controls always have answer Yes (historical Llama-1B four-shot answered Yes to 100% of prompts and so 'passed' them). Protocol requires control answers to include both classes."
+    effect: "screen rows per model x prompt = 7 x 384 = 2688 (1920 for the original five); control metrics use the correct answer per question; behavior interventions score all seven questions." 

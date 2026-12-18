@@ -45,7 +45,7 @@ from build_stimuli import POOLS  # noqa: E402
 from sx_probes import FrozenReadout, choose_C, fit_logistic, order_dir, pair_stats, within_pair_dir  # noqa: E402
 
 ALPHAS = [-2, -1, -0.5, 0, 0.5, 1, 2]
-ALL_Q = ["diff", "same", "team", "mentioned", "tense"]
+ALL_Q = ["diff", "same", "team", "mentioned", "tense", "mentioned_absent", "tense_future"]
 
 
 def fit_dirs(X, tr, n_ctrl, d):

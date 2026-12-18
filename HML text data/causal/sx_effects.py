@@ -142,14 +142,14 @@ def patch_effects(R, endpoint):
 def control_selectivity(R):
     """Drop in correct-answer margin on character vs control questions, learned minus rotated."""
     out = {}
-    for q in ["diff", "same", "team", "mentioned", "tense"]:
+    for q in ["diff", "same", "team", "mentioned", "tense", "mentioned_absent", "tense_future"]:
         d = R[R.question == q].copy()
         if d.empty:
             continue
         if q in POL:
             d["m"] = (2 * d.label - 1) * POL[q] * d.r        # correct-answer margin
         else:
-            d["m"] = d.r                                      # control questions: correct answer is Yes
+            d["m"] = d.r * (1 if S.CONTROL_ANSWER[q] == 1 else -1)   # control margin toward the correct answer
         base = d[d.op == "clean"].set_index("story_id")
         def drop(op):
             e = d[d.op == op]
