@@ -1,0 +1,67 @@
+{
+  "ab_label_bias": {
+    "ab_map1": {
+      "mean_s_noshift": -14.168744855456882,
+      "mean_s_shift": -4.726478788587782,
+      "rate_A": 0.8263888888888888
+    },
+    "ab_map2": {
+      "mean_s_noshift": -4.344783544540405,
+      "mean_s_shift": 2.176468438572354,
+      "rate_A": 0.4027777777777778
+    }
+  },
+  "ab_route": "graded",
+  "answer_ids": {
+    "A": 1098,
+    "B": 1133,
+    "No": 2538,
+    "Yes": 6360
+  },
+  "env": {
+    "argv": [
+      "sx_diag.py",
+      "--model",
+      "mistral7b"
+    ],
+    "cuda": "12.4",
+    "git_diff_sha256": "43e2c770b0f890068a3b640c50a353cf4a28e002f24fc36c87e3872f13897a2e",
+    "git_rev": "f4d5e0a6a0b7c569acc8d013020f48e85a38c8eb",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "host": "atl1-1-03-007-35-0.pace.gatech.edu",
+    "python": "3.11.9",
+    "slurm_job": "7821955",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.51.3"
+  },
+  "model": {
+    "id": "mistralai/Mistral-7B-Instruct-v0.3",
+    "rev": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+    "role": "primary_behavior"
+  },
+  "plain_route": "graded",
+  "recall": {
+    "recall_curr|order0.0": {
+      "acc": 1.0,
+      "mean_margin": 22.870201708541977
+    },
+    "recall_curr|order1.0": {
+      "acc": 1.0,
+      "mean_margin": 18.86194107267592
+    },
+    "recall_prev|order0.0": {
+      "acc": 0.5,
+      "mean_margin": 3.3102480462855763
+    },
+    "recall_prev|order1.0": {
+      "acc": 0.5,
+      "mean_margin": -0.7623526205619177
+    }
+  },
+  "recall_by_condition": {
+    "recall_curr|no_shift": 1.0,
+    "recall_curr|shift": 1.0,
+    "recall_prev|no_shift": 1.0,
+    "recall_prev|shift": 0.0
+  }
+}

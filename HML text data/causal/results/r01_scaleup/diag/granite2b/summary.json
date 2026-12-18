@@ -1,0 +1,67 @@
+{
+  "ab_label_bias": {
+    "ab_map1": {
+      "mean_s_noshift": -1.9090178542666965,
+      "mean_s_shift": -0.1114913092719184,
+      "rate_A": 0.6944444444444444
+    },
+    "ab_map2": {
+      "mean_s_noshift": 0.852593289481269,
+      "mean_s_shift": 1.5544304847717285,
+      "rate_A": 0.8680555555555556
+    }
+  },
+  "ab_route": "graded",
+  "answer_ids": {
+    "A": 51,
+    "B": 52,
+    "No": 2023,
+    "Yes": 10922
+  },
+  "env": {
+    "argv": [
+      "sx_diag.py",
+      "--model",
+      "granite2b"
+    ],
+    "cuda": "12.4",
+    "git_diff_sha256": "43e2c770b0f890068a3b640c50a353cf4a28e002f24fc36c87e3872f13897a2e",
+    "git_rev": "f4d5e0a6a0b7c569acc8d013020f48e85a38c8eb",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "host": "atl1-1-03-007-33-0.pace.gatech.edu",
+    "python": "3.11.9",
+    "slurm_job": "7821954",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.51.3"
+  },
+  "model": {
+    "id": "ibm-granite/granite-3.3-2b-instruct",
+    "rev": "707f574c62054322f6b5b04b6d075f0a8f05e0f0",
+    "role": "primary_internal"
+  },
+  "plain_route": "graded",
+  "recall": {
+    "recall_curr|order0.0": {
+      "acc": 1.0,
+      "mean_margin": 9.53168064264277
+    },
+    "recall_curr|order1.0": {
+      "acc": 0.9375,
+      "mean_margin": 2.9882626554110936
+    },
+    "recall_prev|order0.0": {
+      "acc": 0.8402777777777778,
+      "mean_margin": 5.17141411101707
+    },
+    "recall_prev|order1.0": {
+      "acc": 0.6111111111111112,
+      "mean_margin": 0.46204732484390765
+    }
+  },
+  "recall_by_condition": {
+    "recall_curr|no_shift": 1.0,
+    "recall_curr|shift": 0.9375,
+    "recall_prev|no_shift": 1.0,
+    "recall_prev|shift": 0.4513888888888889
+  }
+}

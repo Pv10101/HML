@@ -1,0 +1,122 @@
+{
+  "anchor": 10,
+  "candidates": [
+    {
+      "block": 15,
+      "dev_by_direction": {
+        "no_shift": 1.9139059151693156,
+        "shift": 2.202481350845535
+      },
+      "dev_by_question": {
+        "diff": 2.0581936330074253
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 2.0581936330074253,
+      "eligible": true,
+      "is_anchor": false,
+      "train_mean": 1.8069881419020235
+    },
+    {
+      "block": 13,
+      "dev_by_direction": {
+        "no_shift": 3.146763589132274,
+        "shift": 2.118925233335945
+      },
+      "dev_by_question": {
+        "diff": 2.63284441123411
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 2.63284441123411,
+      "eligible": true,
+      "is_anchor": false,
+      "train_mean": 1.7104436298739194
+    },
+    {
+      "block": 16,
+      "dev_by_direction": {
+        "no_shift": 1.379068600838904,
+        "shift": 1.6341996017017681
+      },
+      "dev_by_question": {
+        "diff": 1.5066341012703364
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 1.5066341012703361,
+      "eligible": true,
+      "is_anchor": false,
+      "train_mean": 1.344424396928893
+    },
+    {
+      "block": 10,
+      "dev_by_direction": {
+        "no_shift": 0.8024249709911306,
+        "shift": 0.41645149030413736
+      },
+      "dev_by_question": {
+        "diff": 0.6094382306476339
+      },
+      "dev_constructions_positive": 6,
+      "dev_mean": 0.6094382306476339,
+      "eligible": true,
+      "is_anchor": true,
+      "train_mean": 0.4054595429094388
+    }
+  ],
+  "effect_used_for_train_rank": "P_oof",
+  "exploratory_strongest_non_subject_dev": {
+    "block": 2,
+    "dev_mean": 5.962530429976593,
+    "site": "pos_prior_subject"
+  },
+  "frozen_at": "2026-12-17T22:37:59.714692",
+  "model": "granite2b",
+  "outcome": "readout",
+  "prompt": "zeroshot",
+  "selected": {
+    "block": 13,
+    "localization": "selected",
+    "site": "pos_subject"
+  },
+  "train_rank": [
+    {
+      "block": 15,
+      "train_mean": 1.8069881419020235
+    },
+    {
+      "block": 13,
+      "train_mean": 1.7104436298739194
+    },
+    {
+      "block": 16,
+      "train_mean": 1.344424396928893
+    },
+    {
+      "block": 14,
+      "train_mean": 0.5791542161950564
+    },
+    {
+      "block": 18,
+      "train_mean": 0.5391807055431124
+    },
+    {
+      "block": 17,
+      "train_mean": 0.47778656871009517
+    },
+    {
+      "block": 10,
+      "train_mean": 0.4054595429094388
+    },
+    {
+      "block": 11,
+      "train_mean": 0.38407428974650376
+    },
+    {
+      "block": 12,
+      "train_mean": 0.22236990024047115
+    },
+    {
+      "block": 19,
+      "train_mean": 0.21119234230645112
+    }
+  ]
+}

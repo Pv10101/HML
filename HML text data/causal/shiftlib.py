@@ -310,6 +310,8 @@ def positions(tok, df, prompt_cond="zeroshot", q="diff"):
     # pair alignment diagnostics
     diag = []
     for pid, g in df.groupby("pair_id"):
+        if len(g) != 2:  # e.g. a single renamed donor story: no pair diagnostics
+            continue
         i, j = g.index
         a, b = ids_all[i], ids_all[j]
         ok_len = len(a) == len(b)
