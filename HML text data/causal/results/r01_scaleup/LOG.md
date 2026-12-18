@@ -229,3 +229,12 @@ The learned-direction effect replicates across prompt formats and across models.
 - The FP32 granite-2B zs B13 behavioural resume is at 120/144 (~3 min/story), so the end is ~08:30 and effects job 7825219 follows. FP32 vs bf16 is therefore *pending* in the morning report.
 - granite-8B fs patch_behavior is at 88/192 (~3 h left), continued by r3 7826567. Its behaviour selection, and hence the lock, will not be available until ~11:00 at the earliest.
 - Lock builder rerun queued. Expected remaining blockers: the granite-8B fs behaviour selection and the confirmation runner smoke test (not implemented, deliberately).
+
+## 2026-12-18 08:35 · FP32 replicates the granite-2B zs behavioural effect
+- Effects job 7825219 failed: the unquoted path, which contains a space, was split into two arguments (my error in the 02:55 resubmission). The interventions were unaffected. It was rerun as 7827939 with a quoted path; the failed log is kept.
+- **granite-2B zs B13 behavioural, FP32 (edits_meta dtype fp32) vs bf16:** primary D vs rotated **+0.222 [0.160, 0.276]** vs +0.216 [0.153, 0.276]. LOCO 0.207–0.242 vs 0.197–0.235.
+  - By wording: diff +0.090 vs +0.078; same +0.354 vs +0.354; team +0.765 vs +0.766.
+  - Readout: +1.281 vs +1.282.
+  - Selectivity: essentially identical (mentioned control +0.12 vs +0.11).
+  - Conclusion: the small granite-2B behavioural effect is not a bf16 artefact. The numerical-noise caveat on it is resolved. Its imperfect specificity (mentioned control ≈ diff) is a real property of the edit, not noise.
+- Mistral fs asite (B10) behavioural intervention runs ~44 min / 12 stories (~9 h total). It is in chain r2 7825223 (ends 09:20), followed by resume chains r3 7827955 and r4 7827956 (afterany, checkpointed).

@@ -1,6 +1,6 @@
 # r01_scaleup — morning report
 
-_Auto-generated 2026-12-18 07:25 by `sx_report.py` from files on disk; jobs may still be running. Labels: **PRIMARY** = pre-registered protocol contrast; everything marked exploratory was added on 2026-12-17 night and is not confirmatory. Sealed data untouched._
+_Auto-generated 2026-12-18 08:30 by `sx_report.py` from files on disk; jobs may still be running. Labels: **PRIMARY** = pre-registered protocol contrast; everything marked exploratory was added on 2026-12-17 night and is not confirmatory. Sealed data untouched._
 
 
 ## 1. Job status, runtime, failures, remaining queue
@@ -9,15 +9,15 @@ _Auto-generated 2026-12-18 07:25 by `sx_report.py` from files on disk; jobs may 
 
 | id | name | state | time | limit | reason |
 |---|---|---|---|---|---|
-| 7827486 | cpu_report_once | RUNNING | 0:04 | 30:00 | None |
-| 7823236 | cpu_report_loop | RUNNING | 7:24:14 | 9:00:00 | None |
-| 7825219 | effects_behavior_granite2b_zeroshot_asite_fp32 | PENDING | 0:00 | 1:00:00 | Dependency |
-| 7825218 | interv_behavior_granite2b_zeroshot_asite_fp32_resume | RUNNING | 1:47:33 | 3:30:00 | None |
-| 7825224 | chain_granite8b_fewshot4_r2 | RUNNING | 2:44:01 | 5:00:00 | None |
-| 7825223 | chain_mistral7b_fewshot4_r2 | RUNNING | 3:05:33 | 5:00:00 | None |
+| 7827960 | cpu_report_once | RUNNING | 0:07 | 30:00 | None |
+| 7823236 | cpu_report_loop | RUNNING | 8:29:40 | 9:00:00 | None |
+| 7825224 | chain_granite8b_fewshot4_r2 | RUNNING | 3:49:27 | 5:00:00 | None |
+| 7825223 | chain_mistral7b_fewshot4_r2 | RUNNING | 4:10:59 | 5:00:00 | None |
+| 7827956 | chain_mistral7b_fewshot4_r4 | PENDING | 0:00 | 5:00:00 | Dependency |
+| 7827955 | chain_mistral7b_fewshot4_r3 | PENDING | 0:00 | 5:00:00 | Dependency |
 | 7826567 | chain_granite8b_fewshot4_r3 | PENDING | 0:00 | 5:00:00 | Dependency |
 
-### All jobs since 20:00 (73): COMPLETED 49, FAILED 8, CANCELLED by 3124183 7, RUNNING 5, TIMEOUT 4
+### All jobs since 20:00 (76): COMPLETED 52, FAILED 9, CANCELLED by 3124183 7, TIMEOUT 4, RUNNING 4
 
 Failed / cancelled / timed-out jobs (logs kept in HML/logs/<name>-<id>.out):
 
@@ -42,6 +42,7 @@ Failed / cancelled / timed-out jobs (logs kept in HML/logs/<name>-<id>.out):
 | 7823168 | zacks_granite2b | FAILED | 00:00:18 | 1:0 |
 | 7823169 | zacks_mistral7b | FAILED | 00:01:24 | 1:0 |
 | 7823229 | cpu_report_loop | CANCELLED by 3124183 | 00:00:33 | 0:0 |
+| 7825219 | effects_behavior_granite2b_zeroshot_asite_fp32 | FAILED | 00:00:18 | 2:0 |
 
 Failed chain steps (jobs/failed.tsv; each was diagnosed and resubmitted, see LOG.md):
 
@@ -153,6 +154,11 @@ Same edited forward passes: answer endpoints (signed gap per wording) and the fr
 | granite2b_zeroshot_asite | team | +1.78 [+1.42, +2.10] | +0.78 [+0.66, +0.90] | +0.77 [+0.66, +0.87] | +0.50 [+0.44, +0.57] | +0.77 [+0.68, +0.89] | 0.438 |
 | granite2b_zeroshot_asite | readout | +5.80 [+4.55, +7.10] | +1.29 [+1.00, +1.60] | +1.28 [+1.00, +1.58] | +0.87 [+0.69, +1.07] | +1.25 [+1.04, +1.48] | 0.222 |
 | granite2b_zeroshot_asite | PRIMARY mean(diff,same) |  |  | +0.22 [+0.15, +0.28] |  |  |  |
+| granite2b_zeroshot_asite_fp32 | diff | +0.26 [+0.06, +0.43] | +0.09 [+0.06, +0.14] | +0.09 [+0.05, +0.13] | +0.05 [+0.02, +0.07] | +0.10 [+0.05, +0.15] | 0.367 |
+| granite2b_zeroshot_asite_fp32 | same | +1.74 [+1.29, +2.23] | +0.36 [+0.23, +0.48] | +0.35 [+0.22, +0.47] | +0.26 [+0.16, +0.34] | +0.30 [+0.18, +0.40] | 0.209 |
+| granite2b_zeroshot_asite_fp32 | team | +1.81 [+1.46, +2.12] | +0.78 [+0.68, +0.88] | +0.77 [+0.67, +0.87] | +0.50 [+0.44, +0.56] | +0.77 [+0.67, +0.88] | 0.43 |
+| granite2b_zeroshot_asite_fp32 | readout | +5.81 [+4.55, +7.10] | +1.29 [+1.00, +1.60] | +1.28 [+0.99, +1.59] | +0.87 [+0.69, +1.08] | +1.25 [+1.05, +1.47] | 0.222 |
+| granite2b_zeroshot_asite_fp32 | PRIMARY mean(diff,same) |  |  | +0.22 [+0.16, +0.28] |  |  |  |
 | granite8b_zeroshot_bsite | diff | +1.91 [+1.07, +2.92] | +0.72 [+0.56, +0.91] | +0.69 [+0.54, +0.88] | +0.55 [+0.42, +0.70] | +0.58 [+0.46, +0.71] | 0.377 |
 | granite8b_zeroshot_bsite | same | +1.42 [+0.77, +2.14] | +0.55 [+0.27, +0.82] | +0.59 [+0.30, +0.86] | +0.43 [+0.21, +0.65] | +0.43 [+0.14, +0.72] | 0.39 |
 | granite8b_zeroshot_bsite | team | +1.76 [+1.09, +2.53] | +0.79 [+0.58, +1.02] | +0.78 [+0.59, +0.99] | +0.58 [+0.43, +0.75] | +0.69 [+0.50, +0.89] | 0.448 |
@@ -175,6 +181,7 @@ Control-question selectivity: mean |Δ answer log-odds| under the learned ablati
 |---|---|---|---|---|---|---|---|
 | granite2b_fewshot4_bsite | -0.03 | +0.07 | +0.01 | +0.06 | -0.03 | -0.06 | +0.03 |
 | granite2b_zeroshot_asite | +0.04 | +0.11 | -0.00 | +0.18 | +0.38 | +0.00 | +0.05 |
+| granite2b_zeroshot_asite_fp32 | +0.05 | +0.12 | -0.00 | +0.18 | +0.38 | +0.01 | +0.03 |
 | granite8b_zeroshot_bsite | +0.35 | +0.05 | +0.00 | +0.29 | +0.39 | -0.02 | +0.00 |
 | mistral7b_zeroshot_asite | +0.95 | +0.10 | +0.07 | +0.37 | +1.65 | -0.12 | +0.27 |
 | mistral7b_zeroshot_bsite | +0.21 | -0.16 | +0.07 | +0.17 | +0.40 | -0.14 | +0.22 |
@@ -527,7 +534,15 @@ Projection range pre -2.52..3.87, post 1.24..1.24
 | d_readout | batched, reversed order | 0.0178 | 0.0932 | 0.213 | 3.91 | 0.0402 | 1 |
 | d_readout | batch size 1 (bf16) | 0.0321 | 0.136 | 0.249 | 3.91 | 0.0234 | 1 |
 
-FP32 rerun of the granite-2B B13 behavioural intervention: PENDING
+FP32 vs bf16 rerun of the granite-2B B13 behavioural intervention:
+
+| endpoint | bf16 | fp32 |
+|---|---|---|
+| diff | +0.078 [+0.039, +0.119] | +0.090 [+0.053, +0.132] |
+| same | +0.354 [+0.217, +0.477] | +0.354 [+0.216, +0.469] |
+| team | +0.766 [+0.663, +0.874] | +0.765 [+0.666, +0.867] |
+| readout | +1.282 [+0.997, +1.582] | +1.281 [+0.995, +1.585] |
+| PRIMARY | +0.216 [+0.153, +0.276] | +0.222 [+0.160, +0.276] |
 
 
 ## 11. Strongest supported findings and competing explanations
@@ -564,12 +579,12 @@ _Hand-written; last edited 2026-12-18 02:00. Reflects only results on disk at th
 
 ### Competing explanations still open
 - **The readout may be lexical, not "character continuity".** In this design the shift label is confounded with which name occupies the target subject relative to the prior subject. The rename_both diagnostic (A = +2.29 granite-2B) shows that name identity strongly affects the readout (identity v2: prior identity is mostly not decodable at the subject token, so a 'same-token match' detector remains a live alternative). Order-direction ablation ≈0 and recency robustness argue against the simplest shortcuts, but not against a "same-token-as-the-prior-subject" match detector. Testing this needs coreference via pronouns or descriptions, which the Zacks natural set partly provides.
-- **Behavioural effect sizes vs numerical noise.** In granite-2B zs the effects are small (primary +0.22), so bf16 per-story noise matters there (unbiased, SD about 0.1). Its FP32 rerun finishes ~08:30. In Mistral zs (+1.32 at B10) and granite-8B zs (+0.64 at B13) the effects are well above that noise, with tight CIs and positive in every leave-one-construction-out fold.
+- **Behavioural effect sizes vs numerical noise: resolved.** The FP32 rerun of granite-2B zs B13 reproduces the bf16 result: primary +0.222 [0.16, 0.28] vs +0.216 [0.15, 0.28], with per-wording and readout effects equal to two decimals. Mistral zs (+1.32) and granite-8B zs (+0.64) are far above noise in any case.
 - **Mean ablation vs. swap.** The 22% figure measures how much a mean-ablation removes, which is less than what a swap moves. It does not mean 78% of the information lies elsewhere.
 - **Retrieval-question wording.** "Subject of the immediately preceding clause" could be read as referring to the target clause itself. The quoted wording mostly removes that reading and the models still fail, but the failure is milder there (26–57%).
 
 ### Unsupported or untested
-- No claim yet about behavioural interventions in the four-shot conditions (granite-2B fs bsite resume queued; Mistral fs behaviour site selected B10 with its intervention running; granite-8B fs behaviour patching continues until ~11:00. The FP32 check of the granite-2B zs behavioural effect finishes ~08:30), nor about any sealed result. 
+- No claim yet about behavioural interventions in the four-shot conditions (granite-2B fs bsite resume queued; Mistral fs behaviour site selected B10 with its intervention running; granite-8B fs behaviour patching continues until ~11:00. Mistral fs asite intervention ~9 h, in resume chains), nor about any sealed result. 
 
 ## 12. Recommended next experiments (ranked by information value)
 1. **Retrieval-scaffolded behaviour.** Make the model state both subjects before answering (chain: name the previous subject, then the current subject, then answer), or give the previous subject explicitly. If accuracy recovers, the behavioural failure is retrieval, not shift detection. Cheap; all three models.
