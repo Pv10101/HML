@@ -1,4 +1,5 @@
 {
+  "all_checks_pass": true,
   "answer_ids": {
     "fewshot4/diff": {
       "decoded_yes_answer": [
@@ -267,13 +268,26 @@
       ]
     }
   },
+  "blocks": 32,
   "checks": {
+    "E_identical_at_subject": true,
     "answer_ids_constant": true,
     "answer_single_token": true,
+    "final_pos_after_BL_gives_donor": true,
+    "future_patch_no_effect_on_earlier": true,
+    "identity_edit_B1": true,
+    "identity_edit_B16": true,
+    "identity_edit_B32": true,
+    "logp_diff_equals_logit_diff": true,
+    "nonfinal_after_BL_no_effect": true,
     "prefix_question_independent_fewshot4": true,
     "prefix_question_independent_zeroshot": true,
     "render_deterministic_fewshot4": true,
-    "render_deterministic_zeroshot": true
+    "render_deterministic_zeroshot": true,
+    "subject_patch_nonzero_effect": true,
+    "zero_steer_B1": true,
+    "zero_steer_B16": true,
+    "zero_steer_B32": true
   },
   "coverage": {
     "fewshot4": {
@@ -460,23 +474,37 @@
     }
   },
   "date_strings_in_prompt": [],
+  "endpoints": {
+    "alt50": 16,
+    "anchor": 8,
+    "readout": 24
+  },
   "env": {
     "argv": [
       "sx_audit.py",
       "--model",
-      "mistral7b",
-      "--cpu-only"
+      "mistral7b"
     ],
     "cuda": "12.4",
-    "git_diff_sha256": "cb44eb0b64f6c03c1f0ea9e11341bbeb546410a7e8d8ad90ae22b6c075231156",
-    "git_rev": "a0628a8b1120b8b30f420daf26bc9d6263ab1a75",
-    "host": "login-ice-gnr-1.pace.gatech.edu",
+    "git_diff_sha256": "56fcaeb3c4b73381eaf81adc4a760a35fd537493851ffaecbbac79104431e88a",
+    "git_rev": "7f47df17f2a4a984a8e8ec100110d4a154810c1c",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "host": "atl1-1-03-007-33-0.pace.gatech.edu",
     "python": "3.11.9",
-    "slurm_job": null,
+    "slurm_job": "7821823",
     "torch": "2.5.1+cu124",
     "transformers": "4.51.3"
   },
   "fewshot_demo_pairs_in_train": [],
+  "layer_mapping": {
+    "B1_subject_norm_diff_across_pair": {
+      "median": 0.0013160203234292567,
+      "min": 0.0008258059970103204
+    },
+    "E_subject_max_abs_diff_across_pair": 0.0,
+    "convention": "states[0]=E (embed_tokens output), states[k]=output of model.model.layers[k-1], norm=model.model.norm",
+    "old_probe_check_index": "old 'layer L' = B(L+1)"
+  },
   "model": {
     "id": "mistralai/Mistral-7B-Instruct-v0.3",
     "rev": "c170c708c41dac9275d15a8fff4eca08d52bab71",
@@ -489,6 +517,73 @@
   },
   "no_id": 2538,
   "notes": [],
+  "numerics": [
+    {
+      "check": "batched_vs_single",
+      "max_err": 0.6168117523193359,
+      "max_scale": 30.964237213134766
+    },
+    {
+      "check": "final_pos_after_BL_gives_donor",
+      "max_err": 0.0,
+      "max_scale": 30.79986000061035
+    },
+    {
+      "check": "future_patch_no_effect_on_earlier",
+      "max_err": 0.0,
+      "max_scale": 1.0
+    },
+    {
+      "check": "head_fp32_vs_model_logits",
+      "max_err": 0.06180000305175781,
+      "max_scale": 31.0
+    },
+    {
+      "check": "identity_edit_B1",
+      "max_err": 0.0,
+      "max_scale": 1.0
+    },
+    {
+      "check": "identity_edit_B16",
+      "max_err": 0.0,
+      "max_scale": 1.0
+    },
+    {
+      "check": "identity_edit_B32",
+      "max_err": 0.0,
+      "max_scale": 1.0
+    },
+    {
+      "check": "logp_diff_equals_logit_diff",
+      "max_err": 9.5367431640625e-07,
+      "max_scale": 1.0
+    },
+    {
+      "check": "nonfinal_after_BL_no_effect",
+      "max_err": 0.0,
+      "max_scale": 1.0
+    },
+    {
+      "check": "subject_patch_nonzero_effect",
+      "max_err": 0.38669395446777344,
+      "max_scale": 1.0
+    },
+    {
+      "check": "zero_steer_B1",
+      "max_err": 0.0,
+      "max_scale": 1.0
+    },
+    {
+      "check": "zero_steer_B16",
+      "max_err": 0.0,
+      "max_scale": 1.0
+    },
+    {
+      "check": "zero_steer_B32",
+      "max_err": 0.0,
+      "max_scale": 1.0
+    }
+  ],
   "template_note": "system role accepted",
   "yes_id": 6360
 }

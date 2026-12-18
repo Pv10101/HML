@@ -1,0 +1,32 @@
+{
+  "data_sha256": "a6479a02d034d19d4a61835637202bffa9c5ba12639c69b0d3de7981e21ba976",
+  "env": {
+    "argv": [
+      "sx_screen.py",
+      "--model",
+      "granite8b",
+      "--prompt",
+      "zeroshot"
+    ],
+    "cuda": "12.4",
+    "git_diff_sha256": "aca349fa9819cac15b0cf3f0f3f5b159484f1c1939c66dc606e79ece8549be14",
+    "git_rev": "7f47df17f2a4a984a8e8ec100110d4a154810c1c",
+    "gpu": "NVIDIA A100-PCIE-40GB",
+    "host": "atl1-1-03-007-35-0.pace.gatech.edu",
+    "python": "3.11.9",
+    "slurm_job": "7821826",
+    "torch": "2.5.1+cu124",
+    "transformers": "4.51.3"
+  },
+  "expected": 2688,
+  "missing": 0,
+  "model": {
+    "id": "ibm-granite/granite-3.3-8b-instruct",
+    "rev": "51dd4bc2ade4059a6bd87649d68aa11e4fb2529b",
+    "role": "replication"
+  },
+  "n_rows": 2688,
+  "no_id": 2023,
+  "prompt": "zeroshot",
+  "yes_id": 10922
+}

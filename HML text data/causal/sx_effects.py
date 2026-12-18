@@ -30,6 +30,24 @@ POL = {"diff": 1, "same": -1, "team": 1}
 FAMS = ["rotated", "ablate:random", "ablate:shuffled"]
 
 
+def batch_adjust(R):
+    """Remove batch-shape noise: edited value := clean_ref + (value - clean row of the same batch), where
+    clean_ref is the clean row of batch 0 for that story x question. Clean rows of later batches are
+    dropped from analysis (kept as a diagnostic of batch-to-batch clean agreement)."""
+    key = ["story_id", "question"]
+    clean = R[R.op == "clean"]
+    diag = clean.groupby(key).agg(**({"r_spread": ("r", lambda x: float(x.max() - x.min()))} if "r" in R else {}),
+                                  readout_spread=("readout", lambda x: float(x.max() - x.min())))
+    ref = clean[clean.j == 0].set_index(key)
+    R = R[(R.op != "clean") | (R.j == 0)].copy()
+    idx = pd.MultiIndex.from_frame(R[key])
+    for col, cb in (("r", "r_cb"), ("readout", "readout_cb")):
+        if col in R and cb in R:
+            R[col] = ref[col].reindex(idx).to_numpy() + (R[col].to_numpy() - R[cb].to_numpy())
+    R.attrs["clean_spread"] = {c: float(diag[c].max()) for c in diag.columns}
+    return R
+
+
 def hboot(vals: pd.Series, n=10000, seed=None):
     """vals indexed by (construction, pair_id). Mean of construction means (equal weights)."""
     rng = np.random.default_rng(S.SEEDS["resampling"] if seed is None else seed)
@@ -171,8 +189,10 @@ def main():
     a = ap.parse_args()
     d = Path(a.dir)
     R = pd.read_csv(d / "rows.csv.gz")
+    R = batch_adjust(R)
     em = json.loads((d / "edits_meta.json").read_text())
     res = dict(meta={k: em[k] for k in ("model", "prompt", "outcome", "block", "site", "label", "splits")})
+    res["clean_batch_spread_max"] = R.attrs.get("clean_spread")
     endpoints = ["readout"] if em["outcome"] == "readout" else (["diff", "same", "team"] +
                                                                 (["readout"] if R.readout.notna().any() else []))
     for e in endpoints:

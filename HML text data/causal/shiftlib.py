@@ -74,6 +74,8 @@ def write_csv(path, df: pd.DataFrame):
 
 
 def _jsonable(x):
+    if isinstance(x, np.bool_):
+        return bool(x)
     if isinstance(x, (np.integer,)):
         return int(x)
     if isinstance(x, (np.floating,)):

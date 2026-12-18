@@ -73,7 +73,7 @@ def main():
 
     pos = {q: S.positions(tok, df, a.prompt, q) for q in questions}
     pairs = list(df.pair_id.unique())[: a.limit or None]
-    rows, checks = [], []
+    rows, checks, clean_rows = [], [], []
     part = out / "rows.partial.csv"
     done = set()
     if part.exists():
@@ -116,27 +116,36 @@ def main():
                 Dst = S.forward_states(model, ids_d)["states"][:, 0]  # [L+1, T, d] donor
                 clean, clean_oof = score(ids_r, [], q, end, cons)[0]
                 donor_clean, donor_oof = score(ids_d, [], q, int(P.at[don_i, "pos_target_end"]), cons)[0]
+                donor_clean_batch = float(score(ids_d.expand(a.batch, -1), [], q, int(P.at[don_i, "pos_target_end"]), cons)[0][0])
                 jobs = [(s, k) for s in sites for k in blocks_]
+                # Fixed-shape batches: row 0 = unedited recipient, rows 1.. = edits, padding = unedited.
+                # bf16 kernels differ by batch shape (audit: up to ~0.7 nats), so every effect is taken
+                # against the clean row of its own batch.
+                per = a.batch - 1
                 vals = []
-                for b in range(0, len(jobs), a.batch):
-                    chunk = jobs[b: b + a.batch]
+                for b in range(0, len(jobs), per):
+                    chunk = jobs[b: b + per]
                     edits = []
-                    for row, (s, k) in enumerate(chunk):
+                    for row, (s, k) in enumerate(chunk, start=1):
                         pr, pd_ = int(P.at[rec_i, s]), int(P.at[don_i, s])
                         v = Dst[k, pd_].float().clone()
                         edits.append((row, k, pr, lambda h, v=v: v))
-                    vals += list(score(ids_r.expand(len(chunk), -1), edits, q, end, cons))
-                for (s, k), v in zip(jobs, vals):
+                    out_b = score(ids_r.expand(a.batch, -1), edits, q, end, cons)
+                    vals += [(out_b[i], out_b[0]) for i in range(1, len(chunk) + 1)]
+                    clean_rows.append(dict(pair_id=pid, question=q, recipient_condition=rcond, batch_start=b,
+                                           s_clean_batch=float(out_b[0][0]), s_clean_bs1=float(clean)))
+                for (s, k), (v, cb) in zip(jobs, vals):
                     rows.append(dict(pair_id=pid, construction=df.at[rec_i, "construction"], split=df.at[rec_i, "split"],
                                      order=df.at[rec_i, "order"], question=q, recipient_condition=rcond,
-                                     site=s, block=k, s_clean=float(clean), s_donor=float(donor_clean), s_edit=float(v[0]),
-                                     P=t_don * (float(v[0]) - clean), P_oof=t_don * (float(v[1]) - clean_oof),
+                                     site=s, block=k, s_clean=float(clean), s_clean_batch=float(cb[0]),
+                                     s_donor=float(donor_clean), s_edit=float(v[0]),
+                                     P=t_don * (float(v[0]) - float(cb[0])), P_oof=t_don * (float(v[1]) - float(cb[1])),
                                      s_clean_oof=float(clean_oof), s_donor_oof=float(donor_oof), length_mismatch=not bool(flag.equal_length),
                                      token_aligned=bool(flag.aligned)))
                 if a.outcome == "behavior":
                     fin = [r for r in rows[-len(jobs):] if r["site"] == "pos_final" and r["block"] == L][0]
                     checks.append(dict(pair_id=pid, question=q, recipient_condition=rcond, check="final_BL_gives_donor",
-                                       err=abs(fin["s_edit"] - donor_clean)))
+                                       err=abs(fin["s_edit"] - donor_clean_batch), err_vs_bs1=abs(fin["s_edit"] - donor_clean)))
         if (n + 1) % 8 == 0:
             S.write_csv(part, pd.DataFrame(rows))
             el = time.time() - t0
@@ -145,6 +154,8 @@ def main():
     S.write_csv(out / "rows.csv", R)
     if checks:
         S.write_csv(out / "checks.csv", pd.DataFrame(checks))
+    if clean_rows:
+        S.write_csv(out / "clean_batch_diag.csv", pd.DataFrame(clean_rows))
     exp = len(pairs) * len(questions) * 2 * len(sites) * len(blocks_)
     S.write_json(out / "meta.json", dict(model=S.MODELS[a.model], prompt=a.prompt, outcome=a.outcome, blocks=L,
                                          readout_block=kR if a.outcome == "readout" else None, sites=sites,

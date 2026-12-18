@@ -214,9 +214,12 @@ def main():
             rn = renamed(i)
             Pn, _, idn = S.positions(tok, pd.DataFrame([rn]).reset_index(drop=True), a.prompt, q)
             gn = S.forward_states(model, torch.tensor([idn[0]], device="cuda"), upto=a.block)["states"][a.block, 0][int(Pn.at[0, a.site])].float()
-            all_ops = ops + [("rename_both", 0, lambda hh, gg, gn=gn: gn.clone())]
-            for b in range(0, len(all_ops), a.batch):
-                chunk = all_ops[b: b + a.batch]
+            all_ops = [o for o in ops if o[0] != "clean"] + [("rename_both", 0, lambda hh, gg, gn=gn: gn.clone())]
+            # Fixed-shape batches: row 0 = unedited (recorded as op 'clean' once per batch), rows 1.. = edits,
+            # padding = unedited. Effects are later taken against the clean row of the same batch.
+            per = a.batch - 1
+            for bi, b in enumerate(range(0, len(all_ops), per)):
+                chunk = [("clean", bi, None)] + all_ops[b: b + per]
                 items, meta_rows = [], []
                 for row, (op, j, fn) in enumerate(chunk):
                     if fn is None:
@@ -225,15 +228,17 @@ def main():
                         hv = fn(h, g)
                         items.append((row, a.block, p_r, lambda _x, hv=hv: hv))
                     meta_rows.append((op, j, float((hv - h).norm()), float(h @ u_t - m_u), float(hv @ u_t - m_u)))
-                lg, rd = run(ids.expand(len(chunk), -1), items, end, a.outcome == "behavior")
+                lg, rd = run(ids.expand(a.batch, -1), items, end, a.outcome == "behavior")
+                cb_rd = float(rd[0]) if rd is not None else np.nan
+                cb_r = float(S.yn_scores(lg[0], yes, no)[0]) if lg is not None else np.nan
                 for row, (op, j, en, pb, pa) in enumerate(meta_rows):
                     rec = dict(story_id=r.story_id, pair_id=r.pair_id, construction=r.construction, split=r.split,
-                               condition=r.condition, label=int(r.label), question=q, op=op, j=j, edit_norm=en,
-                               proj_before=pb, proj_after=pa,
-                               readout=float(rd[row]) if rd is not None else np.nan)
+                               condition=r.condition, label=int(r.label), question=q, op=op, j=j, batch=bi,
+                               edit_norm=en, proj_before=pb, proj_after=pa,
+                               readout=float(rd[row]) if rd is not None else np.nan, readout_cb=cb_rd)
                     if lg is not None:
                         rr, ly, ln, mass = S.yn_scores(lg[row], yes, no)
-                        rec.update(r=float(rr), mass=float(mass))
+                        rec.update(r=float(rr), mass=float(mass), r_cb=cb_r)
                     rows.append(rec)
         if (n + 1) % 12 == 0:
             el = time.time() - t0
