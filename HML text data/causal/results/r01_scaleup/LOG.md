@@ -158,3 +158,18 @@ The learned-direction effect replicates across prompt formats and across models.
 
 ## 2026-12-18 01:20 · Identity analysis INVALID (v1), rerun
 - Bug in `sx_identity.py`: for shift stories the comparison name was the prior subject itself (`other` = prior subject in shift stories), so prior-subject accuracy was 0 by construction. The v1 outputs are kept in identity/_invalid_v1 and excluded from the report. Fixed (alternative = the story's other name, with an assert) and resubmitted (7824128).
+
+## 2026-12-18 01:55 · Readout interventions, remaining selected sites (dev)
+- granite-8B zs B13: G +5.83; D vs rotated **+1.24 [1.06, 1.43]** (21%); shuffled +0.95; order ablation +0.01 [−0.06, 0.07]; order-residualised +1.25.
+- Mistral fs B13: G +10.07; D vs rotated **+5.29 [4.62, 6.01]** (54%); shuffled +3.93; order +0.10; residualised +5.33.
+- 5 of 6 conditions now have a positive learned-direction effect at the selected site. granite-8B fs (selected B13) is in progress.
+
+## 2026-12-18 01:55 · Zacks granite-8B (EXPLORATORY, parser-only)
+- Behaviour vs CharacterNew: diff AUROC .86 (bal .73, Yes 62%), team .83 (bal .75), same .76, team_ctx3 .78. Goal .61. Best behavioural model on natural text.
+- Frozen readout AUROC .83 (all) / .80 (eligible); Goal .69; correlation with the diff answer .41.
+- Frozen B13 ablation vs rotated: team +0.42 [0.35, 0.49], diff +0.23 [0.19, 0.28], same +0.08, readout +0.07; goal +0.004 [−0.007, 0.015]. Every leave-one-story-out fold is positive for the character questions. Selective for character over goal on the same clauses.
+
+## 2026-12-18 01:55 · Scheduling decisions (time limits cannot be raised by users)
+- Chains will not finish their B13 behavioural interventions within their 5 h limits, so these run as separate jobs: granite-8B zs bsite (7824493, researcher priority), Mistral zs bsite (7824495), and a resume of granite-2B fs bsite after the chain ends (7824497, afterany; checkpointed rows are reused).
+- A watcher cancels the granite-8B zs / Mistral zs chain if it reaches the duplicate bsite step, so two processes never write the same output. Rows are de-duplicated on resume anyway.
+- Lock: `sx_lock.py` writes `confirmation.lock.json` only when every prerequisite is met, otherwise `confirmation.lock.draft.json` with a missing list. A confirmation runner smoke-tested on a train pseudo-holdout is NOT implemented tonight: it needs new direction fitting on held-out train constructions, and I judged that too risky to write unreviewed before the sealed step. The lock therefore stays a draft. Sealed contents have not been opened.
