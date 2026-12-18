@@ -42,9 +42,10 @@ def main():
     ap.add_argument("--model", required=True, choices=list(S.MODELS))
     ap.add_argument("--prompt", required=True, choices=S.PROMPTS)
     ap.add_argument("--outcome", required=True, choices=["readout", "behavior"])
-    ap.add_argument("--batch", type=int, default=32)
+    ap.add_argument("--batch", type=int, default=0, help="fixed batch shape; 0 = 32 zero-shot, 8 four-shot")
     ap.add_argument("--limit", type=int, default=0, help="smoke: first N pairs")
     a = ap.parse_args()
+    a.batch = a.batch or (32 if a.prompt == "zeroshot" else 8)
     tag = f"patch_{a.outcome}_{a.model}_{a.prompt}" + ("_smoke" if a.limit else "")
     out = S.RUN / "effects" / tag
     out.mkdir(parents=True, exist_ok=True)

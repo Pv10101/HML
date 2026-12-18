@@ -126,11 +126,13 @@ def main():
     ap.add_argument("--block", type=int, required=True)
     ap.add_argument("--site", default="pos_subject")
     ap.add_argument("--label", required=True, help="e.g. selected / anchor / bsite")
+    ap.add_argument("--dtype", default="bf16", choices=["bf16", "fp32"], help="fp32 = numerical reference rerun")
     ap.add_argument("--splits", default="dev")
     ap.add_argument("--n-ctrl", type=int, default=200)
-    ap.add_argument("--batch", type=int, default=32)
+    ap.add_argument("--batch", type=int, default=0, help="fixed batch shape; 0 = 32 zero-shot, 8 four-shot")
     ap.add_argument("--limit", type=int, default=0)
     a = ap.parse_args()
+    a.batch = a.batch or (32 if a.prompt == "zeroshot" else 8)
     tag = f"interv_{a.outcome}_{a.model}_{a.prompt}_{a.label}" + ("_smoke" if a.limit else "")
     out = S.RUN / "effects" / tag
     out.mkdir(parents=True, exist_ok=True)
@@ -147,7 +149,7 @@ def main():
 
     tok = S.load_tok(a.model)
     df = S.load_trainside()
-    model = S.load_model(a.model)
+    model = S.load_model(a.model, dtype=torch.float32 if a.dtype == "fp32" else torch.bfloat16)
     L = S.n_blocks(model)
     audit = json.loads((S.RUN / "audit" / a.model / "audit.json").read_text())
     yes, no = audit["yes_id"], audit["no_id"]
@@ -172,6 +174,7 @@ def main():
         pool = [n for n in POOLS[r.split] if n not in (r.target_name, r.other)]
         return rename(r, {r.other: pool[0], r.target_name: pool[1]})
 
+    @torch.inference_mode()
     def run(ids, items, end, need_logits):
         cap = {}
         hk = None
@@ -199,9 +202,21 @@ def main():
         return lg, rd
 
     rows, t0 = [], time.time()
+    part = out / "rows.partial.jsonl"
+    done = set()
+    if part.exists():
+        for line in part.read_text().splitlines():
+            try:
+                done.add(json.loads(line)["story_id"])
+            except json.JSONDecodeError:
+                pass
+    fh = open(part, "a", encoding="utf-8")
     u_t = torch.tensor(F["u"], device="cuda", dtype=torch.float32)
     m_u = float(F["u"] @ F["mu"])
     for n, (i, r) in enumerate(stories.iterrows()):
+        if r.story_id in done:
+            continue
+        story_rows = []
         for q in questions:
             P, D, ids_all = pos[q]
             ids = torch.tensor([ids_all[i]], device="cuda")
@@ -239,11 +254,17 @@ def main():
                     if lg is not None:
                         rr, ly, ln, mass = S.yn_scores(lg[row], yes, no)
                         rec.update(r=float(rr), mass=float(mass), r_cb=cb_r)
-                    rows.append(rec)
+                    story_rows.append(rec)
+        for rec in story_rows:
+            fh.write(json.dumps(rec) + "\n")
+        fh.flush()
         if (n + 1) % 12 == 0:
             el = time.time() - t0
             print(f"  story {n + 1}/{len(stories)} {el / 60:.1f} min (~{el / (n + 1) * (len(stories) - n - 1) / 60:.0f} left)", flush=True)
-    R = pd.DataFrame(rows)
+    fh.close()
+    R = pd.DataFrame([json.loads(l) for l in part.read_text().splitlines() if l.strip()])
+    R = R.drop_duplicates(["story_id", "question", "op", "j", "batch"], keep="last")
+    assert set(R.story_id) == set(stories.story_id), "incomplete intervention run"
     R.to_csv(out / "rows.csv.gz.tmp", index=False, compression="gzip")
     (out / "rows.csv.gz.tmp").replace(out / "rows.csv.gz")
 
@@ -252,6 +273,7 @@ def main():
               cos_shift_order=F["cos_order"], resid_norm_frac=F["resid_norm"], leace_floor=F["le_floor"],
               mean_abs_cos_shuffled_vs_learned=F["cos_shuffled_mean"], readout=None if ro is None else dict(block=ro.block),
               n_rows=len(R), env=S.env_info())
+    em["dtype"] = a.dtype
     S.write_json(out / "edits_meta.json", em)
 
     # erasure diagnostic (readout mode): fresh probes on mean-ablated states at later blocks

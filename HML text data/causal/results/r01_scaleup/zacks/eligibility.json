@@ -1,0 +1,52 @@
+{
+  "char_x_goal_all": {
+    "0": {
+      "0": 468,
+      "1": 120
+    },
+    "1": {
+      "0": 64,
+      "1": 105
+    }
+  },
+  "char_x_goal_eligible": {
+    "0": {
+      "0": 290,
+      "1": 116
+    },
+    "1": {
+      "0": 48,
+      "1": 104
+    }
+  },
+  "clause_ids_unique": true,
+  "counts_inclusion": {
+    "behavior_only": 195,
+    "eligible": 558,
+    "exclude": 4
+  },
+  "counts_resolution": {
+    "different": 34,
+    "same": 5,
+    "unknown": 718
+  },
+  "counts_subj_type": {
+    "descriptive": 100,
+    "implied": 195,
+    "named": 184,
+    "pronominal": 278
+  },
+  "eligibility_sha256": "f11b8a173a9b2cc55d842ee979c9678184d9bb78688ebdf646b063a94dd08339",
+  "human_reviewed": false,
+  "missing_text": 0,
+  "n": 757,
+  "numeric_order_contiguous": true,
+  "parser": "spaCy en_core_web_sm 3.8.21",
+  "stories": {
+    "A": 178,
+    "B": 192,
+    "C": 172,
+    "D": 215
+  },
+  "story_matches_id": true
+}

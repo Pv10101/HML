@@ -15,6 +15,7 @@ set -euo pipefail
 cd "/storage/ice1/8/3/pdhawale3/HML/HML text data/causal"
 export HF_HOME=/storage/ice1/8/3/pdhawale3/hf_cache HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false
 export SHIFT_RUN_ID=${SHIFT_RUN_ID:-r01_scaleup}
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
 PY=/storage/ice1/8/3/pdhawale3/envs/shift/bin/python
 LEDGER="results/$SHIFT_RUN_ID/jobs/ledger.tsv"
 echo -e "$(date -Iseconds)\tSTART\t${SLURM_JOB_NAME}\t${SLURM_JOB_ID}\t$*" >> "$LEDGER"

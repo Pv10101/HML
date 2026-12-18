@@ -80,3 +80,35 @@ Entries are in time order. Each entry gives a hypothesis or decision, what was d
 - **Model Yes/No gap: partly recency-driven.** "Different": works only when the shift target is not last-mentioned (66/72, gap +.64) and fails when it is (35/72, −.05). "Same": 64/72 vs 58/72.
 - Pre-target sanity: B0 ties 144/144. Later blocks differ by 1e-5 to 2e-3 projection units (bf16 kernel variation across sequence lengths), about 1000× below the subject gap at B13 (1.80). Negligible but recorded.
 - Bug: interv_readout failed in the first seconds (`positions()` assumed 2 stories per pair, but the renamed donor is a single story). Fixed and resubmitted as separate jobs. No results were affected (none existed).
+
+## 2026-12-18 01:20 · OOM in four-shot interventions
+- granite-2B four-shot: interv_readout (both sites) and interv_behavior ran out of memory on an A100-40GB (eager attention, ~3× longer prompts, batch 32). No results were produced, and the empty output dirs were removed.
+- Fix: the fixed batch shape is now 32 for zero-shot and 8 for four-shot, constant within a run, so in-batch clean rows remain valid. Added `PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True`. Chain resubmitted (completed steps are skipped).
+- The patch sweep for four-shot (readout) completed before the fix at batch 32; with the stop-after-readout forward it fit in memory.
+
+## 2026-12-17 23:40 → overnight plan (researcher instruction: maximise information by ~08:00)
+New analyses are all EXPLORATORY unless they are the existing protocol contrasts; no threshold, gate or primary contrast was changed.
+
+### Fixes before new submissions
+- `sx_interv.py`: run() now under `torch.inference_mode()`. Steering/LEACE tensors had made outputs require grad → crash on `.numpy()` (granite-2B behaviour asite; Mistral readout bsite/anchor). No results were produced by the failed runs.
+- `sx_interv.py`: per-story checkpointing (`rows.partial.jsonl`, resume on restart, de-dup, completeness assert).
+- `sx_interv.py`: `--dtype fp32` for numerical reference reruns (recorded in edits_meta.json).
+- GPU smoke test `sx_smoke.py` (1 pair, 3 controls, readout + behaviour + effects) passed before the full interventions were released.
+- Walltimes of queued jobs shortened (chains 5 h, interventions 3 h, recency 1.5 h): the scheduler limit is GPU-minutes per user (MaxGRESRunMinsPerUser), so 16 h requests were blocking starts. Granite-8B zero-shot chain was already running; four-shot chains were already running and were not cancelled.
+
+### PRIMARY Study-B result (granite-2B zero-shot, frozen B30 readout, dev, 72 pairs / 6 constructions)
+- Site B13 (selected): clean G +5.80 [4.54, 7.10]; A(learned mean-ablation) +1.28 [0.99, 1.59]; **D vs rotated +1.28 [0.99, 1.58]** (learned rank 1.0 of 200 rotated draws). D vs random +1.28, vs shuffled-label +0.87 [0.68, 1.07]. LEACE +1.25; order-direction ablation +0.07 [−0.02, 0.15]; order-residualised direction +1.06.
+- Anchor B10: D vs rotated +0.43 [0.29, 0.59].
+- The learned rank-1 edit removes ~22% of the readout gap while whole-state patching at B13 transfers most of it → conditional item 12 triggered (rank-k subspace study, exploratory).
+- Steering is monotone (Δs −1.17 … +1.39 for α −2 … +2).
+
+### Numerical stability audit (`sx_numaudit.py`, 20 train stories, Study-B site)
+- Methods: production fixed-shape batch (M1), same batch reversed with clean last (M2), batch size 1 bf16 (M3), FP32 batch size 1 reference (M4).
+- Self-patch, identical input and zero-strength steering are exactly 0 in every method; M1 and M2 agree exactly (row order does not matter).
+- Versus FP32: readout endpoint errors are unbiased (mean ≤0.04, SD 0.03–0.10; per-story contrast correlation with FP32 ≥0.999). Answer-score endpoints: unbiased (mean |err| ≤0.04) but per-story SD ≈0.1–0.14, comparable to per-story behavioural effects (granite contrast corr 0.83, Mistral 0.98).
+- Decision: readout results stand. Behavioural intervention effects are flagged as noise-limited per story; the granite-2B B13 behavioural intervention is rerun in FP32 (`asite_fp32`) next to the bf16 run, and both are reported.
+
+### Exploratory jobs submitted
+recency-interventions (`sx_recint.py`, granite-2B zs B13; recency direction from a separate counterbalanced TRAIN set with predicates rotated, 0 overlap with the challenge), retrieval diagnostic (`sx_retrieval.py`, 3 models, dev), identity accessibility (`sx_identity.py`, CPU, train LOCO), calibration (`sx_calib.py`, CPU), cross-layer/cross-prompt (`sx_xlayer.py`, CPU), subspace (`sx_subspace.py`), Zacks parser-only transfer (`sx_zacks_annot.py` → `sx_zacks.py` → `sx_zacks_report.py`), morning report (`sx_report.py`).
+- `sx_calib.py` first run failed (`C.eval` is the pandas method, not the column); fixed and rerun. `sx_subspace.py` first run failed (float pair indices); fixed and resubmitted.
+- Zacks annotation ran on the login node (spaCy small, <1 min CPU). Eligibility frozen before any model run: sha256 f11b8a17…; 558 eligible (explicit subject), 195 behaviour-only (implied subject), 4 excluded (initial clauses). human_reviewed = false.
