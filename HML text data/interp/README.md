@@ -113,6 +113,32 @@ The shortlist (`outputs/crosscoder_results.json`) has three latents that all sco
 
   Latent 249 pushes downstream readouts in the predicted direction consistently, but only 1–3% of the way. It is a good *detector*, but on its own it is not a sufficient causal handle. Patching the whole layer-5 activation moves the final-token readout 58% of the way, so shift-relevant information is still near the subject position at layer 5.
 
+### 5. Transfer to real text: Zacks et al. (2009) clauses (`step3b_sae_zacks.py`)
+
+Nothing is re-selected. The frozen synthetic choices are scored against the human `CharacterNew` label on all 757 clauses (stories A–D, prevalence 0.30).
+
+* **Prompt:** each clause appears with its previous 3 clauses in the same zero-shot prompt.
+* **Read site:** the last token of the clause's first word.
+* **SAE fit:** relMSE 2.2%, L0 about 41.
+
+Outputs are `zacks_sae_scores.csv` and `zacks_sae_transfer.csv`. The figure `outputs/zacks_transfer.png` is made by `plot_zacks_transfer.py`. "Within-strata" means AUC inside groups defined by whether the clause starts with "Raymond" and whether it starts a sentence, which removes those two cues.
+
+| Score (higher = shift) | AUC [95% CI] | AP | Within-strata AUC: non-Raymond sentence starts (n=338) / Raymond sentence starts (n=94) |
+|---|---|---|---|
+| **Mean-diff direction, layer 9** | **0.75** [0.71, 0.80] | **0.63** | 0.69 / 0.76 |
+| Mean-diff, L12 on x | 0.37 | 0.24 | 0.55 / 0.76 |
+| Mean-diff, L12 on SAE error x − x̂ | 0.58 | 0.44 | 0.73 / 0.68 |
+| SAE f41 (frozen) | 0.60 | 0.37 | 0.57 / 0.44 |
+| SAE f604 / f1567 (shortlist) | 0.27 / 0.35 (inverted) | 0.22 / 0.24 | ≤0.49 |
+| SAE f7217 (control) | 0.53 | 0.34 | about 0.5 |
+| Baseline: starts a sentence | 0.74 | 0.46 | — |
+| Baseline: begins with "Raymond" | 0.66 | 0.48 | — |
+
+* **The frozen SAE feature does not transfer.** f41's pooled AUC of 0.60 is below the trivial sentence-start baseline, and it is at chance within strata. f604 and f1567 come out reliably *inverted*, which fits f1567 being a first-mention detector.
+* **The layer-9 mean-difference direction does transfer.** It beats both surface baselines on AP (0.63 vs 0.46–0.48) and keeps an AUC of 0.69–0.76 within the strata.
+* **At layer 12, the signal is again mostly in the SAE error term, not in x̂.** That repeats the synthetic finding.
+* **Caveat:** for mid-sentence clauses the first word is often a connective ("and", "carrying") rather than a subject. The cleanest comparisons are therefore the sentence-start strata.
+
 ## Verdict so far
 
 * This is the plan's branch "probe works, no single SAE feature does → investigate a distributed representation". The shift signal is linearly readable and transfers across constructions, but it is not axis-aligned with any layer-12 SAE latent, and most of it lives in the SAE's error term.

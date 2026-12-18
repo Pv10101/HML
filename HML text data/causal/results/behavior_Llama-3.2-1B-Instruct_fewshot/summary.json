@@ -1,0 +1,326 @@
+{
+  "dev": {
+    "diff": {
+      "question": "diff",
+      "n_stories": 144,
+      "median_yesno_mass": 0.9994719922542572,
+      "n_pairs": 72,
+      "pair_acc": 0.5833333333333334,
+      "individual_acc": 0.5,
+      "balanced_acc": 0.5,
+      "recall_shift": 1.0,
+      "recall_noshift": 0.0,
+      "mean_gap": 0.0018449094560411242,
+      "mean_gap_ci95": [
+        -0.008819712532891167,
+        0.009854873021443685
+      ],
+      "median_gap": 0.0034952163696289062,
+      "per_construction_pair_acc": {
+        "C11_borrowed": 0.6666666666666666,
+        "C13_cooked": 0.5,
+        "C16_umbrella": 0.75,
+        "C5_passive": 0.5833333333333334,
+        "C6_together": 0.6666666666666666,
+        "C8_nextto": 0.3333333333333333
+      },
+      "per_construction_mean_gap": {
+        "C11_borrowed": 0.015504837036132812,
+        "C13_cooked": 0.005966981252034505,
+        "C16_umbrella": 0.006534894307454427,
+        "C5_passive": 0.0013128916422526042,
+        "C6_together": 0.0053348541259765625,
+        "C8_nextto": -0.023585001627604168
+      },
+      "loco_pair_acc_min": 0.55,
+      "cell_acc": {
+        "label0_tfirst0": 0.0,
+        "label0_tfirst1": 0.0,
+        "label1_tfirst0": 1.0,
+        "label1_tfirst1": 1.0
+      }
+    },
+    "same": {
+      "question": "same",
+      "n_stories": 144,
+      "median_yesno_mass": 0.9994616508483887,
+      "n_pairs": 72,
+      "pair_acc": 0.4166666666666667,
+      "individual_acc": 0.5,
+      "balanced_acc": 0.5,
+      "recall_shift": 0.0,
+      "recall_noshift": 1.0,
+      "mean_gap": -0.01952573988172743,
+      "mean_gap_ci95": [
+        -0.0401255554623074,
+        0.011680735482109917
+      ],
+      "median_gap": -0.014826774597167969,
+      "per_construction_pair_acc": {
+        "C11_borrowed": 0.3333333333333333,
+        "C13_cooked": 0.25,
+        "C16_umbrella": 0.4166666666666667,
+        "C5_passive": 1.0,
+        "C6_together": 0.25,
+        "C8_nextto": 0.25
+      },
+      "per_construction_mean_gap": {
+        "C11_borrowed": -0.049674034118652344,
+        "C13_cooked": -0.024769306182861328,
+        "C16_umbrella": -0.02328793207804362,
+        "C5_passive": 0.05336316426595052,
+        "C6_together": -0.030838489532470703,
+        "C8_nextto": -0.04194784164428711
+      },
+      "loco_pair_acc_min": 0.3,
+      "cell_acc": {
+        "label0_tfirst0": 1.0,
+        "label0_tfirst1": 1.0,
+        "label1_tfirst0": 0.0,
+        "label1_tfirst1": 0.0
+      }
+    },
+    "team": {
+      "question": "team",
+      "n_stories": 144,
+      "median_yesno_mass": 0.999502569437027,
+      "n_pairs": 72,
+      "pair_acc": 0.5,
+      "individual_acc": 0.5,
+      "balanced_acc": 0.5,
+      "recall_shift": 1.0,
+      "recall_noshift": 0.0,
+      "mean_gap": 0.00870807965596517,
+      "mean_gap_ci95": [
+        0.0012082788679334852,
+        0.01615285873413086
+      ],
+      "median_gap": 0.0022535324096679688,
+      "per_construction_pair_acc": {
+        "C11_borrowed": 0.4166666666666667,
+        "C13_cooked": 0.5833333333333334,
+        "C16_umbrella": 0.5,
+        "C5_passive": 0.4166666666666667,
+        "C6_together": 0.5,
+        "C8_nextto": 0.5833333333333334
+      },
+      "per_construction_mean_gap": {
+        "C11_borrowed": 0.007177193959554036,
+        "C13_cooked": 0.02356894810994466,
+        "C16_umbrella": 0.0118559201558431,
+        "C5_passive": -0.004786968231201172,
+        "C6_together": 0.01378170649210612,
+        "C8_nextto": 0.0006516774495442709
+      },
+      "loco_pair_acc_min": 0.48333333333333334,
+      "cell_acc": {
+        "label0_tfirst0": 0.0,
+        "label0_tfirst1": 0.0,
+        "label1_tfirst0": 1.0,
+        "label1_tfirst1": 1.0
+      }
+    },
+    "mentioned": {
+      "question": "mentioned",
+      "n_stories": 144,
+      "median_yesno_mass": 0.9997084140777588,
+      "accuracy": 1.0
+    },
+    "tense": {
+      "question": "tense",
+      "n_stories": 144,
+      "median_yesno_mass": 0.99921515583992,
+      "accuracy": 1.0
+    },
+    "consistency": 0.0
+  },
+  "train": {
+    "diff": {
+      "question": "diff",
+      "n_stories": 240,
+      "median_yesno_mass": 0.9994734823703766,
+      "n_pairs": 120,
+      "pair_acc": 0.4666666666666667,
+      "individual_acc": 0.5,
+      "balanced_acc": 0.5,
+      "recall_shift": 1.0,
+      "recall_noshift": 0.0,
+      "mean_gap": 0.0013182640075683593,
+      "mean_gap_ci95": [
+        -0.009700384140014647,
+        0.012327427466710396
+      ],
+      "median_gap": -0.0015153884887695312,
+      "per_construction_pair_acc": {
+        "C10_followed": 0.6666666666666666,
+        "C12_painted": 0.5,
+        "C14_danced": 0.4166666666666667,
+        "C15_boxes": 0.3333333333333333,
+        "C1_with_loc": 0.4166666666666667,
+        "C2_talk_about": 0.08333333333333333,
+        "C3_fronted_prior": 0.75,
+        "C4_ditransitive": 0.08333333333333333,
+        "C7_passive_letter": 0.6666666666666666,
+        "C9_chess": 0.75
+      },
+      "per_construction_mean_gap": {
+        "C10_followed": 0.020087718963623047,
+        "C12_painted": -0.003223578135172526,
+        "C14_danced": -0.005712827046712239,
+        "C15_boxes": -0.005852699279785156,
+        "C1_with_loc": 0.007916132609049479,
+        "C2_talk_about": -0.026556015014648438,
+        "C3_fronted_prior": 0.03144613901774088,
+        "C4_ditransitive": -0.028410593668619793,
+        "C7_passive_letter": 0.010855833689371744,
+        "C9_chess": 0.012632528940836588
+      },
+      "loco_pair_acc_min": 0.4351851851851852,
+      "cell_acc": {
+        "label0_tfirst0": 0.0,
+        "label0_tfirst1": 0.0,
+        "label1_tfirst0": 1.0,
+        "label1_tfirst1": 1.0
+      }
+    },
+    "same": {
+      "question": "same",
+      "n_stories": 240,
+      "median_yesno_mass": 0.9994440376758575,
+      "n_pairs": 120,
+      "pair_acc": 0.35833333333333334,
+      "individual_acc": 0.5,
+      "balanced_acc": 0.5,
+      "recall_shift": 0.0,
+      "recall_noshift": 1.0,
+      "mean_gap": -0.019110409418741862,
+      "mean_gap_ci95": [
+        -0.02908023198445638,
+        -0.008409647544225084
+      ],
+      "median_gap": -0.024288177490234375,
+      "per_construction_pair_acc": {
+        "C10_followed": 0.4166666666666667,
+        "C12_painted": 0.16666666666666666,
+        "C14_danced": 0.5833333333333334,
+        "C15_boxes": 0.25,
+        "C1_with_loc": 0.3333333333333333,
+        "C2_talk_about": 0.5,
+        "C3_fronted_prior": 0.25,
+        "C4_ditransitive": 0.25,
+        "C7_passive_letter": 0.3333333333333333,
+        "C9_chess": 0.5
+      },
+      "per_construction_mean_gap": {
+        "C10_followed": -0.035744825998942055,
+        "C12_painted": -0.0429380734761556,
+        "C14_danced": 0.011389573415120443,
+        "C15_boxes": -0.017515818277994793,
+        "C1_with_loc": -0.009943167368570963,
+        "C2_talk_about": 0.0012618700663248699,
+        "C3_fronted_prior": -0.03312953313191732,
+        "C4_ditransitive": -0.03575595219930013,
+        "C7_passive_letter": -0.01435105005900065,
+        "C9_chess": -0.014377117156982422
+      },
+      "loco_pair_acc_min": 0.3333333333333333,
+      "cell_acc": {
+        "label0_tfirst0": 1.0,
+        "label0_tfirst1": 1.0,
+        "label1_tfirst0": 0.0,
+        "label1_tfirst1": 0.0
+      }
+    },
+    "team": {
+      "question": "team",
+      "n_stories": 240,
+      "median_yesno_mass": 0.9995070695877075,
+      "n_pairs": 120,
+      "pair_acc": 0.5666666666666667,
+      "individual_acc": 0.5,
+      "balanced_acc": 0.5,
+      "recall_shift": 1.0,
+      "recall_noshift": 0.0,
+      "mean_gap": 0.006502040227254232,
+      "mean_gap_ci95": [
+        -0.0021202075481414795,
+        0.014154258171717324
+      ],
+      "median_gap": 0.004062652587890625,
+      "per_construction_pair_acc": {
+        "C10_followed": 0.5833333333333334,
+        "C12_painted": 0.5833333333333334,
+        "C14_danced": 0.5,
+        "C15_boxes": 0.5833333333333334,
+        "C1_with_loc": 0.5833333333333334,
+        "C2_talk_about": 0.16666666666666666,
+        "C3_fronted_prior": 0.6666666666666666,
+        "C4_ditransitive": 0.4166666666666667,
+        "C7_passive_letter": 0.75,
+        "C9_chess": 0.8333333333333334
+      },
+      "per_construction_mean_gap": {
+        "C10_followed": 0.020534038543701172,
+        "C12_painted": 0.0028918584187825522,
+        "C14_danced": 0.004221916198730469,
+        "C15_boxes": 0.0008443196614583334,
+        "C1_with_loc": 0.019176483154296875,
+        "C2_talk_about": -0.020688692728678387,
+        "C3_fronted_prior": 0.01331313451131185,
+        "C4_ditransitive": -0.010742505391438803,
+        "C7_passive_letter": 0.012508551279703775,
+        "C9_chess": 0.02296129862467448
+      },
+      "loco_pair_acc_min": 0.5370370370370371,
+      "cell_acc": {
+        "label0_tfirst0": 0.0,
+        "label0_tfirst1": 0.0,
+        "label1_tfirst0": 1.0,
+        "label1_tfirst1": 1.0
+      }
+    },
+    "mentioned": {
+      "question": "mentioned",
+      "n_stories": 240,
+      "median_yesno_mass": 0.9996925890445709,
+      "accuracy": 1.0
+    },
+    "tense": {
+      "question": "tense",
+      "n_stories": 240,
+      "median_yesno_mass": 0.9992852509021759,
+      "accuracy": 1.0
+    },
+    "consistency": 0.0
+  },
+  "gate_dev": {
+    "passed": false,
+    "checks": {
+      "diff_pair_acc": false,
+      "diff_balanced_acc": false,
+      "diff_yesno_mass": true,
+      "diff_loco": false,
+      "diff_gap_ci_above_0": 0.0,
+      "same_pair_acc": false,
+      "same_balanced_acc": false,
+      "same_yesno_mass": true,
+      "same_loco": false,
+      "same_gap_ci_above_0": 0.0,
+      "wording_consistency": false
+    },
+    "thresholds": {
+      "pair_acc_min": 0.8333333333333334,
+      "balanced_acc_min": 0.75,
+      "consistency_min": 0.75,
+      "yesno_mass_min": 0.9,
+      "loco_pair_acc_min": 0.8333333333333334
+    }
+  },
+  "meta": {
+    "model": "unsloth/Llama-3.2-1B-Instruct",
+    "splits": "train,dev",
+    "device": "cpu",
+    "n_prompts": 1920,
+    "fewshot": true
+  }
+}

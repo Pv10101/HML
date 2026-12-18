@@ -1,0 +1,61 @@
+{
+  "tokenizer": "unsloth/Llama-3.2-1B-Instruct",
+  "pools": {
+    "train": [
+      "Emma",
+      "Jack",
+      "Anna",
+      "Ben",
+      "Lisa",
+      "Tom",
+      "Fred",
+      "Joe"
+    ],
+    "dev": [
+      "Kate",
+      "Paul",
+      "Rachel",
+      "Max",
+      "Nick",
+      "Ted"
+    ],
+    "sealed": [
+      "Jane",
+      "Adam",
+      "Grace",
+      "Leo",
+      "Eric",
+      "Carl"
+    ]
+  },
+  "invented_names": [
+    "Morvik",
+    "Quenda",
+    "Velkor",
+    "Belvin",
+    "Dalven",
+    "Mirvel"
+  ],
+  "counts": {
+    "dev": {
+      "constructions": 6,
+      "pairs": 72,
+      "stories": 144
+    },
+    "sealed": {
+      "constructions": 6,
+      "pairs": 72,
+      "stories": 144
+    },
+    "train": {
+      "constructions": 10,
+      "pairs": 120,
+      "stories": 240
+    }
+  },
+  "sha256": {
+    "stimuli_trainside.csv": "f67c354936fc228346c84a7327a1d5a2387831c6a1ee134527feeb9f83e1e9af",
+    "sealed/stimuli_sealed.csv": "0cf94c52e45c8736f720c8c17c4ed4a90eacdffa29e8cf34d2d9fe073bf2cd8f"
+  },
+  "note": "Sealed set: do not run any model on it before Phase 3. Verify hash before opening."
+}
